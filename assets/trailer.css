@@ -1,0 +1,33 @@
+/* Product trailer facade: a poster and a play button stand in for the video until someone asks for it.
+   Nothing heavier than the poster loads with the page, and the poster itself is lazy. */
+.trailer { position: relative; margin: 0 0 1.5rem; }
+.trailer-frame {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  background: #0d0b0c; border: 1px solid var(--studio-rule); border-radius: 4px;
+}
+.trailer-frame img, .trailer-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.trailer-play {
+  all: unset; box-sizing: border-box; position: absolute; inset: 0; display: grid; place-items: center; cursor: pointer;
+  background: linear-gradient(to top, rgba(10, 8, 9, .55), rgba(10, 8, 9, 0) 55%);
+}
+.trailer-play-icon {
+  display: grid; place-items: center; width: clamp(3.4rem, 8vw, 4.6rem); aspect-ratio: 1; border-radius: 50%;
+  background: var(--studio-orange); color: #fff; box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.trailer-play-icon svg { width: 38%; height: 38%; margin-left: 8%; }
+.trailer-play:is(:hover, :focus-visible) .trailer-play-icon { transform: scale(1.07); box-shadow: 0 14px 38px rgba(0, 0, 0, .45); }
+.trailer-play:focus-visible { outline: 3px solid var(--studio-blue); outline-offset: -3px; }
+.trailer-label {
+  position: absolute; left: 1rem; bottom: .85rem; color: #f6f1e5;
+  font: 600 .7rem/1.3 var(--studio-mono); text-transform: uppercase; letter-spacing: .09em;
+}
+.trailer figcaption {
+  display: flex; justify-content: space-between; gap: .5rem 1rem; flex-wrap: wrap; margin-top: .6rem;
+  font: 600 .72rem/1.4 var(--studio-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tone-657068);
+}
+.trailer figcaption a { color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  .trailer-play-icon { transition: none; }
+  .trailer-play:is(:hover, :focus-visible) .trailer-play-icon { transform: none; }
+}
