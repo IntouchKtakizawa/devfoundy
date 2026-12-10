@@ -4,7 +4,7 @@ The official DevFoundy website — projects, development journal, educational re
 
 ## Website
 
-[Visit DevFoundy](https://devfoundy.github.io/DevFoundy/)
+[Visit DevFoundy](https://devfoundy.devfoundy.workers.dev/)
 
 ## Repository layout
 
