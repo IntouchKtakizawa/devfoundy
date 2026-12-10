@@ -1,6 +1,6 @@
 # DevFoundy website maintenance
 
-The GitHub Pages version is published at https://devfoundy.github.io/DevFoundy/ from the root of the `main` branch.
+The live site is published at https://devfoundy.devfoundy.workers.dev/.
 
 ## Editing and previewing
 
@@ -18,4 +18,4 @@ Run `python3 -m http.server 8000` in the repository root and open `http://localh
 
 ## After publishing
 
-Open the live site and confirm that the updated page and its assets load correctly. If the change is not visible immediately, check the GitHub Pages deployment status before editing again.
+Open the live site and confirm that the updated page and its assets load correctly. If the change is not visible immediately, check the Cloudflare deployment status before editing again.
