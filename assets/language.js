@@ -1,6 +1,19 @@
 /* English and Japanese copy for the DevFoundy homepage. */
 (() => {
   const translations = {
+    "Close": "閉じる",
+    "Open app": "アプリを開く",
+    "Open beta": "ベータ版を開く",
+    "Project details": "プロジェクトの詳細",
+    "Source code": "ソースコード",
+    "Work through lessons at your own pace, practise with exercises, and apply what you learn in a capstone project.": "自分のペースでレッスンを進め、演習で練習し、修了プロジェクトで学んだことを実践できます。",
+    "Build chord progressions in a key and style of your choice. Try voicings on guitar or piano, arrange sections, and export your work to MIDI or MusicXML.": "好きなキーとスタイルでコード進行を作れます。ギターやピアノでボイシングを試し、曲のセクションを組み立て、MIDIやMusicXMLで書き出せます。",
+    "Put ideas on a canvas, connect related notes, and see how the pieces of a project fit together.": "キャンバスにアイデアを並べ、関連するメモをつなぎ、プロジェクトの全体像を把握できます。",
+    "Turn your notes into question-and-answer cards, then review them in short sessions using spaced repetition.": "ノートから質問と答えのカードを作り、間隔反復を使って短時間で復習できます。",
+    "Plan a workout, keep a record of your activity, and check in on how you feel along the way. FoundyFit is currently in beta.": "ワークアウトを計画し、活動を記録しながら、その日の気分や体調を振り返れます。FoundyFitは現在ベータ版です。",
+    "Rate tracks and albums, save favourites, and add notes about what you heard. Your listening journal is stored in your browser and can be exported.": "曲やアルバムを評価し、お気に入りを保存し、聴いた感想をメモできます。リスニング日記はブラウザに保存され、書き出すこともできます。",
+    "Build reusable routines, log sets and reps, and review your training history to track progress over time.": "繰り返し使えるルーティンを作り、セット数や回数を記録し、トレーニング履歴から進歩を確認できます。",
+    "The first paper reviews existing research and develops hypotheses about how people form emotional and romantic attachments to AI. A follow-up survey is planned.": "最初の論文では先行研究を整理し、人がAIに感情的な愛着や恋愛感情を抱く過程について仮説を立てます。今後はアンケート調査を予定しています。",
 // DevFoundy 2.0 homepage additions
 "Products": "プロダクト",
 "Follow the studio": "スタジオをフォロー",

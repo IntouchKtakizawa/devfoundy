@@ -130,6 +130,35 @@
     });
     activate(rows[0]);
 
+    const drawer = eco.querySelector('.eco-drawer');
+    if (drawer && typeof drawer.showModal === 'function') {
+      const panels = new Map([...drawer.querySelectorAll('[data-drawer-product]')]
+        .map(panel => [panel.dataset.drawerProduct, panel]));
+      let openPanel;
+      let opener;
+
+      rows.forEach(row => {
+        const trigger = row.querySelector('.eco-trigger');
+        trigger.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          const panel = panels.get(row.dataset.product);
+          event.preventDefault();
+          if (openPanel) openPanel.hidden = true;
+          panel.hidden = false;
+          openPanel = panel;
+          opener = trigger;
+          drawer.setAttribute('aria-labelledby', panel.querySelector('h2').id);
+          drawer.showModal();
+          drawer.scrollTop = 0;
+        });
+      });
+
+      drawer.addEventListener('click', event => {
+        if (event.target === drawer || event.target.closest('a[href^="#"]')) drawer.close();
+      });
+      drawer.addEventListener('close', () => opener?.focus({ preventScroll: true }));
+    }
+
     const filters = [...eco.querySelectorAll('.eco-filter')];
     filters.forEach(button => button.addEventListener('click', () => {
       const status = button.dataset.filter;

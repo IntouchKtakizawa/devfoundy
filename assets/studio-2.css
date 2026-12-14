@@ -105,11 +105,14 @@
 .eco-num { font: 600 .75rem/2.1 var(--studio-mono); color: var(--tone-657068); padding-left: .6rem; }
 .eco-kind { margin: 0; font: 600 .7rem/1.6 var(--studio-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tone-657068); }
 .eco-row h3 { margin: .1rem 0 .25rem; font-size: clamp(1.35rem, 2.1vw, 1.85rem); line-height: 1.08; letter-spacing: -.05em; font-weight: 700; }
-.eco-row h3 a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .35s var(--ease-out), color .2s; }
-.eco-row h3 a::after { content: ""; position: absolute; inset: 0; }
-.eco-row h3 a:hover, .eco-row.is-active h3 a { background-size: 100% 1.5px; }
-.eco-row h3 a:focus-visible { outline: none; }
-.eco-row:has(h3 a:focus-visible) { outline: 3px solid var(--studio-blue); outline-offset: 2px; }
+.eco-row h3 .eco-trigger {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .35s var(--ease-out), color .2s;
+}
+button.eco-trigger { padding: 0; border: 0; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.eco-row h3 .eco-trigger::after { content: ""; position: absolute; inset: 0; }
+.eco-row h3 .eco-trigger:hover, .eco-row.is-active h3 .eco-trigger { background-size: 100% 1.5px; }
+.eco-row h3 .eco-trigger:focus-visible { outline: none; }
+.eco-row:has(h3 .eco-trigger:focus-visible) { outline: 3px solid var(--studio-blue); outline-offset: 2px; }
 .eco-line { margin: 0; color: var(--tone-657068); font-size: .95rem; line-height: 1.5; max-width: 34rem; }
 .eco-status {
   display: inline-flex; align-items: center; gap: .45rem; white-space: nowrap; margin-top: .3rem;
@@ -166,6 +169,46 @@
 .eco-caption-num, .eco-caption-name { color: var(--studio-ink); }
 .eco-caption-rule { flex: 0 0 2.2rem; height: 1px; background: currentColor; }
 .eco-foot { margin-top: clamp(1.4rem, 2.6vw, 2.2rem); }
+
+/* ---------- Product drawer ---------- */
+html:has(.eco-drawer[open]) { overflow: hidden; }
+.eco-drawer {
+  position: fixed; inset: 0 0 0 auto; margin: 0; padding: 0;
+  width: min(36rem, 100%); max-width: none; height: 100%; max-height: none;
+  border: 0; border-left: 1px solid var(--studio-rule);
+  background: var(--studio-paper); color: var(--studio-ink);
+  overscroll-behavior: contain;
+}
+.eco-drawer::backdrop { background: rgb(0 0 0 / .52); }
+@media (prefers-reduced-motion: no-preference) {
+  .eco-drawer[open] { animation: eco-drawer-enter .35s var(--ease-out) both; }
+  .eco-drawer[open]::backdrop { animation: eco-backdrop-enter .25s ease-out both; }
+}
+@keyframes eco-drawer-enter { from { transform: translateX(100%); } }
+@keyframes eco-backdrop-enter { from { opacity: 0; } }
+.eco-drawer-inner {
+  min-height: 100%; padding: clamp(1.25rem, 4vw, 2.75rem);
+  border-top: 3px solid var(--studio-orange);
+}
+.eco-drawer-top { display: flex; justify-content: end; margin: 0 0 1rem; }
+.eco-drawer-close {
+  display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; padding: .4rem .7rem;
+  border: 1px solid var(--studio-rule); border-radius: 3px; background: transparent;
+  color: inherit; font: 600 .75rem/1 var(--studio-mono); cursor: pointer;
+}
+.eco-drawer-close:hover { border-color: var(--studio-ink); }
+.eco-drawer-close span { font-size: 1.25rem; }
+.eco-drawer-product h2 {
+  margin: .3rem 0 .5rem; font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.05; letter-spacing: -.05em;
+}
+.eco-drawer-image {
+  display: grid; place-items: center; margin: 1.5rem 0; padding: 1rem;
+  border: 1px solid var(--studio-ink); box-shadow: var(--print-shadow);
+}
+.eco-drawer-image img { display: block; width: 100%; height: auto; }
+.eco-drawer-description { margin: 0; max-width: 38ch; font-size: 1.06rem; line-height: 1.6; }
+.eco-drawer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; margin-top: 1.5rem; }
 
 /* ---------- Academy ---------- */
 .academy-feature {
@@ -293,6 +336,6 @@
 /* ---------- Motion preferences ---------- */
 @media (prefers-reduced-motion: reduce) {
   .reveal-ready [data-reveal]:not(.is-in) { opacity: 1; transform: none; }
-  .eco-shot, .eco-shot img, .eco-row::before, .desktop-print img, .eco-row h3 a { transition: none; }
+  .eco-shot, .eco-shot img, .eco-row::before, .desktop-print img, .eco-row h3 .eco-trigger { transition: none; }
   .studio-home :is(.ink-button, .academy-button):hover { transform: none; }
 }
