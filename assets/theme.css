@@ -343,3 +343,7 @@ body :is(.project-card,.offer-card,.experience-item,.experience-intro,.current-p
   body > header, body > footer, .theme-toggle, .language-picker { display: none; }
   body { background: white; color: black; }
 }
+
+/* Smooth cross-document page transitions (DevFoundy 2.0). */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }

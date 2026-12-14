@@ -1,4 +1,15 @@
 (() => {
+  const oldProjectPath = /^\/DevFoundy(?:\/|$)/i;
+  if (location.hostname !== 'devfoundy.github.io' || !oldProjectPath.test(location.pathname)) return;
+
+  const destination = new URL('https://devfoundy.devfoundy.workers.dev/');
+  destination.pathname = location.pathname.replace(oldProjectPath, '/');
+  destination.search = location.search;
+  destination.hash = location.hash;
+  location.replace(destination.href);
+})();
+
+(() => {
   const root = document.documentElement;
   const system = matchMedia('(prefers-color-scheme: dark)');
   let chosen = null;
