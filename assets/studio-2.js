@@ -122,7 +122,7 @@
         shot.classList.toggle('is-active', on);
       });
       if (captionNum) captionNum.textContent = row.querySelector('.eco-num')?.textContent || '';
-      if (captionName) captionName.textContent = row.querySelector('h3 a')?.textContent || '';
+      if (captionName) captionName.textContent = row.querySelector('h3')?.textContent || '';
     };
     rows.forEach(row => {
       row.addEventListener('pointerenter', () => activate(row));
