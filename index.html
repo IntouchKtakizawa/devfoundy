@@ -70,6 +70,12 @@
 .community-support-options a > span:last-child { color:var(--studio-blue); flex:none; }
 @media(max-width:760px){.community-support-panel { grid-template-columns:minmax(0,1fr); }}
 @media(prefers-reduced-motion:reduce){.community-support-options a{transition:none;}}
+
+/* Community support navigation: secondary to the main contact action. */
+body > header #navigation .nav-support { display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--studio-rule); border-radius:3px; padding:.7rem .85rem; min-height:44px; white-space:nowrap; }
+body > header #navigation .nav-support:hover { border-color:var(--studio-blue); color:var(--studio-blue); }
+@media (min-width:1001px) and (max-width:1200px){body > header #navigation{gap:.8rem}body > header #navigation .nav-support{padding-inline:.65rem}}
+@media (max-width:1000px){body > header #navigation .nav-support{justify-content:flex-start;padding-inline:.75rem}}
 </style>
 <link rel="stylesheet" href="assets/interactions.css?v=5">
 <script src="assets/interactions.js?v=5" defer></script>
@@ -88,7 +94,7 @@
   <a href="journal.html">Journal</a>
   <a href="#about">About</a>
   <a href="https://devfoundy.github.io/academy/">Academy</a>
-  <a href="#support">Support</a>
+  <a class="nav-support" href="#support">Support DevFoundy</a>
   <a class="nav-cta" href="#contact">Get in touch</a>
 </nav><div class="language-picker"><button class="language-toggle" type="button" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" aria-controls="language-menu" title="Choose language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg></button><div class="language-menu" id="language-menu" hidden><div class="language-menu-title">Language</div><button class="language-option" type="button" data-language-option="en" lang="en"><span>English</span><span class="language-check" aria-hidden="true">✓</span></button><button class="language-option" type="button" data-language-option="ja" lang="ja"><span>日本語</span><span class="language-check" aria-hidden="true">✓</span></button></div></div><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div></header>
 <main id="main">
