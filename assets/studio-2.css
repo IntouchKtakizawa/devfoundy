@@ -29,10 +29,20 @@
   transform: translate(var(--tilt-x, 0), var(--tilt-y, 0));
   transition: transform .5s var(--ease-out), box-shadow .5s var(--ease-out);
 }
-.lead-social {
-  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.1rem;
-  margin: clamp(1.4rem, 2.6vw, 2.2rem) 0 0; font-size: .9rem; font-weight: 600;
+/* Give the two primary actions their own row, with a clear break before socials. */
+.studio-home .lead-type .lead-links {
+  column-gap: clamp(1.5rem, 3.4vw, 2.9rem);
+  row-gap: .9rem;
+  margin-top: clamp(1.7rem, 3.2vw, 2.8rem);
 }
+.lead-type > .lead-social {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: .65rem clamp(1.15rem, 2.2vw, 1.8rem);
+  max-width: none;
+  margin: clamp(1.55rem, 2.8vw, 2.25rem) 0 0;
+  font-size: .9rem; font-weight: 600; line-height: 1.5;
+}
+.lead-social a { white-space: nowrap; }
 .lead-social-label {
   font: 600 .72rem/1.4 var(--studio-mono); text-transform: uppercase; letter-spacing: .08em;
   color: var(--tone-657068); margin-right: .2rem;
@@ -323,6 +333,8 @@ html:has(.eco-drawer[open]) { overflow: hidden; }
   .eco-status { grid-column: 2; grid-row: 1; justify-self: end; }
   .eco-row { padding-inline: 0; }
   .lead-field { display: none; }
+  .studio-home .lead-type .lead-links { column-gap: 1.5rem; row-gap: .85rem; }
+  .lead-type > .lead-social { margin-top: 1.5rem; gap: .65rem 1.4rem; }
   .lead-social-label { flex-basis: 100%; }
 }
 @media (max-width: 560px) {
