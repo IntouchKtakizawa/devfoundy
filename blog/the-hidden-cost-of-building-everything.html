@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="A reflection on the financial costs, technical limitations, time, and decisions behind building DevFoundy.">
+<title>The Hidden Cost of Building Everything — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="The Hidden Cost of Building Everything">
 <meta property="og:description" content="A reflection on the financial costs, technical limitations, time, and decisions behind building DevFoundy.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-12-06">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything">
-<title>The Hidden Cost of Building Everything — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Personal">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"The Hidden Cost of Building Everything","description":"A reflection on the financial costs, technical limitations, time, and decisions behind building DevFoundy.","datePublished":"2026-12-06","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Personal","wordCount":1208,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"The Hidden Cost of Building Everything","item":"https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/the-hidden-cost-of-building-everything'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=4ddfe901">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=888e2db6">
 <link rel="stylesheet" href="../assets/music-player.css?v=c9d803f6">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=b6f20d50" defer></script>
 <script src="../assets/js/i18n.js?v=24e19e33" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,31 +55,45 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><h1>The Hidden Cost of Building Everything</h1><div class="meta"><time datetime="2026-12-06">December 6, 2026</time><span>·</span><span>Personal &amp; Development Blog</span><span>·</span><span>DevFoundy</span></div></header><!-- journal:series:start --><p class="post-series-label"><span>Series</span> <a href="#post-series">Building DevFoundy</a> <span>4 of 4</span></p><!-- journal:series:end --><div class="article-body"><p>Behind every application, website and product released under DevFoundy, there is a process that most people never see.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">The Hidden Cost of Building Everything</h1>
+<p class="meta"><a href="../journal.html?category=Personal#archive">Personal</a> <time datetime="2026-12-06">December 6, 2026</time> <span>7 min read</span></p>
+<p class="post-part"><span>Series</span> <a href="#post-series">Building DevFoundy</a> <span>4 of 4</span></p>
+</header>
+<nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol lang="en"><li><a href="#the-financial-reality-of-development">The Financial Reality of Development</a></li><li><a href="#development-without-a-clock">Development Without a Clock</a></li><li><a href="#building-is-not-the-same-as-growing">Building Is Not the Same as Growing</a></li><li><a href="#the-reality-of-ai-assisted-development">The Reality of AI-Assisted Development</a></li><li><a href="#building-things-i-actually-use">Building Things I Actually Use</a></li><li><a href="#creating-without-an-audience">Creating Without an Audience</a></li><li><a href="#a-vision-beyond-profit">A Vision Beyond Profit</a></li><li><a href="#why-i-keep-building">Why I Keep Building</a></li></ol></nav>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol lang="en"><li><a href="#the-financial-reality-of-development">The Financial Reality of Development</a></li><li><a href="#development-without-a-clock">Development Without a Clock</a></li><li><a href="#building-is-not-the-same-as-growing">Building Is Not the Same as Growing</a></li><li><a href="#the-reality-of-ai-assisted-development">The Reality of AI-Assisted Development</a></li><li><a href="#building-things-i-actually-use">Building Things I Actually Use</a></li><li><a href="#creating-without-an-audience">Creating Without an Audience</a></li><li><a href="#a-vision-beyond-profit">A Vision Beyond Profit</a></li><li><a href="#why-i-keep-building">Why I Keep Building</a></li></ol></nav></details>
+<p class="post-language" lang="ja" data-no-i18n>この記事の本文は英語のみです。</p>
+<!-- journal:title:end -->
+<div class="article-body prose" lang="en"><p>Behind every application, website and product released under DevFoundy, there is a process that most people never see.</p>
 <p>People see the finished interfaces, new features and development announcements. What they rarely see are the financial costs, technical limitations, failed implementations and countless decisions that go into creating them.</p>
 <p>Today, rather than announcing another project or celebrating another milestone, I want to talk about the hidden cost of building everything.</p>
-<h2>The Financial Reality of Development</h2>
+<h2 id="the-financial-reality-of-development">The Financial Reality of Development</h2>
 <p>Software development, particularly AI-assisted development, is not necessarily cheap.</p>
 <p>The development resources I currently have access to are valued at approximately <strong>$1,439 per month</strong>. Fortunately, these resources are largely sponsored by a company, meaning my personal expenditure is only around $18 per month.</p>
 <p>I am grateful to have access to these resources, but even with this level of support, limitations still exist.</p>
 <p>I frequently approach or reach AI usage limits. There are moments when I start a development task without knowing whether my remaining usage will be sufficient for the agent to complete it.</p>
 <p>Watching an AI agent work on a complex implementation while knowing that its usage could run out before completion can be surprisingly stressful.</p>
 <p>My biggest limitation as a developer is currently access to additional resources. There are always new AI models, development tools and technologies that I would like to experiment with, but accessing them often comes at a financial cost.</p>
-<h2>Development Without a Clock</h2>
+<h2 id="development-without-a-clock">Development Without a Clock</h2>
 <p>I do not keep track of exactly how many hours I spend developing each day.</p>
 <p>However, Claude and ChatGPT are frequently working on development tasks throughout the day. Whether it involves implementing features, investigating bugs, improving interfaces or exploring new ideas, there is almost always something in progress.</p>
 <p>Even when I am playing games or relaxing, I sometimes suddenly come up with an idea and immediately write it into an AI prompt.</p>
 <p>Occasionally, I wonder whether I should simply close everything and spend the afternoon playing games instead.</p>
 <p>However, I would not describe my development workload as something forced upon me. I generally feel in control because everything I do for DevFoundy is voluntary.</p>
 <p>I build because I enjoy building. At the same time, I recognise that enjoying something does not mean every available moment needs to be spent doing it.</p>
-<h2>Building Is Not the Same as Growing</h2>
+<h2 id="building-is-not-the-same-as-growing">Building Is Not the Same as Growing</h2>
 <p>One of my biggest frustrations with DevFoundy is not necessarily the development process itself. It is the difficulty of finding time to promote what I have created.</p>
 <p>I spend so much time developing applications that I rarely have enough time to properly advertise them.</p>
 <p>A product can have an excellent interface, useful features and a well-designed architecture, but none of that guarantees that people will discover it.</p>
 <p>Development and marketing are two entirely different disciplines.</p>
 <p>If I could restart DevFoundy with everything I know today, one of the first things I would do differently would be to start advertising much earlier.</p>
 <p>Building a product is only one part of building a successful brand.</p>
-<h2>The Reality of AI-Assisted Development</h2>
+<h2 id="the-reality-of-ai-assisted-development">The Reality of AI-Assisted Development</h2>
 <p>One misconception I frequently encounter is that there is little point in programming if artificial intelligence is involved.</p>
 <p>I disagree.</p>
 <p>Personally, I do not believe there is anything inherently wrong with using AI throughout the entire development process. What matters is whether you understand why you are building something, what problem it addresses and whether the resulting product actually works.</p>
@@ -77,7 +101,7 @@
 <p>When an AI agent introduces a bug or implements something incorrectly, my first instinct is often to examine my own instructions. Could I have explained the requirements more clearly? Could I have provided better context? Could I have defined the expected behaviour more precisely?</p>
 <p>Of course, even a perfectly written prompt cannot guarantee a perfect implementation. Testing, reviewing and understanding the limitations of generated code remain important responsibilities.</p>
 <p>AI makes development more accessible, but it does not eliminate the need for critical thinking.</p>
-<h2>Building Things I Actually Use</h2>
+<h2 id="building-things-i-actually-use">Building Things I Actually Use</h2>
 <p>People sometimes wonder how I maintain multiple applications simultaneously.</p>
 <p>For me, maintaining these projects is not particularly difficult because most of them were originally designed to solve my own problems.</p>
 <p>I continue to use the applications I create. This allows me to naturally discover bugs, identify missing features and recognise opportunities for improvement.</p>
@@ -85,21 +109,21 @@
 <p>However, not every development decision has been successful.</p>
 <p>I have occasionally regretted introducing online functionality into projects that were originally intended for local use. Servers, authentication, cloud databases and synchronisation introduce additional complexity that is not always necessary.</p>
 <p>Sometimes, the best solution is not the most technically sophisticated one. It is simply the one that solves the problem effectively.</p>
-<h2>Creating Without an Audience</h2>
+<h2 id="creating-without-an-audience">Creating Without an Audience</h2>
 <p>At the moment, DevFoundy does not have a particularly large active user base.</p>
 <p>While I would love to see more people using my applications in the future, I am not particularly discouraged by the current situation.</p>
 <p>Most of my projects were created for myself before they were created for anyone else.</p>
 <p>There is also a certain freedom that comes with developing without a large audience. I do not feel pressured to constantly release updates, meet external expectations or follow a rigid development schedule.</p>
 <p>I can experiment, change direction and explore ideas simply because I find them interesting.</p>
 <p>Nevertheless, I hope that the applications I create will eventually become useful to people beyond myself.</p>
-<h2>A Vision Beyond Profit</h2>
+<h2 id="a-vision-beyond-profit">A Vision Beyond Profit</h2>
 <p>In the long term, I want DevFoundy to become a sustainable source of income.</p>
 <p>However, financial success is not my only ambition.</p>
 <p>I also want DevFoundy to develop an educational mission that operates on nonprofit principles, helping people access knowledge, explore technology and develop practical skills without unnecessary financial barriers.</p>
 <p>The recent expansion of DevFoundy Academy to over 50 courses represents an early step towards that vision.</p>
 <p>I hope to eventually establish a structure where commercial products can generate sustainable revenue while educational initiatives remain accessible to those who need them.</p>
 <p>I do not yet know exactly what that organisational structure will look like, but the intention is clear: build a sustainable technology brand while contributing something meaningful to education.</p>
-<h2>Why I Keep Building</h2>
+<h2 id="why-i-keep-building">Why I Keep Building</h2>
 <p>Despite the financial limitations, technical challenges and frustrations, I have never seriously considered abandoning DevFoundy.</p>
 <p>The reason is simple.</p>
 <p>I love what I do.</p>
@@ -109,7 +133,39 @@
 <p>The hidden cost of building everything is not just measured in dollars, hours or computational resources. It is also measured in the decisions we make about where to invest our attention, what we prioritise and what we choose to leave unfinished.</p>
 <p>DevFoundy is still at the beginning of its journey. There is a great deal left to learn, improve and discover.</p>
 <p>And while building everything comes at a cost, I still believe that building something meaningful is worth the effort.</p>
-<p><strong>— Kenta, Founder of DevFoundy</strong></p></div><!-- journal:next:start --><div class="post-next"><section class="post-series" id="post-series" aria-labelledby="post-series-title"><p class="post-label">Series</p><h2 id="post-series-title">Building DevFoundy</h2><ol><li><a href="why-i-started-devfoundy.html">Stop Rebuilding the Same Stuff: Why I Started DevFoundy</a></li><li><a href="why-i-build-things-nobody-asked-for.html">Why I Build Things Nobody Asked For</a></li><li><a href="rebuilding-devfoundy-academy-a-new-chapter-in-learning.html">Rebuilding DevFoundy Academy: A New Chapter in Learning</a></li><li aria-current="page"><span>The Hidden Cost of Building Everything</span> <small>This post</small></li></ol></section><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Projects</span> <span>November 13, 2026</span></p><h3><a href="a-mind-full-of-ideas-but-never-enough-time.html">A Mind Full of Ideas, but Never Enough Time</a></h3><p>On capturing personal concepts, building beyond my current skills, refining ideas with AI, and why having more ideas than time is still a blessing.</p></li><li><p class="post-label"><span>Projects</span> <span>November 2, 2026</span></p><h3><a href="build-a-smaller-first-version.html">Your First Version Probably Needs Less</a></h3><p>A practical way to narrow an idea, finish its main task, and decide which features can wait.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="rebuilding-devfoundy-academy-a-new-chapter-in-learning.html"><span class="post-label">Previous post</span> <span>Rebuilding DevFoundy Academy: A New Chapter in Learning</span></a><a class="post-following" rel="next" href="three-hours-one-song-practice-makes-perfect.html"><span class="post-label">Next post</span> <span>Three Hours, One Song: Practice Makes Perfect</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p><strong>— Kenta, Founder of DevFoundy</strong></p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-series" id="post-series" aria-labelledby="post-series-title">
+<div><h2 id="post-series-title">Building DevFoundy</h2><p>How the studio started, what it makes, and what it costs to keep going.</p></div>
+<ol>
+<li><a href="why-i-started-devfoundy.html">Stop Rebuilding the Same Stuff: Why I Started DevFoundy</a></li>
+<li><a href="why-i-build-things-nobody-asked-for.html">Why I Build Things Nobody Asked For</a></li>
+<li><a href="rebuilding-devfoundy-academy-a-new-chapter-in-learning.html">Rebuilding DevFoundy Academy: A New Chapter in Learning</a></li>
+<li><p aria-current="page"><span>The Hidden Cost of Building Everything</span> <small>This post</small></p></li>
+</ol>
+</section>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="a-mind-full-of-ideas-but-never-enough-time.html">A Mind Full of Ideas, but Never Enough Time</a></h3><p>On capturing personal concepts, building beyond my current skills, refining ideas with AI, and why having more ideas than time is still a blessing.</p><p class="meta"><span>Projects</span> <time datetime="2026-11-13">November 13, 2026</time></p></li>
+<li><h3><a href="build-a-smaller-first-version.html">Your First Version Probably Needs Less</a></h3><p>A practical way to narrow an idea, finish its main task, and decide which features can wait.</p><p class="meta"><span>Projects</span> <time datetime="2026-11-02">November 2, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="rebuilding-devfoundy-academy-a-new-chapter-in-learning.html"><span>Previous post</span> <strong>Rebuilding DevFoundy Academy: A New Chapter in Learning</strong></a>
+<a class="post-following" rel="next" href="three-hours-one-song-practice-makes-perfect.html"><span>Next post</span> <strong>Three Hours, One Song: Practice Makes Perfect</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -128,4 +184,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

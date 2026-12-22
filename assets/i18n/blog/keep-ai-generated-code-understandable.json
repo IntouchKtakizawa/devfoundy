@@ -1,11 +1,6 @@
 {
  "Keep AI-Generated Code Understandable — The DevFoundy Journal": "人工知能を生成したコードを分かりやすく — DevFoundy ジャーナル",
- "The DevFoundy journal / Building with AI": "DevFoundyジャーナル / AIを活用した建築",
- "Keep AI-Generated Code Understandable": "AI生成コードは理解しやすいままにしておく",
  "The code still needs to make sense when the conversation is over.": "会話が終わると、コードはまだ感覚を作る必要があります。",
- "·": "・",
- "November 3, 2026": "2026年11月3日",
- "3 min read": "3分で読めます",
  "AI can produce a lot of code in a short conversation. Understanding what that code does can take longer.": "AIは短い会話で多くのコードを生成できます。 そのコードが長くなることを理解する。",
  "That gap is easy to overlook when a preview looks right. You ask for another feature, accept another change, and eventually reach a section you don’t feel confident editing.": "プレビューが右に見えるとき、そのギャップは見やすくなります。 別の機能を求め、別の変更を受け入れ、そして最終的に自信の編集を感じないセクションに到達します。",
  "For the projects I build with AI assistance, I want a better measure of progress: can I explain the important decisions and make the next change deliberately?": "私はAIの援助で構築するプロジェクトのために、私は進捗のより良い測定をしたいです:私は重要な決定を説明し、次の変更を意図的にすることができますか?",

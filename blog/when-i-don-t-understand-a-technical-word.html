@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="I&#x27;d rather ask what a term means than let it stand in for an explanation I haven&#x27;t understood.">
-<meta property="og:title" content="When I Don&#x27;t Understand a Technical Word">
-<meta property="og:description" content="I&#x27;d rather ask what a term means than let it stand in for an explanation I haven&#x27;t understood.">
-<meta property="og:type" content="article">
-<meta property="article:published_time" content="2026-10-26">
+<!-- journal:head:start -->
+<meta name="description" content="I'd rather ask what a term means than let it stand in for an explanation I haven't understood.">
+<title>When I Don't Understand a Technical Word — The DevFoundy Journal</title>
 <link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/when-i-don-t-understand-a-technical-word">
-<title>When I Don&#x27;t Understand a Technical Word — The DevFoundy Journal</title>
-
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="When I Don't Understand a Technical Word">
+<meta property="og:description" content="I'd rather ask what a term means than let it stand in for an explanation I haven't understood.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/when-i-don-t-understand-a-technical-word">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
+<meta property="article:published_time" content="2026-10-26">
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"When I Don't Understand a Technical Word","description":"I'd rather ask what a term means than let it stand in for an explanation I haven't understood.","datePublished":"2026-10-26","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/when-i-don-t-understand-a-technical-word","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/when-i-don-t-understand-a-technical-word"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":267,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"When I Don't Understand a Technical Word","item":"https://devfoundy.devfoundy.workers.dev/blog/when-i-don-t-understand-a-technical-word"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/when-i-don-t-understand-a-technical-word'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=4ddfe901">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=888e2db6">
 <link rel="stylesheet" href="../assets/music-player.css?v=c9d803f6">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=b6f20d50" defer></script>
 <script src="../assets/js/i18n.js?v=24e19e33" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,24 +55,58 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>When I Don&#x27;t Understand a Technical Word</h1><p class="dek">I&#x27;d rather ask what a term means than let it stand in for an explanation I haven&#x27;t understood.</p><div class="meta"><span>By Kenta</span><time datetime="2026-10-26">October 26, 2026</time><span>2 min read</span></div></header><div class="article-body"><p>Programming comes with a lot of vocabulary.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">When I Don't Understand a Technical Word</h1>
+<p class="lede">I'd rather ask what a term means than let it stand in for an explanation I haven't understood.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-10-26">October 26, 2026</time> <span>2 min read</span></p>
+</header>
+<!-- journal:title:end -->
+<div class="article-body prose"><p>Programming comes with a lot of vocabulary.</p>
 <p>Sometimes a word gives a useful name to an idea I already partly understand. Other times, the word appears in an explanation and makes the whole thing harder to follow.</p>
 <p>I don&#x27;t think recognising a term is quite the same as understanding it.</p>
 <p>Being able to repeat a definition is another stage again.</p>
-<h2>An Example Helps Me Find the Meaning</h2>
+<h2 id="an-example-helps-me-find-the-meaning">An Example Helps Me Find the Meaning</h2>
 <p>If a concept is unfamiliar, I&#x27;d like to see a small example of what it does.</p>
 <p>What problem is it addressing? What would happen without it? Where would I encounter it in a project?</p>
 <p>Those questions make the term feel connected to something practical.</p>
 <p>A comparison can help too, as long as it&#x27;s clear where the comparison stops being accurate.</p>
 <p>I wouldn&#x27;t want a simple explanation to become a misleading one.</p>
-<h2>Specific Words Can Still Be Useful</h2>
+<h2 id="specific-words-can-still-be-useful">Specific Words Can Still Be Useful</h2>
 <p>I&#x27;m not suggesting that everyone should avoid technical language.</p>
 <p>Once people understand a concept, having a precise name for it can make communication much easier.</p>
 <p>The difficulty is when the explanation assumes that shared understanding before it&#x27;s there.</p>
 <p>That&#x27;s something I want to remember if I&#x27;m writing resources for someone who is starting out.</p>
 <p>If I use an unfamiliar term, I should give them enough context to continue, or a clear place to find the explanation.</p>
 <p>Personally, I&#x27;d rather pause and ask a basic question than keep reading while quietly misunderstanding the main idea.</p>
-<p>There are plenty of things I haven&#x27;t learned yet. A new word should help me understand one of them, rather than make it harder to admit that I don&#x27;t.</p></div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Development</span> <span>October 22, 2026</span></p><h3><a href="a-readme-is-my-first-conversation-with-a-project.html">A README Is My First Conversation With a Project</a></h3><p>Before I understand the code, I need to understand what the project is and how to begin.</p></li><li><p class="post-label"><span>Development</span> <span>November 6, 2026</span></p><h3><a href="learning-to-code-when-you-already-have-an-idea.html">Learning to Code When You Already Have an Idea</a></h3><p>Having an idea makes me want to start building immediately. I&#x27;m still figuring out how to balance that excitement with learning the things I need to understand.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="tell-me-what-s-changed-in-words-i-can-use.html"><span class="post-label">Previous post</span> <span>Tell Me What&#x27;s Changed, in Words I Can Use</span></a><a class="post-following" rel="next" href="a-website-should-let-me-use-the-keyboard-too.html"><span class="post-label">Next post</span> <span>A Website Should Let Me Use the Keyboard Too</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>There are plenty of things I haven&#x27;t learned yet. A new word should help me understand one of them, rather than make it harder to admit that I don&#x27;t.</p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="a-readme-is-my-first-conversation-with-a-project.html">A README Is My First Conversation With a Project</a></h3><p>Before I understand the code, I need to understand what the project is and how to begin.</p><p class="meta"><span>Development</span> <time datetime="2026-10-22">October 22, 2026</time></p></li>
+<li><h3><a href="learning-to-code-when-you-already-have-an-idea.html">Learning to Code When You Already Have an Idea</a></h3><p>Having an idea makes me want to start building immediately. I'm still figuring out how to balance that excitement with learning the things I need to understand.</p><p class="meta"><span>Development</span> <time datetime="2026-11-06">November 6, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="tell-me-what-s-changed-in-words-i-can-use.html"><span>Previous post</span> <strong>Tell Me What's Changed, in Words I Can Use</strong></a>
+<a class="post-following" rel="next" href="a-website-should-let-me-use-the-keyboard-too.html"><span>Next post</span> <strong>A Website Should Let Me Use the Keyboard Too</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -81,4 +125,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>
