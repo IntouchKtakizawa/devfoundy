@@ -35,7 +35,7 @@ export function head(page, { css = [], js = [], music = true } = {}) {
   const player = music ? [
     `<link rel="stylesheet" href="${r}${asset('assets/music-player.css')}">`,
     `<script src="${r}${asset('assets/music/tracks.js')}" defer></script>`,
-    `<script src="${r}${asset('assets/music-player.js')}" defer></script>`
+    `<script src="${r}${asset('assets/music-player.js')}" data-full="${r}${asset('assets/music-player-full.js')}" defer></script>`
   ] : [];
   return [
     boot(page),
