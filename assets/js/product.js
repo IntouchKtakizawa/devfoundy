@@ -97,7 +97,6 @@
     });
     addEventListener('popstate', fromAddress);
     addEventListener('devfoundy-language-change', apply);
-    filter.hidden = false;
     fromAddress();
   }
 })();
