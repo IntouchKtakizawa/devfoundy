@@ -125,7 +125,7 @@ function gallery(p) {
   return `<section class="page gallery" aria-labelledby="screens">
   <h2 id="screens">Screens</h2>
   ${wide.length ? `<div class="wide" data-count="${Math.min(wide.length, 4)}">${wide.map((s, i) => figure(s, wide.length === 1 || i === 0 && wide.length % 2 ? '(min-width: 1360px) 1280px, 92vw' : '(min-width: 760px) 46vw, 92vw')).join('')}</div>` : ''}
-  ${tall.length ? `<div class="tall">${tall.map(s => figure(s, '(min-width: 760px) 300px, 60vw')).join('')}</div>` : ''}
+  ${tall.length ? `<div class="tall">${tall.map(s => figure(s, '(min-width: 900px) 36vw, 60vw')).join('')}</div>` : ''}
 </section>`;
 }
 

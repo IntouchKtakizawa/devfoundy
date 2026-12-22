@@ -19,6 +19,7 @@
 @media(min-width:900px){
   .hero-side{grid-template-columns:minmax(0,1fr) auto;align-items:end;justify-content:space-between;gap:1rem 4rem;width:100%}
   .hero-side>.no-link{justify-self:end;max-width:24rem;font-size:var(--t-small)}
+  .hero-side>.actions+.no-link{grid-column:1/-1;justify-self:start;max-width:40rem}
 }
 
 /* The picture */
@@ -84,6 +85,15 @@
 @media(min-width:760px){.wide{grid-template-columns:repeat(2,minmax(0,1fr))}.wide figure:first-child:nth-last-child(odd){grid-column:1/-1}}
 .tall{grid-auto-flow:column;grid-auto-columns:min(62vw,17rem);justify-content:start;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*var(--gutter));padding:2px var(--gutter) .75rem}
 .tall figure{scroll-snap-align:center}
+/* One phone picture stands beside the desktop ones; each ratio makes both sides end level */
+@media(min-width:900px){
+  .gallery:has(.wide+.tall figure:only-child){display:grid;grid-template-columns:var(--share,1.73fr) minmax(0,1fr);column-gap:clamp(1.25rem,2.2vw,2rem);align-items:start}
+  .gallery:has(.wide+.tall figure:only-child)>h2{grid-column:1/-1}
+  .gallery:has(.wide[data-count="1"]){--share:3.46fr}
+  .gallery:has(.wide[data-count="3"]){--share:2.3fr}
+  .wide[data-count="2"]:has(+.tall figure:only-child){grid-template-columns:minmax(0,1fr)}
+  .wide+.tall:has(figure:only-child){display:block;margin:0;padding:0}
+}
 
 /* Academy */
 .picks{padding-top:clamp(4.5rem,9vw,8.5rem)}
