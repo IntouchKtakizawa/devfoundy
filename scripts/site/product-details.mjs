@@ -454,10 +454,10 @@ export const DETAILS = {
 
   frontlines: {
     title: t('Frontlines: a strategy game in development — DevFoundy', 'Frontlines：開発中のストラテジーゲーム — DevFoundy'),
-    description: t('A real-time strategy game I am building, about controlling units, taking territory and fighting tactical battles. There is nothing to play yet.', 'ユニットを動かし、領土を取り、戦術的に戦う、開発中のリアルタイムストラテジーゲームです。まだ遊べるものはありません。'),
+    description: t('A real-time strategy game I am building, about controlling units, taking territory and fighting tactical battles.', 'ユニットを動かし、領土を取り、戦術的に戦う、開発中のリアルタイムストラテジーゲームです。'),
     lead: t('My ongoing attempt at a real-time strategy game: moving units, capturing territory, and making the systems underneath hold together.', 'リアルタイムストラテジーゲームへの、進行中の挑戦です。ユニットを動かし、領土を獲得し、その下で動く仕組みを一つにまとめようとしています。'),
     also: ['Frontline'],
-    noLink: t('There is no public build or repository to open yet, so this page has no button.', '公開中のビルドやリポジトリはまだないため、このページにはボタンがありません。'),
+    noLink: t('The game is still being built, so this page does not link to a version of it yet.', 'まだ開発中のため、このページではゲームへのリンクを載せていません。'),
     posts: ['why-i-want-to-try-game-development-again', 'beyond-development-learning-the-business-of-making-games'],
     schema: { '@type': 'VideoGame', genre: 'Real-time strategy', creativeWorkStatus: 'In development' }
   },

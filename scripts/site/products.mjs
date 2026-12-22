@@ -75,7 +75,7 @@ export const PRODUCTS = [
     slug: 'sleeve', anchor: 'sleeve', name: 'Sleeve', short: 'Sleeve',
     kind: 'Music journal', category: 'music', core: true, status: 'live',
     tagline: 'Discover music, rate songs and albums, and keep a listening journal.',
-    links: { live: 'https://sleeve.is-local.org/', liveLabel: 'Open app' },
+    links: { live: 'https://sleeve.is-local.org/', liveLabel: 'Open app', source: gh('Sleeve') },
     stack: ['React', 'TypeScript', 'Vite', 'Local storage'], print: 'sleeve.svg', tint: 'pink'
   },
   {
