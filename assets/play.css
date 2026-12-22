@@ -32,4 +32,4 @@
 .play-toggle.is-playing .play-toggle-icon{width:.7rem;height:.7rem;border:0;background:currentColor}
 .play-key,.play-status{font-size:var(--t-small);color:var(--ink-2)}
 .play-status{margin-left:auto}
-@media(max-width:599px){.play-chord{padding:.7rem .6rem;min-height:8.5rem}.play-roman,.play-notes{font-size:var(--t-mini)}.play-moods{display:grid;grid-template-columns:repeat(4,auto);width:100%}.play-mood span{padding-inline:.4rem;font-size:var(--t-small)}.play-status{margin-left:0;flex-basis:100%}}
+@media(max-width:37.4375em){.play-chord{padding:.7rem .6rem;min-height:8.5rem}.play-roman,.play-notes{font-size:var(--t-mini)}.play-moods{display:grid;grid-template-columns:repeat(4,auto);width:100%}.play-mood span{padding-inline:.4rem;font-size:var(--t-small)}.play-status{margin-left:0;flex-basis:100%}}
