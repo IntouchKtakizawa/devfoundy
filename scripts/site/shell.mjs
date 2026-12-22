@@ -66,6 +66,7 @@ export function header(page) {
     <a class="brand" href="${r}index.html" aria-label="DevFoundy home">${MARK}<span class="brand-word">DevFoundy<i>.</i></span></a>
     <nav class="top-nav" id="navigation" aria-label="Main navigation">
       ${links}
+      <a class="nav-contact" href="${r}contact.html"${page === 'contact.html' ? ' aria-current="page"' : ''}>Contact</a>
     </nav>
     <div class="top-tools">
       <button class="tool tool-search" type="button" data-palette data-src="${r}${asset('assets/js/palette.js')}" data-css="${r}${asset('assets/css/palette.css')}" data-index="${r}assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>

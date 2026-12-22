@@ -12,3 +12,5 @@ html:not(.js) .trailer-play{display:none}
 .trailer-label{left:calc(var(--edge) + var(--play) - 1px);padding-right:1.4rem;border-radius:0 var(--r-1) var(--r-1) 0;font-weight:600;line-height:1.3}
 .trailer-play:hover :is(.trailer-play-icon,.trailer-label){background:var(--orange-hot)}
 .trailer figcaption{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:.9rem;font-size:var(--t-small);color:var(--ink-2)}
+/* On a phone the label would cover the picture. The whole frame is the button, and its accessible name stays. */
+@media(max-width:34.9375em){.trailer-play{--play:44px;--edge:.75rem}.trailer-label{display:none}.trailer-play-icon{border-radius:var(--r-1)}}
