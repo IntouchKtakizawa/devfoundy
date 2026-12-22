@@ -127,7 +127,7 @@ a:hover>.i-right{transform:translateX(4px)}
 .brand{display:inline-flex;align-items:center;gap:.65rem;flex:none}
 .brand-word{font:800 1.45rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.075em;padding-right:.075em}
 .brand-word i{font-style:normal;color:var(--orange)}
-.brand .mark-spokes{transition:rotate var(--slow) var(--out)}
+.brand .mark-spokes{transform-origin:24px 24px;transition:rotate var(--slow) var(--out)}
 .brand:hover .mark-spokes{rotate:90deg}
 .top-nav{display:flex;align-items:center;gap:.25rem;margin-left:auto}
 .top-nav a{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:500;color:var(--ink-2);transition:color var(--fast)}
