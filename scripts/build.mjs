@@ -65,7 +65,16 @@ export function fill(page, html) {
   return seen;
 }
 
-/* Whole generated pages first, so the journal script sees them when it writes the sitemap. */
+/*
+ * The journal script runs on both sides of the page build. The homepage, product pages and search read
+ * post titles and dates from the files it writes, and its sitemap lists the pages written here.
+ */
+const runJournal = () => spawnSync(process.execPath, [join(ROOT, 'scripts/build-journal.mjs'), ...(CHECK ? ['--check'] : [])], { encoding: 'utf8' });
+if (!CHECK) {
+  const first = runJournal();
+  if (first.status) { process.stderr.write(first.stdout + first.stderr); process.exit(1); }
+}
+
 const generated = new Set();
 for (const module of await modules('pages')) {
   for (const { path, html, content } of await module.pages()) {
@@ -77,7 +86,14 @@ for (const module of await modules('pages')) {
 const written = [...readdirSync(ROOT).filter(f => f.endsWith('.html')), ...readdirSync(join(ROOT, 'blog')).filter(f => f.endsWith('.html')).map(f => `blog/${f}`)];
 for (const path of written) if (!generated.has(path)) write(path, fill(path, readFileSync(join(ROOT, path), 'utf8')));
 
-const journal = spawnSync(process.execPath, [join(ROOT, 'scripts/build-journal.mjs'), ...(CHECK ? ['--check'] : [])], { encoding: 'utf8' });
+/* A product removed or renamed in products.mjs would otherwise stay online. */
+const orphans = readdirSync(join(ROOT, 'products')).filter(f => f.endsWith('.html') && !generated.has(`products/${f}`));
+if (orphans.length) {
+  console.error(`No product produces these pages. Delete them, and redirect the address if it was public:\n${orphans.map(f => `products/${f}`).join('\n')}`);
+  process.exit(1);
+}
+
+const journal = runJournal();
 process.stdout.write(journal.stdout);
 process.stderr.write(journal.stderr);
 

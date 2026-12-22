@@ -105,6 +105,13 @@
       const target = event.target.closest('a[href^="#"]')?.hash;
       if (target && document.querySelector(target)?.hidden) clear();
     });
+    /* The same for a sheet chosen in the search dialog, which only changes the address. */
+    addEventListener('hashchange', () => {
+      const target = document.getElementById(location.hash.slice(1));
+      if (!target?.hidden) return;
+      clear();
+      target.scrollIntoView();
+    });
   }
 
   /* Mark the section being read in the index. */
