@@ -22,17 +22,18 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('./',l.href).href,page:'projects'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
 <link rel="icon" href="assets/prints/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="assets/css/catalogue.css?v=8b0f3e0a">
-<link rel="stylesheet" href="assets/music-player.css?v=ca782026">
+<link rel="stylesheet" href="assets/css/base.css?v=50913f02">
+<link rel="stylesheet" href="assets/css/catalogue.css?v=baef7119">
+<link rel="stylesheet" href="assets/music-player.css?v=b72ac8f1">
 <script src="assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="assets/js/i18n.js?v=db638478" defer></script>
-<script src="assets/js/shell.js?v=49a4bb90" defer></script>
-<script src="assets/js/catalogue.js?v=40d20eb9" defer></script>
+<script src="assets/js/shell.js?v=0715ac66" defer></script>
+<script src="assets/js/catalogue.js?v=41c1df04" defer></script>
 <!-- /df:head -->
 <!-- df:catalogue-head -->
 <link rel="stylesheet" href="assets/project-warning.css?v=1ce33a20">
@@ -54,7 +55,7 @@
       <a href="my-story">About</a>
     </nav>
     <div class="top-tools">
-      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=bc3d32af" data-css="assets/css/palette.css?v=bebac48f" data-index="assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=bc3d32af" data-css="assets/css/palette.css?v=855d4a7d" data-index="assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
       <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
       <a class="btn btn-ink top-cta" href="contact">Contact</a>
@@ -75,7 +76,8 @@
   <div class="finder-status"><label class="sr" for="finder-status">Status</label><select class="field" id="finder-status" name="status"><option value="">Any status</option><option value="live">Live</option><option value="beta">Beta</option><option value="demo">Demo</option><option value="building">In development</option><option value="research">Research</option></select></div>
 </form>
 <div class="page catalogue" data-catalogue data-view="browse">
-  <div class="result" data-result hidden><p role="status" data-count data-no-i18n></p><button class="link" type="button" data-reset>Clear filters</button></div>
+  <p class="sr" role="status" data-announce data-no-i18n></p>
+  <div class="result" data-result hidden><p data-count data-no-i18n aria-hidden="true"></p><button class="link" type="button" data-reset>Clear filters</button></div>
   <section class="main-products" aria-labelledby="main-title" data-group>
     <h2 class="sr" id="main-title">Main products</h2>
     <ul><li class="entry" id="stagewrite-ai" data-entry data-category="music" data-status="live" data-search="stagewrite studio stagewrite songwriting studio turn a musical idea into chord progressions and arrangements. music &amp; stage live react typescript web audio mit write change a chord build the band learn from the song tune up take it with you 作曲スタジオ 音楽のアイデアを、コード進行とアレンジに変えます。 音楽・舞台 書く コードを変える バンドを組む 曲から学ぶ チューニング 持ち出す pick genre mood generate progression keep chords like build band around phone desktop choose genres moods four eight three levels complexity locked stay put again type chord such f#m7b5 drag order transpose undo change tap hear see guitar ukulele piano shapes stagewrite suggests try instead simple swaps borrowed secondary dominants tritone substitutions sampled guitars bass drums there 16-step drum sequencer choice rhythms styles swing count-in metronome four-channel mixer does key tension moves across whole song tips plain language microphone tuner reference tones audio never leaves device songs local library share link copy chart export midi">

@@ -30,16 +30,21 @@
   /* Mobile menu: a full-height sheet below the bar. Without JavaScript the links simply stay visible. */
   const menu = document.querySelector('[data-menu]');
   const nav = document.getElementById('navigation');
-  const wide = matchMedia('(min-width: 900px)');
+  const wide = matchMedia('(min-width: 56.25em)');
   if (menu && nav) {
     menu.hidden = false;
     const setMenu = (open, focus) => {
       menu.setAttribute('aria-expanded', String(open));
       root.classList.toggle('menu-open', open);
-      for (const element of document.querySelectorAll('main, .foot')) element.inert = open;
+      for (const element of document.querySelectorAll('main, .foot, .skip')) element.inert = open;
       if (focus) menu.focus();
     };
-    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    menu.addEventListener('click', event => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      setMenu(open);
+      /* The links come before the button in the page, so a keyboard press moves up to the first one. */
+      if (open && !event.detail) nav.querySelector('a').focus();
+    });
     nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
     document.addEventListener('keydown', event => { if (event.key === 'Escape' && root.classList.contains('menu-open')) setMenu(false, true); });
     wide.addEventListener('change', () => setMenu(false));

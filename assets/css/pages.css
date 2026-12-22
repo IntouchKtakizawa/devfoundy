@@ -34,7 +34,7 @@ html:not(.js) .needs-js{display:none}
 .soon-art{justify-self:center;width:min(100%,27rem)}
 .soon-art figcaption{margin-top:1.75rem;text-align:center;font-size:var(--t-small);color:var(--ink-2)}
 
-@media(max-width:899px){
+@media(max-width:56.1875em){
   .lost{grid-template-columns:minmax(0,1fr);min-height:0}
   .lost>.spoke-art{max-width:30rem}
   .soon-art{justify-self:start;width:min(70%,18rem)}

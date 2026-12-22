@@ -5,14 +5,14 @@
 html:not(.js) .log-filter{display:none}
 .log-filter label{white-space:nowrap;font-size:var(--t-small);color:var(--ink-2)}
 .log-filter .field{appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23888480' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6.5 4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:16px}
-@media(min-width:900px){.log-hero{grid-template-columns:minmax(0,1fr) auto;align-items:end}.log-hero h1{grid-column:1/-1}}
+@media(min-width:56.25em){.log-hero{grid-template-columns:minmax(0,1fr) auto;align-items:end}.log-hero h1{grid-column:1/-1}}
 
 .log{padding-bottom:var(--section)}
 .month{display:grid;gap:1.25rem 3rem;padding-block:clamp(2rem,4vw,3.25rem);border-top:1px solid var(--line-2)}
 .month-head{align-self:start;display:grid;gap:.75rem}
 .month h2{font-size:clamp(1.5rem,2.4vw,2rem)}
 .month-head p{max-width:20rem;color:var(--ink-2);font-size:var(--t-small)}
-@media(min-width:900px){.month{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.month-head{position:sticky;top:calc(var(--bar) + 2rem)}}
+@media(min-width:56.25em){.month{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.month-head{position:sticky;top:calc(var(--bar) + 2rem)}}
 
 .release{padding-block:1.5rem;border-top:1px solid var(--line)}
 .release:first-child{padding-top:.2rem;border-top:0}

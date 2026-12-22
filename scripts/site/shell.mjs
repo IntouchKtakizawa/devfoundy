@@ -44,6 +44,8 @@ export function head(page, { css = [], js = [], music = true } = {}) {
     '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">',
     '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">',
     boot(page),
+    /* Inline because Chrome often looks for this before base.css arrives, then drops the transition with a console error. */
+    '<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>',
     `<link rel="icon" href="${r}assets/prints/mark.svg" type="image/svg+xml">`,
     `<link rel="apple-touch-icon" href="${r}assets/icon-180.png">`,
     `<link rel="preload" href="${r}assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>`,

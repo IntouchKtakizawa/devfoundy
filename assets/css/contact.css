@@ -49,11 +49,11 @@
 .elsewhere a:hover strong .i{color:var(--orange-text);transform:translate(2px,-2px)}
 .elsewhere span{color:var(--ink-2)}
 
-@media(max-width:899px){
+@media(max-width:56.1875em){
   .compose,.call,.elsewhere{grid-template-columns:minmax(0,1fr)}
   .letter{position:static;max-height:none}
 }
-@media(max-width:519px){
+@media(max-width:32.4375em){
   .topics label{flex:1 1 100%}
   .ask-pair{grid-template-columns:minmax(0,1fr);gap:1.5rem}
   .elsewhere a{grid-template-columns:minmax(0,1fr)}

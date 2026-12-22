@@ -5,7 +5,7 @@
   const { q, status } = form.elements;
   const entries = [...list.querySelectorAll('[data-entry]')];
   const groups = [...list.querySelectorAll('[data-group]')];
-  const result = list.querySelector('[data-result]'), count = list.querySelector('[data-count]'), empty = list.querySelector('[data-empty]');
+  const result = list.querySelector('[data-result]'), count = list.querySelector('[data-count]'), empty = list.querySelector('[data-empty]'), announce = list.querySelector('[data-announce]');
   const plain = text => text.normalize('NFKC').toLowerCase().trim();
   const has = (select, value) => [...select].some(o => o.value === value);
 
@@ -29,8 +29,8 @@
     list.dataset.view = on(state) ? 'list' : 'browse';
     result.hidden = !on(state) || !shown;
     empty.hidden = shown > 0;
-    /* Filled even while hidden, so the next change is always announced. */
-    count.textContent = shown === 1 ? DF.t('1 product') : shown ? DF.t('{n} products').replace('{n}', shown) : DF.t('No products match');
+    /* The visible count comes and goes, so a line that is always there does the announcing. */
+    announce.textContent = count.textContent = shown === 1 ? DF.t('1 product') : shown ? DF.t('{n} products').replace('{n}', shown) : DF.t('No products match');
   }
 
   function fromAddress() {

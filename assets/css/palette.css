@@ -45,7 +45,7 @@
 @keyframes palette-dim{from{opacity:0}}
 
 /* Phones: a full sheet, with a word instead of a key to close it. */
-@media(max-width:699px){
+@media(max-width:43.6875em){
   .palette{--row:56px;width:100%;height:var(--palette-h,100dvh);margin:0;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
   .palette-input{font-size:1rem}
   .palette-close{padding-inline:.35rem}

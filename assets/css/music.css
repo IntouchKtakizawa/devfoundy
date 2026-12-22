@@ -37,7 +37,7 @@ html:not(.js) .track{grid-template-columns:112px minmax(0,1fr) 3.2rem}
 .release-notes{display:grid;gap:.75rem;align-content:start;max-width:38rem}
 .release-credit{font-size:var(--t-lede);font-weight:600;line-height:1.4}
 
-@media(max-width:899px){
+@media(max-width:56.1875em){
   .release{grid-template:none/minmax(0,1fr);gap:2rem}
   .release-art{grid-area:auto}
   .track{grid-template:"art name play" auto "wave wave time" 40px/80px minmax(0,1fr) 48px;gap:.75rem 1rem;padding-block:1.25rem}
