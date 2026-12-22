@@ -104,16 +104,14 @@ function trailer(p) {
   return `<section class="film" id="trailer" aria-labelledby="film">
   <div class="page">
   <h2 id="film">${t('See it in a minute', '1分でわかるStageWrite')}</h2>
-  <figure class="trailer" data-trailer data-poster="${root}assets/prints/stagewrite-score-poster.svg" data-webm="${a}-1080p.webm" data-mp4="${a}-1080p.mp4" data-mp4-small="${a}-720p.mp4" data-label="StageWrite Studio trailer" data-label-ja="StageWrite Studio トレーラー">
-  <div class="trailer-frame"><img src="${root}assets/prints/stagewrite-score-poster.svg" alt="Illustration of a music score, metronome and piano keys" width="1440" height="810" loading="lazy" decoding="async"><button class="trailer-play" type="button" aria-label="Play the StageWrite Studio trailer (1 minute, with sound)"><span class="trailer-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.5v15l13-7.5z"/></svg></span><span class="trailer-label">Trailer · 1:00 · Sound on</span></button></div>
+  <figure class="trailer" data-trailer data-poster="${root}assets/trailer/stagewrite-showcase-1920.jpg" data-webm="${a}-1080p.webm" data-mp4="${a}-1080p.mp4" data-mp4-small="${a}-720p.mp4" data-label="StageWrite Studio trailer" data-label-ja="StageWrite Studio トレーラー">
+  <div class="trailer-frame"><img src="${root}assets/trailer/stagewrite-showcase-1280.jpg" srcset="${root}assets/trailer/stagewrite-showcase-768.jpg 768w, ${root}assets/trailer/stagewrite-showcase-1280.jpg 1280w, ${root}assets/trailer/stagewrite-showcase-1920.jpg 1920w" sizes="(max-width: 1440px) 92vw, 1300px" alt="" width="1920" height="1080" loading="lazy" decoding="async"><button class="trailer-play" type="button"><span class="trailer-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.5v15l13-7.5z"/></svg></span><span class="trailer-label">${t('Play the trailer: 1 minute, with sound', 'トレーラーを再生（1分・音声あり）')}</span></button></div>
   <figcaption><span>A one-minute film made in code with Remotion.</span><a href="${a}-1080p.mp4">Download MP4</a></figcaption>
   </figure>
   </div>
 </section>`;
 }
 t('StageWrite Studio trailer', 'StageWrite Studioのトレーラー');
-t('Play the StageWrite Studio trailer (1 minute, with sound)', 'StageWrite Studioのトレーラーを再生（1分・音声あり）');
-t('Trailer · 1:00 · Sound on', 'トレーラー · 1:00 · 音声あり');
 t('A one-minute film made in code with Remotion.', 'Remotionでコードから制作した1分間の映像です。');
 t('Download MP4', 'MP4をダウンロード');
 
