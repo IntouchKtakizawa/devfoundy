@@ -14,8 +14,15 @@ function searchText(p) {
   return [...head, ...ja, ...new Set(words.map(w => w.replace(/[.-]+$/, '')).filter(w => !SMALL.has(w)))].filter(Boolean).join(' ').normalize('NFKC').toLowerCase();
 }
 
-function entry(p, big) {
-  const sizes = big ? '(min-width: 900px) 55vw, 92vw' : '(min-width: 1100px) 400px, 160px';
+/* The first and sixth main products run the full width; the grid is in catalogue.css. */
+const SIZES = {
+  full: '(min-width: 900px) min(55vw, 860px), 92vw',
+  part: '(min-width: 900px) min(39vw, 576px), (min-width: 640px) 46vw, 92vw',
+  small: '(min-width: 1100px) 400px, 160px'
+};
+
+function entry(p, i, big) {
+  const sizes = big ? SIZES[i === 0 || i === 5 ? 'full' : 'part'] : SIZES.small;
   return `<li class="entry" id="${p.anchor}" data-entry data-category="${p.category}" data-status="${p.status}" data-search="${esc(searchText(p))}">
       ${media(p, '', { sizes, decorative: true, eager: p.flagship })}
       <div class="entry-text"><h3><a href="products/${p.slug}.html">${esc(p.name)}</a></h3><p class="entry-kind">${esc(p.kind)}</p><p class="entry-line">${esc(p.tagline)}</p></div>
@@ -36,11 +43,11 @@ export function catalogue() {
   <div class="result" data-result hidden><p role="status" data-count data-no-i18n></p><button class="link" type="button" data-reset>${t('Clear filters', '絞り込みを解除')}</button></div>
   <section class="main-products" aria-labelledby="main-title" data-group>
     <h2 class="sr" id="main-title">${t('Main products', '主なプロダクト')}</h2>
-    <ul>${main.map(p => entry(p, true)).join('\n    ')}</ul>
+    <ul>${main.map((p, i) => entry(p, i, true)).join('\n    ')}</ul>
   </section>
   <section class="more-products" aria-labelledby="more-title" data-group>
     <h2 id="more-title">${t('And the rest', 'そのほかのプロダクト')}</h2>
-    <div class="more-in"><ul>${rest.map(p => entry(p)).join('\n    ')}</ul>
+    <div class="more-in"><ul>${rest.map((p, i) => entry(p, i)).join('\n    ')}</ul>
     <div class="preview" data-preview aria-hidden="true">${media(rest[0], '', { decorative: true, named: false, sizes: '400px' })}</div></div>
   </section>
   <div class="empty" data-empty hidden><h2>${t('Nothing here by that name', '見つかりませんでした')}</h2><p>${t('Try a shorter word, or look through everything.', '短い言葉で試すか、一覧からお探しください。')}</p><button class="btn btn-line" type="button" data-reset>${t('Show all products', 'すべてのプロダクトを表示')}</button></div>
