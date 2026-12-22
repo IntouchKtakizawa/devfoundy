@@ -24,7 +24,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
 .dial-wheel svg{width:100%;height:100%;fill:#201f22;rotate:calc(var(--at) + var(--turn,0)*-45deg);transition:rotate 720ms cubic-bezier(.6,-.05,.2,1.14)}
 .dial-spoke-names{fill:var(--orange);font-size:1.95px;font-weight:650;letter-spacing:-.03em;text-anchor:end}
 .js .dial-wheel{cursor:pointer}
-.dial-side{grid-column:2;position:relative;display:grid;gap:1rem;align-content:center;min-width:0;padding:clamp(1rem,1.8vw,1.75rem) clamp(1rem,1.8vw,1.75rem) clamp(1.25rem,2vw,2rem) 0}
+.dial-side{grid-column:2;position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-content:center;min-width:0;padding:clamp(1rem,1.8vw,1.75rem) clamp(1rem,1.8vw,1.75rem) clamp(1.25rem,2vw,2rem) 0}
 .dial-names{display:flex;justify-content:space-between;margin-inline:-.7rem}
 .dial-names a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .7rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:600;white-space:nowrap;transition:background var(--fast),color var(--fast)}
 .dial-names a:hover{background:var(--line)}
@@ -55,6 +55,13 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
   @keyframes dial-cut{from{clip-path:inset(var(--cut-top) 0 var(--cut-end) 0)}to{clip-path:inset(0)}}
   @keyframes dial-slide{from{transform:translateY(var(--cut-from))}}
   @keyframes dial-copy{from{opacity:0;transform:translateY(10px)}}
+}
+/* Beside the wheel the eight names need about 720px; until there is room they take two rows. */
+@media(min-width:1000px) and (max-width:1279px){
+  .dial-names{flex-wrap:wrap;justify-content:flex-start}
+  .dial-copy{grid-template-columns:minmax(0,1fr)}
+  .dial-do,.dial-state{justify-content:flex-start}
+  .dial-state{order:-1}
 }
 @media(max-width:999px){
   .dial{--at:90deg;--wheel:clamp(400px,96vw,820px);display:block;padding-top:calc(var(--wheel)*.285)}

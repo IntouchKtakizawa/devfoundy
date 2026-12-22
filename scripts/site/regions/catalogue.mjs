@@ -32,7 +32,8 @@ export function catalogue() {
   <div class="finder-status"><label class="sr" for="finder-status">Status</label><select class="field" id="finder-status" name="status"><option value="">${t('Any status', 'すべての状況')}</option>${Object.entries(STATUS).filter(([id]) => used.has(id)).map(([id, s]) => `<option value="${id}">${s.name}</option>`).join('')}</select></div>
 </form>
 <div class="page catalogue" data-catalogue data-view="browse">
-  <div class="result" data-result hidden><p role="status" data-count data-no-i18n></p><button class="link" type="button" data-reset>${t('Clear filters', '絞り込みを解除')}</button></div>
+  <p class="sr" role="status" data-announce data-no-i18n></p>
+  <div class="result" data-result hidden><p data-count data-no-i18n aria-hidden="true"></p><button class="link" type="button" data-reset>${t('Clear filters', '絞り込みを解除')}</button></div>
   <section class="main-products" aria-labelledby="main-title" data-group>
     <h2 class="sr" id="main-title">${t('Main products', '主なプロダクト')}</h2>
     <ul>${main.map(p => entry(p, true)).join('\n    ')}</ul>
