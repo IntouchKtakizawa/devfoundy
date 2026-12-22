@@ -1,1 +1,60 @@
+/* Contact page: a form on the left that writes the letter on the right. */
+.contact-head{display:grid;gap:1.25rem;padding-block:clamp(2.25rem,5vw,4rem) clamp(2.25rem,4.5vw,3.75rem)}
+.compose{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.compose-form{display:grid;gap:1.5rem;min-width:0}
+.topics{display:flex;flex-wrap:wrap;gap:.5rem;min-width:0;margin:0 0 .5rem;padding:0;border:0}
+.topics legend{margin-bottom:.9rem;padding:0;font-size:var(--t-3);font-weight:650;letter-spacing:-.018em}
+.topics label{position:relative;cursor:pointer}
+/* The real radio covers its label, so it takes the click, the focus and the arrow keys. */
+.topics input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.topics span{display:block;padding:.65rem 1rem;border:1px solid var(--line-2);border-radius:var(--r-1);font-size:1rem;font-weight:500;line-height:1.4;transition:background var(--fast),color var(--fast),border-color var(--fast)}
+.topics input:hover+span{border-color:var(--ink)}
+.topics input:checked+span{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.topics input:focus-visible+span{outline:2px solid var(--orange-text);outline-offset:3px}
 
+.ask{display:grid;gap:.45rem;min-width:0}
+.ask label{font-weight:600}
+.ask-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.ask textarea{display:block;resize:vertical;line-height:1.55;field-sizing:content;min-height:7rem;max-height:60vh}
+.ask select{appearance:none;padding-right:2.75rem;background-image:linear-gradient(45deg,transparent 50%,var(--ink-2) 50%),linear-gradient(-45deg,transparent 50%,var(--ink-2) 50%);background-size:6px 6px;background-position:right 1.3rem center,right 1rem center;background-repeat:no-repeat}
+.aside{color:var(--ink-2)}
+
+.letter{position:sticky;top:calc(var(--bar) + 1.5rem);display:flex;flex-direction:column;min-width:0;max-height:calc(100dvh - var(--bar) - 3rem - var(--mp-dock-space,0px));padding:clamp(1.25rem,2vw,1.75rem);border-radius:var(--r-3);background:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.letter h2{font-size:var(--t-3);letter-spacing:-.018em;line-height:1.2;margin-bottom:1rem}
+.letter dl div{display:grid;grid-template-columns:5rem minmax(0,1fr);gap:.75rem;padding-block:.6rem;border-top:1px solid var(--line);font-size:var(--t-small)}
+.letter dt{color:var(--ink-2)}
+.letter dd{overflow-wrap:anywhere;font-weight:550}
+.letter-body{flex:1 1 auto;min-height:9rem;overflow-y:auto;padding-block:1.1rem;border-block:1px solid var(--line);line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.letter-body.is-empty{color:var(--ink-2)}
+.letter-send{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.letter-send .btn{flex:1 1 auto}
+.letter-note{margin-top:.9rem;font-size:var(--t-small);line-height:1.5;color:var(--ink-2)}
+.letter-note:empty{display:none}
+.letter-note[role="status"]{color:var(--ink);font-weight:550}
+
+/* Without the script there is nothing to compose with, so plain email links take over. */
+.js .plain,html:not(.js) .compose{display:none}
+.plain ul{display:grid;gap:.25rem;margin-bottom:1.5rem;font-size:var(--t-3)}
+.plain .link{padding-block:.5rem}
+
+.call,.elsewhere{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:1.25rem clamp(2rem,6vw,6rem)}
+.call{margin-top:var(--section)}
+.call>div{display:grid;gap:1rem;justify-items:start;font-size:var(--t-lede);line-height:1.5}
+.elsewhere{margin-block:var(--section)}
+.elsewhere li{border-top:1px solid var(--line)}
+.elsewhere li:last-child{border-bottom:1px solid var(--line)}
+.elsewhere a{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:.25rem 1.5rem;align-items:baseline;padding-block:1.15rem}
+.elsewhere strong{display:inline-flex;align-items:center;gap:.45rem;font-weight:600;font-size:1.125rem}
+.elsewhere strong .i{color:var(--ink-3)}
+.elsewhere a:hover strong .i{color:var(--orange-text);transform:translate(2px,-2px)}
+.elsewhere span{color:var(--ink-2)}
+
+@media(max-width:899px){
+  .compose,.call,.elsewhere{grid-template-columns:minmax(0,1fr)}
+  .letter{position:static;max-height:none}
+}
+@media(max-width:519px){
+  .topics label{flex:1 1 100%}
+  .ask-pair{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  .elsewhere a{grid-template-columns:minmax(0,1fr)}
+}
