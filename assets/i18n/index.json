@@ -17,7 +17,6 @@
  "Discover music, rate songs and albums, and keep a listening journal.": "音楽を見つけ、曲やアルバムを評価し、リスニング日記をつけられます。",
  "Plan your workouts, log each set, and follow your progress.": "ワークアウトを計画し、各セットを記録し、成長を追いかけましょう。",
  "Explore DevFoundy Academy": "DevFoundy Academyを見る",
- "An independent software studio in Bangkok, run by Kenta Takizawa. Built out of curiosity.": "バンコクを拠点に、Kenta Takizawaが運営する独立系ソフトウェアスタジオ。好奇心から生まれました。",
  "A little more about me.": "もう少し、私について。",
  "Drums, guitar & the songs I keep coming back to.": "ドラム、ギター、何度も聴きたくなる曲。",
  "Music is a big part of my everyday life. I play drums and guitar, and I enjoy both performing and exploring my own musical ideas. I’m especially drawn to alternative rock and bands such as Radiohead, Muse, and Linkin Park, though I also listen to artists like Laufey and Daniel Caesar. A melody, bass line, or drum part can be enough to make a song stick with me. That interest also feeds into StageWrite Studio, my music-writing project.": "音楽は日常の大きな一部です。ドラムとギターを演奏し、パフォーマンスも自分の音楽的なアイデアを試すことも楽しんでいます。特にRadiohead、Muse、Linkin Parkなどのオルタナティブロックが好きですが、LaufeyやDaniel Caesarも聴きます。メロディー、ベースライン、ドラムの一節が心に残ることもあります。この興味は作曲プロジェクトのStageWrite Studioにもつながっています。",
@@ -143,5 +142,6 @@
  "FoundyChess analysing an Italian Game after six moves, with Stockfish's best lines, the move list and a written note on the last move.": "FoundyChessでイタリアンゲームの6手目までを解析している画面。Stockfishの最善手順、棋譜、最後の手への解説が表示されている。",
  "A Foundy Flashcards multiple choice question from the starter deck with four numbered answers.": "Foundy Flashcardsのスターターデッキから出題された選択問題。番号付きの答えが4つ並ぶ。",
  "Sleeve's Insights page in light theme: 8 records rated, an 8.3 average, 5 genres and bars for the highest-rated genres.": "Sleeveのインサイト画面（ライトテーマ）。評価したレコード8枚、平均8.3、5ジャンルと、評価の高いジャンルの棒グラフが表示されている。",
- "A KineticForm workout in progress: two goblet squat sets ticked off in green, a third ready, and a rest timer at 1:28.": "KineticFormでトレーニング中の画面。ゴブレットスクワットの2セットが緑で完了済みになり、3セット目が待機中、休憩タイマーは1:28。"
+ "A KineticForm workout in progress: two goblet squat sets ticked off in green, a third ready, and a rest timer at 1:28.": "KineticFormでトレーニング中の画面。ゴブレットスクワットの2セットが緑で完了済みになり、3セット目が待機中、休憩タイマーは1:28。",
+ "FoundyFit's overview with a level 2 badge, a completed daily check-in, 45 active minutes this week and the orange mascot.": "FoundyFitの概要画面。レベル2のバッジ、完了したデイリーチェックイン、今週の運動時間45分、オレンジ色のマスコットが表示されている。"
 }

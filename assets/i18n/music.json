@@ -1,7 +1,5 @@
 {
  "DevFoundy Music — DevFoundy": "DevFoundy Music — DevFoundy",
- "Skip to music": "音楽コンテンツへスキップ",
- "Music": "ミュージック",
  "Where technology meets creativity.": "テクノロジーと創造性が出会う場所。",
  "Music sits alongside the apps, websites and learning resources in the DevFoundy creative ecosystem.": "音楽は、アプリ、ウェブサイト、学習リソースと並ぶ、DevFoundyのクリエイティブな活動のひとつです。",
  "Creative Direction — Kenta Takizawa": "クリエイティブディレクション — Kenta Takizawa",
@@ -17,8 +15,6 @@
  "Shattered Truths cover art: a pane shattered from an off-centre impact into cream and orange shards on indigo": "Shattered Truthsのカバーアート：藍色の背景で、中心からずれた衝撃点からクリーム色とオレンジの破片に砕けた板",
  "Dark Experiment cover art: green scan lines bending around an orange disc on black": "Dark Experimentのカバーアート：黒の背景でオレンジの円を避けて曲がる緑の走査線",
  "The Reflection cover art: nested arches mirrored in broken slices below a horizon": "The Reflectionのカバーアート：重なるアーチが地平線の下で途切れた帯となって映る",
- "DevFoundy. Created by Kenta.": "DevFoundy · Kenta制作",
- "Back to top ↑": "ページ上部へ ↑",
  "Who Am I cover art: concentric orange, cream, indigo and pink rings split by a dark vertical line": "Who Am Iのカバーアート：中心のずれたオレンジ、クリーム、藍、ピンクの輪を暗い縦線が分ける",
  "Explosive alt rock": "エクスプローシブ・オルタナロック",
  "Play Who Am I": "「Who Am I」を再生",
@@ -31,5 +27,11 @@
  "Relic of Time cover art: an hourglass built from cream and orange bands": "Relic of Timeのカバーアート：クリーム色とオレンジの帯でできた砂時計",
  "Deathcore": "デスコア",
  "Play Relic of Time": "「Relic of Time」を再生",
- "Listen to DevFoundy Music: AI-assisted rock and metal tracks with creative direction by Kenta Takizawa, part of the DevFoundy creative ecosystem.": "DevFoundy Musicを聴く：Kenta Takizawaがクリエイティブディレクションを手がけた、AIを活用して制作したロックとメタルの楽曲。DevFoundyのクリエイティブな活動の一部です。"
+ "Listen to DevFoundy Music: AI-assisted rock and metal tracks with creative direction by Kenta Takizawa, part of the DevFoundy creative ecosystem.": "DevFoundy Musicを聴く：Kenta Takizawaがクリエイティブディレクションを手がけた、AIを活用して制作したロックとメタルの楽曲。DevFoundyのクリエイティブな活動の一部です。",
+ "DevFoundy Music": "DevFoundy Music",
+ "Play Shattered Truths": "「Shattered Truths」を再生",
+ "Play Dark Experiment": "「Dark Experiment」を再生",
+ "Play The Reflection": "「The Reflection」を再生",
+ "Credits": "クレジット",
+ "The player keeps your place when you move to another page of the site.": "サイト内のほかのページに移動しても、続きから再生できます。"
 }

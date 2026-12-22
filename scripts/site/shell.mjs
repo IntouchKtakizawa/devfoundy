@@ -35,7 +35,7 @@ export function head(page, { css = [], js = [], music = true } = {}) {
   const player = music ? [
     `<link rel="stylesheet" href="${r}${asset('assets/music-player.css')}">`,
     `<script src="${r}${asset('assets/music/tracks.js')}" defer></script>`,
-    `<script src="${r}${asset('assets/music-player.js')}" defer></script>`
+    `<script src="${r}${asset('assets/music-player.js')}" data-full="${r}${asset('assets/music-player-full.js')}" defer></script>`
   ] : [];
   return [
     boot(page),
@@ -61,8 +61,8 @@ export function header(page) {
       ${links}
     </nav>
     <div class="top-tools">
-      <button class="tool tool-search" type="button" data-palette data-src="${r}${asset('assets/js/palette.js')}" data-css="${r}${asset('assets/css/palette.css')}" data-index="${r}assets/search.json" aria-haspopup="dialog" aria-label="Search the site" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd>⌘K</kbd></button>
-      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" aria-label="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-search" type="button" data-palette data-src="${r}${asset('assets/js/palette.js')}" data-css="${r}${asset('assets/css/palette.css')}" data-index="${r}assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
       <a class="btn btn-ink top-cta" href="${r}contact.html"${page === 'contact.html' ? ' aria-current="page"' : ''}>Contact</a>
       <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
