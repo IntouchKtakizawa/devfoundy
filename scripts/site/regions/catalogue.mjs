@@ -1,8 +1,9 @@
 /* Regions for projects.html. Everything is in the HTML; assets/js/catalogue.js only filters it. */
 import { esc, right, SITE } from '../lib.mjs';
+import { crumbs, jsonLd, ORG } from '../social.mjs';
 import { CATEGORIES, CONCEPTS, STATUS } from '../products.mjs';
 import { JA, t } from '../pages/parts/ja.mjs';
-import { category, extra, ld, links, media, products, status } from '../pages/parts/media.mjs';
+import { category, extra, links, media, products, status } from '../pages/parts/media.mjs';
 
 /* What a search can match, in both languages. Long copy is reduced to its distinct words. */
 const SMALL = new Set('the and for with your you that this from are has have can its into when what each every one own not but they them their then than also only more most any all out how who'.split(' '));
@@ -13,8 +14,15 @@ function searchText(p) {
   return [...head, ...ja, ...new Set(words.map(w => w.replace(/[.-]+$/, '')).filter(w => !SMALL.has(w)))].filter(Boolean).join(' ').normalize('NFKC').toLowerCase();
 }
 
-function entry(p, big) {
-  const sizes = big ? '(min-width: 900px) 55vw, 92vw' : '(min-width: 1100px) 400px, 160px';
+/* The first and sixth main products run the full width; the grid is in catalogue.css. */
+const SIZES = {
+  full: '(min-width: 900px) min(55vw, 860px), 92vw',
+  part: '(min-width: 900px) min(39vw, 576px), (min-width: 640px) 46vw, 92vw',
+  small: '(min-width: 1100px) 400px, 160px'
+};
+
+function entry(p, i, big) {
+  const sizes = big ? SIZES[i === 0 || i === 5 ? 'full' : 'part'] : SIZES.small;
   return `<li class="entry" id="${p.anchor}" data-entry data-category="${p.category}" data-status="${p.status}" data-search="${esc(searchText(p))}">
       ${media(p, '', { sizes, decorative: true, eager: p.flagship })}
       <div class="entry-text"><h3><a href="products/${p.slug}.html">${esc(p.name)}</a></h3><p class="entry-kind">${esc(p.kind)}</p><p class="entry-line">${esc(p.tagline)}</p></div>
@@ -35,11 +43,11 @@ export function catalogue() {
   <div class="result" data-result hidden><p role="status" data-count data-no-i18n></p><button class="link" type="button" data-reset>${t('Clear filters', '絞り込みを解除')}</button></div>
   <section class="main-products" aria-labelledby="main-title" data-group>
     <h2 class="sr" id="main-title">${t('Main products', '主なプロダクト')}</h2>
-    <ul>${main.map(p => entry(p, true)).join('\n    ')}</ul>
+    <ul>${main.map((p, i) => entry(p, i, true)).join('\n    ')}</ul>
   </section>
   <section class="more-products" aria-labelledby="more-title" data-group>
     <h2 id="more-title">${t('And the rest', 'そのほかのプロダクト')}</h2>
-    <div class="more-in"><ul>${rest.map(p => entry(p)).join('\n    ')}</ul>
+    <div class="more-in"><ul>${rest.map((p, i) => entry(p, i)).join('\n    ')}</ul>
     <div class="preview" data-preview aria-hidden="true">${media(rest[0], '', { decorative: true, named: false, sizes: '400px' })}</div></div>
   </section>
   <div class="empty" data-empty hidden><h2>${t('Nothing here by that name', '見つかりませんでした')}</h2><p>${t('Try a shorter word, or look through everything.', '短い言葉で試すか、一覧からお探しください。')}</p><button class="btn btn-line" type="button" data-reset>${t('Show all products', 'すべてのプロダクトを表示')}</button></div>
@@ -63,8 +71,8 @@ export const catalogueConcepts = () => `<section class="page future" id="future"
 </section>`;
 
 export const catalogueHead = () => `${extra('', 'project-warning')}
-${ld({ '@graph': [
-  { '@type': 'CollectionPage', '@id': `${SITE}projects#page`, name: 'Products', url: `${SITE}projects`, publisher: { '@type': 'Organization', '@id': `${SITE}#org`, name: 'DevFoundy', url: SITE },
+${jsonLd({ '@graph': [
+  { '@type': 'CollectionPage', '@id': `${SITE}projects#page`, name: 'Products', url: `${SITE}projects`, publisher: ORG,
     mainEntity: { '@type': 'ItemList', numberOfItems: products.length, itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${SITE}products/${p.slug}` })) } },
-  { '@type': 'BreadcrumbList', itemListElement: [['DevFoundy', SITE], ['Products', `${SITE}projects`]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) }
+  crumbs([['DevFoundy', 'index.html'], ['Products', 'projects.html']])
 ] })}`;

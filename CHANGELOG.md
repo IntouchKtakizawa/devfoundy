@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.0 (not published yet)
+
+### Added
+- A page for each of the 21 products, a changelog page and a contact page that prepares an email for you to send.
+- Search across products, pages, journal posts and courses, opened from the header or with Cmd/Ctrl K.
+- Sharing images for the site and every product, a home-screen icon, and breadcrumb and product data for search engines.
+- `scripts/build.mjs`, which fills in the shared header, footer, product and journal parts, and `scripts/serve.mjs`, a preview that answers like the live host.
+
+### Changed
+- New design for every page in light and dark, set in DF Sans, with real product screenshots.
+- Journal pages redesigned, with a contents list in longer articles.
+- Japanese text moved to one file per page, downloaded only by visitors who choose Japanese.
+- The full music player is downloaded only when it is needed.
+- Links between pages go straight to the served address instead of through a redirect.
+
+### Removed
+- The styles, scripts and translation files of the previous design. Addresses and links to sections still work.
+
 ## 2.2 (2026-12-22)
 
 ### Added

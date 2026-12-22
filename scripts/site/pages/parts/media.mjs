@@ -82,5 +82,4 @@ export function links(p, { primary = 'btn', secondary = 'link' } = {}) {
 /* The "before you continue" dialog and the trailer live outside assets/css and assets/js. */
 export const extra = (root, name) => `<link rel="stylesheet" href="${root}${asset(`assets/${name}.css`)}">\n<script src="${root}${asset(`assets/${name}.js`)}" defer></script>`;
 
-export const ld = data => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c')}</script>`;
 export const names = products.flatMap(p => [p.name, p.short, ...(p.d.also || [])]);

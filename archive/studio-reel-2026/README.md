@@ -43,6 +43,8 @@ Move the files back to `assets/reel/`. Then put this section in `index.html`, be
 </section>
 ```
 
+`assets/studio-home.css` and `assets/language.js` were removed in version 3.0 of the site. Use `assets/css/home.css` and `assets/i18n/index.json` instead, and adapt the rules to the current design tokens.
+
 The section also needs these rules in `assets/studio-home.css`:
 
 ```css

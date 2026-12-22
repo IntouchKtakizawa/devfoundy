@@ -1,8 +1,8 @@
 /* Changelog: months on the left, releases on the right. */
 .log-hero{display:grid;gap:1.5rem 3rem;padding-block:clamp(3rem,7vw,6.5rem) clamp(2.5rem,5vw,4.5rem)}
 .log-hero h1{font-size:var(--t-hero);line-height:.95}
-.js .log-filter{display:flex}
-.log-filter{display:none;align-items:center;gap:.9rem;max-width:22rem}
+.log-filter{display:flex;align-items:center;gap:.9rem;max-width:22rem}
+html:not(.js) .log-filter{display:none}
 .log-filter label{white-space:nowrap;font-size:var(--t-small);color:var(--ink-2)}
 .log-filter .field{appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23888480' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6.5 4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:16px}
 @media(min-width:900px){.log-hero{grid-template-columns:minmax(0,1fr) auto;align-items:end}.log-hero h1{grid-column:1/-1}}

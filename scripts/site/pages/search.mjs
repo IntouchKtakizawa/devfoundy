@@ -4,14 +4,15 @@
  * Each entry: g group, t title, s second line, d description, k extra search
  * words, u address, x status, i picture, c picture field. Japanese for t, s and
  * d sits beside them as tj, sj and dj. An address with ":" is another site;
- * "do:" runs an action in palette.js. Everything else is from the site root.
+ * "do:" runs an action in palette.js. Everything else is from the site root,
+ * written without ".html" as the live host serves it.
  *
  * Japanese comes from the page dictionaries, so a title reads the same here as
  * on its page. assets/i18n/palette.json covers what only the palette says.
  */
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { read, ROOT } from '../lib.mjs';
+import { bare, read, ROOT } from '../lib.mjs';
 import { PRODUCTS } from '../products.mjs';
 
 const ACADEMY = 'https://devfoundyacadamy.is-cool.dev/';
@@ -96,5 +97,6 @@ export function pages() {
       g: 'open', t: `Open ${p.name}`, tj: `${ja[p.name] || p.name}を開く`, u: p.links.live, k: `launch app live start ${p.short} ${p.slug} アプリ`
     }))
   ];
-  return [{ path: 'assets/search.json', content: `[\n${items.map(item => JSON.stringify(item)).join(',\n')}\n]\n` }];
+  const address = u => u.replace(/^[\w/-]+\.html/, page => bare(page) || './');
+  return [{ path: 'assets/search.json', content: `[\n${items.map(item => JSON.stringify({ ...item, u: address(item.u) })).join(',\n')}\n]\n` }];
 }

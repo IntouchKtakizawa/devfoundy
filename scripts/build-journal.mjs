@@ -14,10 +14,11 @@
  */
 import { readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { esc, has, MARK, out, read, right, ROOT, rootOf, SITE } from './site/lib.mjs';
+import { cleanLinks, esc, has, MARK, out, pageUrl, read, right, ROOT, rootOf, SITE } from './site/lib.mjs';
 import { OLD_NOTEBOOK, POSTS, SERIES, START_HERE } from './site/posts.mjs';
 import { bySlug as products } from './site/products.mjs';
 import { picture, shots } from './site/shots.mjs';
+import { crumbs, jsonLd, ORG, PERSON, shareImage, social } from './site/social.mjs';
 
 const CHECK = process.argv.includes('--check');
 
@@ -50,10 +51,11 @@ function region(html, name, content, file) {
   return `${html.slice(0, from + open.length)}\n${content}\n${html.slice(to)}`;
 }
 
-const pageUrl = path => SITE + path.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
-
 const outputs = [];
-const output = (path, content) => outputs.push({ path, content, changed: !has(path) || read(path) !== content });
+function output(path, text) {
+  const content = path.endsWith('.html') ? cleanLinks(text) : text;
+  outputs.push({ path, content, changed: !has(path) || read(path) !== content });
+}
 
 const english = options => time => new Date(time).toLocaleDateString('en-US', { timeZone: 'UTC', ...options });
 const fullDate = english({ year: 'numeric', month: 'long', day: 'numeric' });
@@ -68,31 +70,9 @@ const minutes = post => patterned(`${post.minutes} min`, `${post.minutes}分`);
 const place = (n, total) => patterned(`${n} of ${total}`, `全${total}回の${n}回目`);
 const time = post => `<time datetime="${post.iso}">${dateText(post)}</time>`;
 
-/* `<` is escaped so that no title can close the script element. */
-const jsonLd = data => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c')}</script>`;
-const PERSON = { '@type': 'Person', name: 'Kenta Takizawa', url: pageUrl('my-story.html') };
-const PUBLISHER = { '@type': 'Organization', name: 'DevFoundy', url: SITE };
-const SHARE_IMAGE = `${SITE}assets/og/journal.jpg`;
-
-function social({ path, title, description, type, extra = [] }) {
-  return [
-    `<link rel="canonical" href="${pageUrl(path)}">`,
-    `<meta property="og:type" content="${type}">`,
-    '<meta property="og:site_name" content="DevFoundy">',
-    `<meta property="og:title" content="${esc(title)}">`,
-    `<meta property="og:description" content="${esc(description)}">`,
-    `<meta property="og:url" content="${pageUrl(path)}">`,
-    `<meta property="og:image" content="${SHARE_IMAGE}">`,
-    ...extra,
-    '<meta name="twitter:card" content="summary_large_image">',
-    `<link rel="alternate" type="application/rss+xml" title="${JOURNAL_NAME}" href="${rootOf(path)}feed.xml">`
-  ].join('\n');
-}
-
-const crumbs = list => ({
-  '@type': 'BreadcrumbList',
-  itemListElement: list.map(([name, path], index) => ({ '@type': 'ListItem', position: index + 1, name, item: pageUrl(path) }))
-});
+const FEED_LINK = path => `<link rel="alternate" type="application/rss+xml" title="${JOURNAL_NAME}" href="${rootOf(path)}feed.xml">`;
+/* One picture for every post: see "Sharing images" in WEBSITE.md. */
+const SHARE_IMAGE = shareImage('journal');
 
 /* ---------- read the posts ---------- */
 
@@ -173,19 +153,20 @@ function postHead(post) {
     `<meta name="description" content="${esc(description)}">`,
     `<title>${esc(post.pageTitle || `${post.title} — The DevFoundy Journal`)}</title>`,
     social({
-      path: post.path, title: post.title, description, type: 'article',
+      path: post.path, title: post.title, description, type: 'article', image: 'journal',
       extra: [
         `<meta property="article:published_time" content="${post.iso}">`,
         `<meta property="article:author" content="${PERSON.url}">`,
         `<meta property="article:section" content="${esc(post.category)}">`
       ]
     }),
+    FEED_LINK(post.path),
     jsonLd({
       '@graph': [
         {
           '@type': 'BlogPosting', headline: post.title, description, datePublished: post.iso, inLanguage: 'en',
           url, mainEntityOfPage: { '@type': 'WebPage', '@id': url }, image: SHARE_IMAGE,
-          articleSection: post.category, wordCount: post.words, author: PERSON, publisher: PUBLISHER,
+          articleSection: post.category, wordCount: post.words, author: PERSON, publisher: ORG,
           isPartOf: { '@type': 'Blog', name: JOURNAL_NAME, url: pageUrl('journal.html') }
         },
         crumbs([['DevFoundy', 'index.html'], ['Journal', 'journal.html'], [post.title, post.path]])
@@ -364,12 +345,13 @@ ${months(oldNotes, 5)}
 const journalSource = read('journal.html');
 const journalAbout = decode(journalSource.match(/<meta name="description" content="([^"]*)"/)?.[1] || fail('journal.html has no description'));
 let journal = region(journalSource, 'head', [
-  social({ path: 'journal.html', title: 'Journal — DevFoundy', description: journalAbout, type: 'website' }),
+  social({ path: 'journal.html', title: 'Journal — DevFoundy', description: journalAbout, image: 'journal' }),
+  FEED_LINK('journal.html'),
   jsonLd({
     '@graph': [
       {
         '@type': 'Blog', name: JOURNAL_NAME, description: JOURNAL_ABOUT, url: pageUrl('journal.html'), inLanguage: 'en',
-        author: PERSON, publisher: PUBLISHER,
+        author: PERSON, publisher: ORG,
         blogPost: posts.slice(0, FEED_LENGTH).map(post => ({ '@type': 'BlogPosting', headline: post.title, url: pageUrl(post.path), datePublished: post.iso }))
       },
       crumbs([['DevFoundy', 'index.html'], ['Journal', 'journal.html']])
@@ -433,8 +415,10 @@ for (const { path, content } of outputs.filter(item => item.path.endsWith('.html
   for (const [, href] of content.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(?:[a-z]+:|\/\/)/i.test(href)) continue;
     const [file, hash] = decode(href).split('#');
-    const target = file ? join(dirname(path), file.split('?')[0]) : path;
-    if (!known.has(target) && !has(target)) fail(`${path} links to ${href}, which does not exist`);
+    const name = file && join(dirname(path), file.split('?')[0]);
+    /* "journal" is journal.html, and "../" is the homepage. */
+    const target = !file ? path : [name, `${name}.html`, join(name, 'index.html')].find(item => /\.\w+$/.test(item) && (known.has(item) || has(item)));
+    if (!target) fail(`${path} links to ${href}, which does not exist`);
     if (hash && target === path && !content.includes(`id="${hash}"`)) fail(`${path} links to #${hash}, which is not on the page`);
   }
 }

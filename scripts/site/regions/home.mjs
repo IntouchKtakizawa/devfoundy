@@ -3,8 +3,10 @@ import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { asset, date, EMAIL, esc, has, out, read, right, ROOT, rootOf, SITE } from '../lib.mjs';
 import { bySlug, core, RELEASES, STATUS } from '../products.mjs';
+import { products } from '../pages/parts/media.mjs';
 import { SOCIAL } from '../shell.mjs';
 import { picture, shots } from '../shots.mjs';
+import { jsonLd, ORG, PERSON } from '../social.mjs';
 import { TESTIMONIALS } from '../testimonials.mjs';
 
 const DIAL_SIZES = '(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px';
@@ -29,25 +31,20 @@ export function homeHead(page) {
   ].filter(Boolean).join('\n');
 }
 
-const APP_CATEGORY = { music: 'MultimediaApplication', productivity: 'BusinessApplication', learning: 'EducationalApplication', fitness: 'HealthApplication', games: 'GameApplication' };
-
 export function homeJsonld() {
-  const org = `${SITE}#org`;
-  const items = core.map((p, i) => ({
+  /* `products` carries the corrections in product-details.mjs, so this says the same as each product page. */
+  const items = products.filter(p => p.core).map((p, i) => ({
     '@type': 'ListItem', position: i + 1,
     item: {
-      '@type': p.slug === 'academy' ? 'WebSite' : 'SoftwareApplication',
-      name: p.name, description: p.tagline, url: `${SITE}products/${p.slug}`, sameAs: p.links.live,
-      ...(p.slug !== 'academy' && { applicationCategory: APP_CATEGORY[p.category], operatingSystem: 'Web browser', ...(p.version && { softwareVersion: p.version }) }),
-      publisher: { '@id': org }
+      ...p.d.schema, '@id': `${SITE}products/${p.slug}#product`, name: p.name, description: p.d.description,
+      url: `${SITE}products/${p.slug}`, sameAs: p.links.live, ...(p.version && { softwareVersion: p.version }), publisher: { '@id': ORG['@id'] }
     }
   }));
-  const graph = [
-    { '@type': 'Organization', '@id': org, name: 'DevFoundy', url: SITE, logo: `${SITE}assets/prints/mark.svg`, email: EMAIL, description: 'An independent software studio in Bangkok, run by Kenta Takizawa.', founder: { '@type': 'Person', name: 'Kenta Takizawa' }, sameAs: SOCIAL.filter(s => s.name !== 'Discord').map(s => s.href) },
-    { '@type': 'WebSite', name: 'DevFoundy', url: SITE, publisher: { '@id': org }, inLanguage: ['en', 'ja'] },
+  return jsonLd({ '@graph': [
+    { ...ORG, logo: `${SITE}assets/icon-180.png`, email: EMAIL, description: 'An independent software studio in Bangkok, run by Kenta Takizawa.', founder: PERSON, sameAs: SOCIAL.filter(s => s.name !== 'Discord').map(s => s.href) },
+    { '@type': 'WebSite', '@id': `${SITE}#website`, name: 'DevFoundy', url: SITE, publisher: { '@id': ORG['@id'] }, inLanguage: ['en', 'ja'] },
     { '@type': 'ItemList', name: 'DevFoundy products', itemListElement: items }
-  ];
-  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
+  ] });
 }
 
 /* The mark from assets/prints/mark.svg, centred on 0,0 so it turns about its middle. One product per spoke. */

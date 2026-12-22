@@ -26,7 +26,7 @@ function boot(page) {
   const root = rootOf(page);
   const key = page.replace(/\.html$/, '');
   const hasDictionary = existsSync(new URL(`../../assets/i18n/${key}.json`, import.meta.url));
-  return `<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\\/DevFoundy(?:\\/|$)/i.test(l.pathname)){l.replace('${'https://devfoundy.devfoundy.workers.dev/'}'+l.pathname.replace(/^\\/DevFoundy\\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('${root || './'}',l.href).href,page:'${key}'};D.load=()=>D.dict||=Promise.all(['common',${page.startsWith('blog/') ? `'journal',` : ''}${hasDictionary ? 'D.page' : ''}].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>`;
+  return `<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\\/DevFoundy(?:\\/|$)/i.test(l.pathname)){l.replace('${'https://devfoundy.devfoundy.workers.dev/'}'+l.pathname.replace(/^\\/DevFoundy\\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('${root || './'}',l.href).href,page:'${key}'};D.load=()=>D.dict||=Promise.all(['common',${page.startsWith('blog/') ? `'journal',` : ''}${hasDictionary ? 'D.page' : ''}].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>`;
 }
 
 /* options.css / options.js name files in assets/css and assets/js. */
@@ -40,9 +40,12 @@ export function head(page, { css = [], js = [], music = true } = {}) {
     `<script src="${r}${asset('assets/music-player.js')}" data-full="${r}${asset('assets/music-player-full.js')}" defer></script>`
   ] : [];
   return [
+    /* Before the script, which repaints both when the visitor has chosen a theme. */
+    '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">',
+    '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">',
     boot(page),
-    '<meta name="theme-color" content="#f5f5f3">',
-    `<link rel="icon" href="${r}assets/prints/mark.svg">`,
+    `<link rel="icon" href="${r}assets/prints/mark.svg" type="image/svg+xml">`,
+    `<link rel="apple-touch-icon" href="${r}assets/icon-180.png">`,
     `<link rel="preload" href="${r}assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>`,
     ...styles, ...player, ...scripts
   ].join('\n');
