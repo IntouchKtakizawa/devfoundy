@@ -9,7 +9,8 @@
 .palette-input:focus-visible{outline:0}
 .palette-input::placeholder{color:var(--ink-3);opacity:1}
 .palette-close{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;background:none;color:var(--ink-2);font-weight:500}
-.palette-close span{display:none}
+/* Read out, not shown: here the key says it. */
+.palette-close span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .palette kbd{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .35rem;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink-2);font-size:.75rem}
 .palette-close:hover kbd{border-color:var(--line-2);color:var(--ink)}
 
@@ -48,7 +49,7 @@
   .palette{--row:56px;width:100%;height:var(--palette-h,100dvh);margin:0;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
   .palette-input{font-size:1rem}
   .palette-close{padding-inline:.35rem}
-  .palette-close span{display:block}
+  .palette-close span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
   .palette-close kbd,.palette-keys,.palette-date{display:none}
   .palette-text{display:block}
   .palette-title,.palette-sub{display:block}

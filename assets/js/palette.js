@@ -138,7 +138,7 @@ function build() {
   dialog.innerHTML = `
     <div class="palette-bar">${icon('search')}
       <input class="palette-input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" autofocus>
-      <button class="palette-close" type="button"><span></span><kbd>esc</kbd></button>
+      <button class="palette-close" type="button"><span></span> <kbd>esc</kbd></button>
     </div>
     <p class="palette-note" hidden></p>
     <div class="palette-list" id="palette-list" role="listbox"></div>
@@ -188,7 +188,6 @@ function label() {
   input.placeholder = w('placeholder');
   list.setAttribute('aria-label', w('results'));
   dialog.querySelector('.palette-close span').textContent = w('close');
-  dialog.querySelector('.palette-close').setAttribute('aria-label', `${w('close')} (esc)`);
   dialog.querySelectorAll('.palette-keys i').forEach((node, i) => { node.textContent = w(['move', 'go', 'tab'][i]); });
 }
 
