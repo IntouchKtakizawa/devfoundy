@@ -1,1 +1,44 @@
-/* pages */
+/* The 404 and coming-soon pages. */
+html:not(.js) .needs-js{display:none}
+.lost{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center;min-height:min(42rem,calc(100svh - var(--bar)));padding-block:clamp(2.5rem,6vw,5rem)}
+.lost h1{font-size:clamp(2.9rem,6.4vw,6rem);letter-spacing:-.045em;line-height:1}
+.lost .lede{margin-top:1.5rem;max-width:32rem}
+.lost-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+
+/* The asterisk's proportions, used as a drawing rather than as the logo. */
+.spoke-art{width:100%;height:auto;fill:var(--ink)}
+.spoke-art .fallen{fill:var(--orange);transform:translate(57px,39px) rotate(90deg)}
+.spoke-art .ground{fill:none;stroke:var(--line-2);stroke-width:.3}
+.spoke-art .waiting{fill:var(--line)}
+.is-ready .waiting{fill:var(--ink)}
+@media(prefers-reduced-motion:no-preference){
+  .spoke-art .fallen{animation:fall 760ms 500ms cubic-bezier(.5,0,.8,.5) backwards}
+  @keyframes fall{
+    0%{transform:translate(32.4px,17.6px) rotate(45deg)}
+    72%{transform:translate(55.5px,39px) rotate(90deg);animation-timing-function:ease-out}
+    86%{transform:translate(56.4px,37.6px) rotate(86deg);animation-timing-function:ease-in}
+  }
+}
+
+.lost-next{padding-bottom:var(--section)}
+.lost-next ul{border-bottom:1px solid var(--line)}
+.lost-next a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:.25rem 2rem;align-items:baseline;padding-block:1.35rem;border-top:1px solid var(--line)}
+.lost-next strong{font-size:var(--t-3);font-weight:650;letter-spacing:-.018em;line-height:1.25}
+.lost-next span{color:var(--ink-2)}
+
+.soon-label{margin-top:1.75rem;font-size:var(--t-3);font-weight:650;letter-spacing:-.018em;line-height:1.25}
+.lost .soon-label+.lede{margin-top:.6rem}
+.soon-contact{margin-top:2.5rem;font-size:var(--t-small);color:var(--ink-2)}
+.soon-contact span{display:flex;flex-wrap:wrap;gap:0 1.5rem;color:var(--ink)}
+.soon-contact .link{min-height:44px}
+.soon-art{justify-self:center;width:min(100%,27rem)}
+.soon-art figcaption{margin-top:1.75rem;text-align:center;font-size:var(--t-small);color:var(--ink-2)}
+
+@media(max-width:899px){
+  .lost{grid-template-columns:minmax(0,1fr);min-height:0}
+  .lost>.spoke-art{max-width:30rem}
+  .soon-art{justify-self:start;width:min(70%,18rem)}
+  .soon-art figcaption{text-align:left}
+  .lost-next a{grid-template-columns:minmax(0,1fr) auto}
+  .lost-next span{grid-column:1;grid-row:2}
+}

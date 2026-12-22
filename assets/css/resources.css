@@ -1,0 +1,164 @@
+/* The resources page and the Python sheet. */
+.i-left{transition:transform var(--mid) var(--out)}
+a:hover>.i-left{transform:translateX(-4px)}
+a:hover>.i-down{transform:translateY(2px)}
+.i-down{transition:transform var(--mid) var(--out)}
+html:not(.js) .needs-js{display:none}
+html:lang(ja) .language-en,html:not(:lang(ja)) .language-ja{display:none}
+
+.ref-hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:2rem clamp(2rem,6vw,6rem);align-items:end;padding-block:clamp(3rem,7vw,6.5rem) clamp(3rem,6vw,5.5rem)}
+.ref-hero-side{display:grid;gap:1.5rem}
+.jump{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.jump a{padding-block:.65rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:.35em;text-decoration-thickness:1px}
+.jump a:hover{text-decoration-color:var(--orange)}
+.crumb{margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+.crumb a{min-height:44px}
+
+.ref-group{padding-bottom:var(--section)}
+.ref-group-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.75rem 3rem;margin-bottom:clamp(1.75rem,3vw,2.5rem)}
+.ref-group-head p{color:var(--ink-2)}
+
+/* The print carries the first course; the second stands on type alone. */
+.course{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.5rem clamp(2rem,6vw,6rem);padding-block:clamp(2.5rem,5vw,4rem)}
+.course+.course{border-block:1px solid var(--line)}
+.course-lead{padding-top:0}
+.course-art{grid-column:1/-1;overflow:hidden;border-radius:var(--r-3);margin-bottom:clamp(.5rem,2vw,1.5rem)}
+.course-art img{width:100%;aspect-ratio:12/4.4;object-fit:cover}
+.course h3{font-size:clamp(1.65rem,2.8vw,2.5rem);font-stretch:108%;letter-spacing:-.028em;line-height:1.1}
+.course-subtitle{margin-top:.75rem;font-size:var(--t-lede);line-height:1.4;color:var(--ink-2)}
+.course-kind{margin-top:1rem;font-size:var(--t-small);color:var(--ink-2)}
+.course-copy{display:grid;gap:1.25rem;align-content:start}
+.course-copy>p{max-width:40rem}
+.facts{display:grid;font-size:var(--t-small);color:var(--ink-2)}
+.facts li{padding-block:.5rem;border-top:1px solid var(--line)}
+.course-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.course-actions .link{min-height:44px}
+
+.ref-list{border-bottom:1px solid var(--line)}
+.ref-list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) 13rem;gap:.5rem 2rem;align-items:baseline;padding-block:1.6rem;border-top:1px solid var(--line)}
+.ref-list p{max-width:36rem;color:var(--ink-2)}
+.ref-list .link{justify-self:end;padding-block:.55rem}
+.footnote{margin-top:1.25rem;font-size:var(--t-small);color:var(--ink-2)}
+
+/* Sheets: index on the left, content on the right. */
+.sheets{display:grid;grid-template-columns:13.5rem minmax(0,1fr);gap:clamp(2rem,6vw,6rem);padding-bottom:var(--section)}
+.sheet-bar{position:sticky;top:calc(var(--bar) + 24px);align-self:start;display:grid;gap:1.5rem;justify-items:start}
+.sheet-filter{width:100%}
+.sheet-filter label{display:block;margin-bottom:.5rem;font-size:var(--t-small);font-weight:600}
+.sheet-index{display:grid;width:100%;font-size:var(--t-small)}
+.sheet-index a{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding-block:.5rem;color:var(--ink-2);transition:color var(--fast)}
+.sheet-index>a{border-top:1px solid var(--line)}
+.sheet-index>a:last-of-type{border-bottom:1px solid var(--line)}
+.sheet-index a:hover{color:var(--ink)}
+.sheet-index a[aria-current]{color:var(--ink);font-weight:600}
+.sheet-index span{font-weight:400;font-variant-numeric:tabular-nums;color:var(--ink-3)}
+.sheet-python{color:var(--ink-2)}
+.sheet-print{padding:0;border:0;background:none;font-size:var(--t-small);min-height:44px}
+.sheet-index ol{padding-bottom:.6rem;counter-reset:ex}
+.sheet-index ol a{justify-content:start;gap:.6rem;padding-block:.24rem;font-size:var(--t-mini)}
+.sheet-index ol a::before{counter-increment:ex;content:counter(ex);min-width:1.1rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+.reference,.py-section{scroll-margin-top:calc(var(--bar) + 24px)}
+.reference+.reference,.py-section+.py-section{margin-top:clamp(4rem,8vw,7rem)}
+.sheet-list{scroll-margin-top:calc(var(--bar) + 24px)}
+.reference-head{display:grid;gap:.6rem;margin-bottom:1.75rem}
+.reference-head p{color:var(--ink-2)}
+
+table{width:100%;border-collapse:collapse}
+caption{padding-bottom:.75rem;text-align:left;font-size:var(--t-small);color:var(--ink-2)}
+th{padding:.6rem 1rem .6rem 0;text-align:left;font-size:var(--t-small);font-weight:600;border-bottom:1px solid var(--line-2)}
+td{padding:.8rem 1rem .8rem 0;vertical-align:baseline;border-bottom:1px solid var(--line)}
+th:first-child{width:46%}
+.sheet tbody tr{position:relative;transition:background var(--fast)}
+.js .sheet td:last-child{padding-right:3.25rem}
+.sheet .copy{position:absolute;right:0;top:50%;translate:0 -50%}
+code{font-family:var(--mono);font-size:.9em;letter-spacing:0;overflow-wrap:anywhere}
+.sheet td:first-child code{font-weight:500}
+.sheet-note,.py-section>p{max-width:44rem;margin-top:1.5rem;color:var(--ink-2)}
+.sheet-note code,.sheet-note strong{color:var(--ink)}
+.sheet-none{display:grid;gap:1rem;justify-items:start;padding-block:1rem 30vh}
+.sheet-none h2{font-size:var(--t-3)}
+#sheet-filter::-webkit-search-cancel-button{filter:grayscale(1)}
+::highlight(sheet-filter){background-color:var(--orange);color:var(--on-orange)}
+
+.copy{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:var(--r-1);background:none;color:var(--ink-3);transition:color var(--fast)}
+.copy .i{width:17px;height:17px}
+.copy:hover,tr:hover .copy{color:var(--ink)}
+.copy.is-done,tr:hover .copy.is-done{color:var(--orange-text)}
+
+/* Python sheet */
+.py-section>h2{margin-bottom:1.75rem}
+.py-section>h2+p{margin:-.75rem 0 1.75rem}
+.example{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:1rem clamp(1.5rem,3vw,3rem);padding-block:1.75rem;border-top:1px solid var(--line);scroll-margin-top:calc(var(--bar) + 8px)}
+.example-text{display:grid;gap:.6rem;align-content:start;padding-top:.6rem}
+.example-text p{font-size:var(--t-small);color:var(--ink-2)}
+.examples{counter-reset:example}
+.examples h3::before{counter-increment:example;content:counter(example) ". ";color:var(--ink-3)}
+.code-wrap{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;border-radius:var(--r-2);background:var(--sunken)}
+.js .code-wrap{grid-template-columns:minmax(0,1fr) 48px}
+.code-wrap .copy{margin-top:4px}
+pre{margin:0;padding:1.1rem 0 1.1rem 1.25rem;overflow-x:auto;border-radius:var(--r-2);font:400 .875rem/1.7 var(--mono);letter-spacing:0;tab-size:4}
+pre code{font-size:inherit;overflow-wrap:normal}
+.mistakes li{padding-block:1.1rem;border-top:1px solid var(--line);color:var(--ink-2)}
+.mistakes strong{display:block;margin-bottom:.25rem;font-weight:600;color:var(--ink)}
+.mistakes code{color:var(--ink)}
+.py-end{display:grid;gap:1.5rem;margin-top:2.5rem}
+
+@media(max-width:1099px){
+  .example{grid-template-columns:1fr}
+}
+@media(max-width:899px){
+  .ref-hero,.course{grid-template-columns:1fr}
+  .ref-list li{grid-template-columns:1fr}
+  .ref-list .link{justify-self:start}
+  .sheets{grid-template-columns:1fr;gap:2.5rem}
+  /* The index becomes one row under the header: filter, then the three sheets. */
+  [data-sheets] .sheet-bar{top:var(--bar);z-index:5;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.5rem 1rem;margin-inline:calc(-1*var(--gutter));padding:.6rem var(--gutter);background:var(--bg);border-bottom:1px solid var(--line)}
+  [data-sheets] .sheet-index{display:flex;gap:0 .25rem}
+  [data-sheets] .sheet-index a{border:0;min-width:44px;min-height:48px;justify-content:center;padding-inline:.35rem}
+  [data-sheets] .sheet-index :is(span,.sheet-python),.sheet-print{display:none}
+  .sheet-filter label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .reference,[data-sheets] .sheet-list{scroll-margin-top:calc(var(--bar) + 96px)}
+  .py-index{position:static;width:100%}
+  .py-index .sheet-index ol{display:none}
+  .py-index .sheet-index a{min-height:44px}
+}
+@media(max-width:639px){
+  .course-art img{aspect-ratio:16/10}
+  .sheet :is(table,tbody,tr,td){display:block}
+  .sheet thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .sheet tr{padding-block:.85rem;border-bottom:1px solid var(--line)}
+  .sheet td{padding:0;border:0}
+  .js .sheet tr[data-copy] td{padding-right:3.25rem}
+  .js .sheet td:last-child{padding-right:0}
+  .sheet td:last-child{margin-top:.2rem;color:var(--ink-2)}
+  pre{font-size:.8125rem;padding-left:1rem}
+  #operators :is(th,td){padding-right:.6rem}
+  #operators th:first-child{width:22%}
+}
+#operators th:first-child{width:18%}
+#operators th:last-child{width:42%}
+
+@media print{
+  /* Paper is always light, whichever theme is on screen. */
+  :root[data-theme]{--bg:#fff;--surface:#fff;--sunken:#f5f5f3;--ink:#161514;--ink-2:#403d3b;--ink-3:#55524f;--line:#dcdcd8;--line-2:#b7b6b1;color-scheme:light}
+  @page{margin:14mm}
+  .skip,.top,.foot,.sheet-bar,.copy,.course-actions,.crumb,.py-end,#resources-title,main>.ref-hero:not(.py-hero),.ref-group{display:none}
+  .page{padding:0}
+  body{font-size:9.5pt;line-height:1.45}
+  h1{font-size:24pt}h2{font-size:15pt}h3{font-size:11pt}
+  .ref-hero{display:block;padding:0 0 6mm}
+  .ref-hero .lede{margin-top:3mm;font-size:10.5pt}
+  .sheets{display:block;padding:0}
+  .reference+.reference,.py-section+.py-section{margin-top:9mm}
+  .py-section>h2,.reference-head{margin-bottom:3mm;break-after:avoid}
+  .py-section>h2+p{margin:0 0 3mm}
+  td,th{padding-block:1.6mm}
+  th,caption,.example-text p{font-size:9.5pt}
+  .js .sheet td:last-child{padding-right:0}
+  tr,.example,.mistakes li,.sheet-note{break-inside:avoid}
+  .example{grid-template-columns:.8fr 1.2fr;padding-block:3mm}
+  .js .code-wrap{grid-template-columns:1fr}
+  pre{padding:2.5mm 3mm;font-size:8pt;line-height:1.5;white-space:pre-wrap}
+  .mistakes li{padding-block:1.8mm}
+}
