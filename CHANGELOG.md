@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2 (2026-12-22)
+
+### Added
+- Four more DevFoundy Music tracks: Who Am I, Broken Frequency, Grey Mirrors and Relic of Time (seven in total), each with original cover art.
+
 ## 2.1 (2026-12-22)
 
 ### Added
