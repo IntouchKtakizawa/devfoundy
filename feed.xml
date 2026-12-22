@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The DevFoundy journal</title>
+    <link>https://devfoundy.devfoundy.workers.dev/journal</link>
+    <description>Project updates, ideas, and the things Kenta learns while building DevFoundy.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://devfoundy.devfoundy.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Future of Software Engineering: Beyond Writing Code</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/the-future-of-software-engineering-beyond-writing-code</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/the-future-of-software-engineering-beyond-writing-code</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>How AI is changing software engineering, and why technical knowledge, product thinking and human judgment still matter.</description>
+    </item>
+    <item>
+      <title>Three Hours, One Song: Practice Makes Perfect</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/three-hours-one-song-practice-makes-perfect</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/three-hours-one-song-practice-makes-perfect</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>What three hours of band practice taught me about repetition, teamwork, and how quickly progress can happen.</description>
+    </item>
+    <item>
+      <title>The Hidden Cost of Building Everything</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/the-hidden-cost-of-building-everything</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Personal</category>
+      <description>A reflection on the financial costs, technical limitations, time, and decisions behind building DevFoundy.</description>
+    </item>
+    <item>
+      <title>Rebuilding DevFoundy Academy: A New Chapter in Learning</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/rebuilding-devfoundy-academy-a-new-chapter-in-learning</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/rebuilding-devfoundy-academy-a-new-chapter-in-learning</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>DevFoundy Academy has been revamped with over 50 courses and a vision for a more structured, practical learning experience.</description>
+    </item>
+    <item>
+      <title>The Moments We Don't Plan For</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/the-moments-we-dont-plan-for</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/the-moments-we-dont-plan-for</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Personal</category>
+      <description>A reflection on a school residential, the people around me, and the ordinary moments that become memories.</description>
+    </item>
+    <item>
+      <title>Beyond Development: Learning the Business of Making Games</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/beyond-development-learning-the-business-of-making-games</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/beyond-development-learning-the-business-of-making-games</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>Developing Frontlines has recently introduced me to an entirely different side of game development: the business behind it.</description>
+    </item>
+    <item>
+      <title>FoundyCanvas: Building a Workspace I'd Actually Use</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>A visual workspace for brainstorming, mind mapping, and planning projects, designed around how I actually work.</description>
+    </item>
+    <item>
+      <title>Beyond Personal Projects: Building Something Bigger</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/beyond-personal-projects-building-something-bigger</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/beyond-personal-projects-building-something-bigger</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>I'm excited to share that I've been collaborating with a company to develop a real-time strategy (RTS) game, currently targeting a release sometime in 2027.</description>
+    </item>
+    <item>
+      <title>Why I Build Things Nobody Asked For</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-i-build-things-nobody-asked-for</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-i-build-things-nobody-asked-for</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>Why I build software for myself, share it as open source, and value the experience of creating more than popularity or profit.</description>
+    </item>
+    <item>
+      <title>Why I'm Slowing Down on Blogging (But Not Stopping)</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-im-slowing-down-on-blogging-but-not-stopping</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-im-slowing-down-on-blogging-but-not-stopping</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>Why I’m choosing to publish less often, write about what genuinely interests me, and keep blogging as a place to express myself.</description>
+    </item>
+    <item>
+      <title>Why I’m Starting to Enjoy Writing Research Papers</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-im-starting-to-enjoy-writing-research-papers</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-im-starting-to-enjoy-writing-research-papers</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Personal</category>
+      <description>Writing my AI attraction paper is helping me understand the subject as I go, and giving my curiosity somewhere more structured to develop.</description>
+    </item>
+    <item>
+      <title>Why I’m Researching Romantic Attraction to AI</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-im-researching-romantic-attraction-to-ai</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-im-researching-romantic-attraction-to-ai</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Research</category>
+      <description>An upcoming research project about the human side of AI: why a conversation with something artificial can still feel personal.</description>
+    </item>
+    <item>
+      <title>Inside Paper I: Attachment, Attraction, and the Questions Between Them</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/inside-paper-one-ai-attachment-and-attraction</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/inside-paper-one-ai-attachment-and-attraction</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Research</category>
+      <description>How I’m organising the first paper around five distinct concepts, five hypotheses, and explanations that still need testing.</description>
+    </item>
+    <item>
+      <title>Planning Paper II: From Hypotheses to Participant Data</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/planning-paper-two-from-hypotheses-to-data</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/planning-paper-two-from-hypotheses-to-data</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Research</category>
+      <description>The next stage of my AI attraction project: a planned survey, careful measurement, and a clearer view of what the results could tell me.</description>
+    </item>
+    <item>
+      <title>A Mind Full of Ideas, but Never Enough Time</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/a-mind-full-of-ideas-but-never-enough-time</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/a-mind-full-of-ideas-but-never-enough-time</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>On capturing personal concepts, building beyond my current skills, refining ideas with AI, and why having more ideas than time is still a blessing.</description>
+    </item>
+    <item>
+      <title>Does School Actually Prepare Us for the Real World?</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/does-school-actually-prepare-us-for-the-real-world</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/does-school-actually-prepare-us-for-the-real-world</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>A student’s view of exams, subject choice, and why schools should make more room for practical projects and independent research.</description>
+    </item>
+    <item>
+      <title>From Playing Games to Designing One</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/from-playing-games-to-designing-one</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/from-playing-games-to-designing-one</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>From Scratch and early game ideas to web design and AI-assisted development — how my interest in creating things has changed over time.</description>
+    </item>
+    <item>
+      <title>Things I Have Strong Opinions About for No Reason</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/things-i-have-strong-opinions-about-for-no-reason</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/things-i-have-strong-opinions-about-for-no-reason</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Personal</category>
+      <description>Seven ordinary things I apparently have a lot to say about, from cafés and cinemas to group projects and rainy days.</description>
+    </item>
+    <item>
+      <title>What I’ve Been Listening To Lately</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/what-ive-been-listening-to-lately</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/what-ive-been-listening-to-lately</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>A little about the artists and songs I keep coming back to, how my music taste has changed, and why Glass Eyes stands out to me.</description>
+    </item>
+    <item>
+      <title>Learning to Code When You Already Have an Idea</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/learning-to-code-when-you-already-have-an-idea</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/learning-to-code-when-you-already-have-an-idea</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>Having an idea makes me want to start building immediately. I'm still figuring out how to balance that excitement with learning the things I need to understand.</description>
+    </item>
+    <item>
+      <title>What I Want a Website to Feel Like</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/what-i-want-a-website-to-feel-like</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/what-i-want-a-website-to-feel-like</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>I enjoy clean interfaces, but appearance is only part of it. I want people to feel comfortable using the things I build.</description>
+    </item>
+    <item>
+      <title>Why I Want to Try Game Development Again</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-i-want-to-try-game-development-again</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-i-want-to-try-game-development-again</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>I stopped experimenting with Unity and Blender because I found them too complicated. But I still like the idea of making a game of my own.</description>
+    </item>
+    <item>
+      <title>Chess, Video Games, and the Art of Thinking Ahead</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/chess-video-games-and-the-art-of-thinking-ahead</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/chess-video-games-and-the-art-of-thinking-ahead</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>How chess, video games, and early attempts at game development shaped the way I think about patience, creativity, and enjoying the process.</description>
+    </item>
+    <item>
+      <title>AI Is Changing Programming, But What Does It Really Mean to Be a Developer?</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.</description>
+    </item>
+    <item>
+      <title>Why I Love Computer Science, UI/UX, and Web Design</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/why-i-love-computer-science-ui-ux-and-web-design</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/why-i-love-computer-science-ui-ux-and-web-design</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>From experimenting with AI to building my own projects — my journey into software development and why I believe technology should be accessible to everyone.</description>
+    </item>
+    <item>
+      <title>7 Signs Your Website Needs an Upgrade</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/7-signs-your-website-needs-an-upgrade</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/7-signs-your-website-needs-an-upgrade</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>Seven practical checks for a website that feels slow, awkward on mobile, or unclear about what visitors should do next.</description>
+    </item>
+    <item>
+      <title>Test the Task, Not Just the Page</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/test-the-task-not-just-the-page</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/test-the-task-not-just-the-page</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>A practical check for whether visitors can finish what they came to do, beyond a good-looking screenshot.</description>
+    </item>
+    <item>
+      <title>Keep AI-Generated Code Understandable</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/keep-ai-generated-code-understandable</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/keep-ai-generated-code-understandable</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Development</category>
+      <description>Smaller changes, specific questions, and checking the behaviour behind a convincing explanation.</description>
+    </item>
+    <item>
+      <title>Making Space for Musical Ideas</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/making-space-for-musical-ideas</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/making-space-for-musical-ideas</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>Notes on StageWrite Studio, the value of small edits, and building a songwriting workspace that leaves room for your own decisions.</description>
+    </item>
+    <item>
+      <title>Your First Version Probably Needs Less</title>
+      <link>https://devfoundy.devfoundy.workers.dev/blog/build-a-smaller-first-version</link>
+      <guid isPermaLink="true">https://devfoundy.devfoundy.workers.dev/blog/build-a-smaller-first-version</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Projects</category>
+      <description>A practical way to narrow an idea, finish its main task, and decide which features can wait.</description>
+    </item>
+  </channel>
+</rss>
