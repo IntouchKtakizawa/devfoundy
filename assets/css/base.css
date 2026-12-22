@@ -40,7 +40,7 @@
   --wash:#2c2a40;
   color-scheme:dark;
 }
-@media print{:root{--bg:#fff}}
+@media print{:root,:root[data-theme]{--bg:#fff;--surface:#fff;--ink:#161514;--ink-2:#55524f;--line:#dcdcd8;color-scheme:light}.top,.foot,.skip{display:none}}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--bar) + 24px);background:var(--bg)}

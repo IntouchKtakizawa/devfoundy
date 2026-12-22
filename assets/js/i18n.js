@@ -64,7 +64,8 @@
       button.hidden = false;
       button.lang = ja ? 'en' : 'ja';
       button.textContent = ja ? 'EN' : '日本語';
-      button.setAttribute('aria-label', ja ? 'Switch to English' : '日本語に切り替える');
+      button.setAttribute('aria-label', ja ? 'EN: switch to English' : '日本語に切り替える');
+      button.removeAttribute('title');
     });
     try { localStorage.setItem('devfoundy-language', DF.lang); } catch {}
     window.dispatchEvent(new Event('devfoundy-language-change'));
