@@ -25,7 +25,7 @@
 <!-- df:head css="article" js="article" -->
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('../',l.href).href,page:'blog/i-d-like-to-turn-subtitles-on-before-the-story-starts'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('../',l.href).href,page:'blog/i-d-like-to-turn-subtitles-on-before-the-story-starts'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>{D.bad=1;return{}}))).then(a=>{if(D.bad)D.bad=D.dict=0;return Object.assign({},...a)});if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
 <link rel="icon" href="../assets/prints/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
@@ -35,7 +35,7 @@
 <link rel="stylesheet" href="../assets/music-player.css?v=b72ac8f1">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
-<script src="../assets/js/i18n.js?v=db638478" defer></script>
+<script src="../assets/js/i18n.js?v=cffa3f8b" defer></script>
 <script src="../assets/js/shell.js?v=0715ac66" defer></script>
 <script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->

@@ -27,8 +27,10 @@
   }));
   const groups = [...list.querySelectorAll('.month,.notebook-group')];
 
-  const viewFromHash = () => location.hash === '#notebook' ? 'notebook' : 'articles';
-  let view = viewFromHash();
+  /* Other hashes, such as the "Back to top" link, leave the view as it is. */
+  let view = 'articles';
+  const viewFromHash = () => ({ '': 'articles', '#articles': 'articles', '#notebook': 'notebook' })[location.hash] ?? view;
+  view = viewFromHash();
 
   function readAddress() {
     const params = new URLSearchParams(location.search);
@@ -102,7 +104,14 @@
     history.pushState(null, '', link.hash);
     render();
   });
-  const follow = () => { readAddress(); render(); };
+  const follow = () => {
+    const target = [...views].find(section => `#${section.id}` === location.hash);
+    const wasHidden = target?.hidden;
+    readAddress();
+    render();
+    /* The browser could not scroll to a section that was still hidden. */
+    if (wasHidden && !target.hidden) target.scrollIntoView();
+  };
   addEventListener('popstate', follow);
   addEventListener('hashchange', follow);
   addEventListener('devfoundy-language-change', () => { index(); render(); });

@@ -54,8 +54,11 @@
   DF.translate = element => { collect(element); if (DF.lang === 'ja') paint(); };
 
   DF.setLanguage = async language => {
-    if (language === 'ja') dictionary = await DF.load();
-    DF.lang = language === 'ja' ? 'ja' : 'en';
+    const loaded = language === 'ja' ? await DF.load() : null;
+    /* Nothing arrived, for example offline: stay in English, keep the saved choice and let the next press try again. */
+    const failed = loaded && !Object.keys(loaded).length;
+    if (loaded && !failed) dictionary = loaded;
+    DF.lang = language === 'ja' && !failed ? 'ja' : 'en';
     root.lang = root.dataset.language = DF.lang;
     paint();
     root.classList.remove('ja-wait');
@@ -67,7 +70,7 @@
       button.setAttribute('aria-label', ja ? 'EN: switch to English' : '日本語に切り替える');
       button.removeAttribute('title');
     });
-    try { localStorage.setItem('devfoundy-language', DF.lang); } catch {}
+    if (!failed) try { localStorage.setItem('devfoundy-language', DF.lang); } catch {}
     window.dispatchEvent(new Event('devfoundy-language-change'));
   };
 
@@ -75,7 +78,7 @@
   document.querySelectorAll('[data-lang-toggle]').forEach(button => button.addEventListener('click', async () => {
     const next = DF.lang === 'ja' ? 'en' : 'ja';
     await DF.setLanguage(next);
-    if (next === 'ja' && !matchMedia('(prefers-reduced-motion: reduce)').matches) import(DF.root + 'assets/js/sakura.js').then(m => m.fall()).catch(() => {});
+    if (DF.lang === 'ja' && !matchMedia('(prefers-reduced-motion: reduce)').matches) import(DF.root + 'assets/js/sakura.js').then(m => m.fall()).catch(() => {});
   }));
   DF.setLanguage(root.dataset.language === 'ja' ? 'ja' : 'en');
 })();
