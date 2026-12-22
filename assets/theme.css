@@ -264,6 +264,8 @@ body .nav-cta, body .btn, body .story-links a, [data-theme="dark"] body .nav-cta
   border: 1px solid var(--studio-ink); border-radius: 3px; background: var(--studio-ink); color: var(--studio-paper);
   box-shadow: none; font-size: .91rem;
 }
+[data-theme="dark"] body .story-links a:not(:last-child) { background: var(--studio-ink); color: var(--studio-paper); border-color: var(--studio-ink); }
+[data-theme="dark"] body .story-links a:not(:last-child):hover { background: var(--studio-blue); border-color: var(--studio-blue); }
 body .btn.light, body .btn.secondary { background: transparent; color: var(--studio-ink); }
 body .btn:hover, body .nav-cta:hover, [data-theme="dark"] body .btn:hover, [data-theme="dark"] body .nav-cta:hover {
   background: var(--studio-blue); color: var(--studio-paper); border-color: var(--studio-blue);
@@ -343,6 +345,25 @@ body :is(.project-card,.offer-card,.experience-item,.experience-intro,.current-p
   body > header, body > footer, .theme-toggle, .language-picker { display: none; }
   body { background: white; color: black; }
 }
+
+/* One shared header: Products, Projects, Journal, About, Academy, Get in touch.
+   Pages with a different header (no #navigation) are not affected. */
+.skip-link { position: fixed; top: -100px; left: 20px; z-index: 100; padding: 12px; background: var(--tone-fffefa); color: var(--studio-ink); }
+.skip-link:focus { top: 10px; }
+html:has(body > header #navigation) { scroll-padding-top: 96px; }
+body > header:has(#navigation) { position: sticky; top: 0; z-index: 50; line-height: 1.6; }
+body > header .nav:has(> #navigation) { display: flex; align-items: center; justify-content: space-between; }
+body > header #navigation { display: flex; align-items: center; }
+body > header #navigation a { text-decoration: none; }
+body > header #navigation a:not(.nav-cta):is(:hover,[aria-current="page"]) { text-decoration: underline; text-underline-offset: .4em; }
+body > header #navigation .nav-cta { display: inline-flex; align-items: center; justify-content: center; padding: 13px 22px; font-weight: 600; }
+body > header .menu { display: none; padding: 7px 12px; border: 1px solid var(--tone-bac5b1); background: transparent; }
+@media (max-width: 1000px) {
+  body > header .nav > .menu { display: block; }
+  body > header .nav > #navigation:not(.open) { display: none; }
+  body > header .nav > #navigation.open { align-items: stretch; max-height: calc(100svh - 70px); overflow-y: auto; }
+}
+@media print { body > header:has(#navigation) { display: none; } }
 
 /* Smooth cross-document page transitions (DevFoundy 2.0). */
 @view-transition { navigation: auto; }
