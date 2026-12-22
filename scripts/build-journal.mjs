@@ -199,7 +199,7 @@ function contents(post) {
   if (post.headings.length < TOC_HEADINGS) return '';
   const list = `<ol${post.translated ? '' : ' lang="en"'}>${post.headings.map(({ id, text }) => `<li><a href="#${id}">${text}</a></li>`).join('')}</ol>`;
   return `
-<nav class="toc" aria-label="On this page" data-toc><p>On this page</p>${list}</nav>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p>${list}</nav></div>
 <details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page">${list}</nav></details>`;
 }
 

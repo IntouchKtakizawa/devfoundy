@@ -6,6 +6,9 @@
 .meta{display:flex;flex-wrap:wrap;gap:.15rem .7rem;font-size:var(--t-small);line-height:1.5;color:var(--ink-2)}
 .meta>:not(:last-child)::after{content:"·" / "";display:inline-block;margin-left:.7rem}
 
+/* Japanese keeps phrases together, so a column must be allowed to be narrower than its longest phrase. */
+.journal-head,.front,.recent li,.journal-start li,.series,.month{grid-template-columns:minmax(0,1fr)}
+
 /* Front page */
 .front{display:grid;gap:3rem clamp(2.5rem,5vw,5rem)}
 .lead-story{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:1.1rem;height:100%;min-height:clamp(25rem,40vw,35rem);padding:clamp(1.5rem,3.2vw,3rem);border-radius:var(--r-3);background:var(--orange);color:var(--on-orange);transition:background var(--mid)}
@@ -78,7 +81,8 @@ select.field{appearance:none;padding-right:2.5rem;background-image:linear-gradie
 .month>:is(h4,h5){font-size:var(--t-small);font-weight:600;letter-spacing:-.005em;line-height:1.5;color:var(--ink-2)}
 .entry{display:grid;grid-template-columns:1.9rem minmax(0,1fr) auto;gap:0 .75rem;align-items:baseline;line-height:1.4}
 .entry time,.entry-category,.entry-time{font-size:var(--t-small);color:var(--ink-3)}
-.entry a{display:inline-block;padding:.62rem 0;font-weight:550}
+/* A block, not inline-block: its baseline is the first line, which keeps the date level with a wrapped title. */
+.entry a{display:block;width:fit-content;padding:.62rem 0;font-weight:550}
 .entry-category{display:none}
 /* Summaries stay out of the way until a search needs them. */
 .entry-dek{display:none;max-width:44rem;margin:-.45rem 0 .7rem;font-size:var(--t-small);color:var(--ink-2)}

@@ -83,7 +83,7 @@ html:lang(ja) .post-language{display:block}
 }
 
 /* Contents */
-.toc{display:none}
+.toc-rail{display:none}
 .toc a,.toc-fold a{display:block;color:var(--ink-2);line-height:1.4}
 .toc a:hover,.toc-fold a:hover{color:var(--ink)}
 .toc-fold{max-width:var(--measure);margin-top:2rem;border-block:1px solid var(--line)}
@@ -96,6 +96,8 @@ html:lang(ja) .post-language{display:block}
 
 /* ---------- after the words ---------- */
 .post-next{min-width:0}
+/* Japanese keeps phrases together, so a column must be allowed to be narrower than its longest phrase. */
+.post-head,.post-try,.post-try-text,.post-series,.post-series>div,.post-related ul,.post-related li,.post-order,.post-order a{grid-template-columns:minmax(0,1fr)}
 .post-share{display:none;flex-wrap:wrap;gap:.75rem;margin-top:3rem}
 .js .post-share{display:flex}
 .post-share .btn{min-height:44px;font-size:var(--t-small)}
@@ -163,7 +165,9 @@ html:lang(ja) .post-language{display:block}
   .post-next{grid-column:1/-1;grid-row:4}
   .post-share{margin-left:calc(var(--rail) + clamp(3rem,7vw,7.5rem))}
   .toc-fold{display:none}
-  .toc{display:block;grid-column:1;grid-row:3;position:sticky;top:calc(var(--bar) + 2.5rem);align-self:start;max-height:calc(100vh - var(--bar) - 5rem - var(--mp-dock-space,0px));margin-top:clamp(2.25rem,5vw,4rem);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:var(--t-small)}
+  /* The rail is as tall as the text. Sticky on the grid item itself would be bounded by the whole article, and cover what follows. */
+  .toc-rail{display:block;grid-column:1;grid-row:3}
+  .toc{position:sticky;top:calc(var(--bar) + 2.5rem);max-height:calc(100vh - var(--bar) - 5rem - var(--mp-dock-space,0px));margin-top:clamp(2.25rem,5vw,4rem);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:var(--t-small)}
   .toc>p{margin-bottom:.6rem;font-weight:600}
   .toc a{position:relative;padding:.38rem .25rem .38rem 0;transition:color var(--fast),padding var(--mid) var(--out)}
   .toc a::before{content:"";position:absolute;left:0;top:.86em;width:7px;height:7px;background:var(--orange);transform:scale(0);transition:transform var(--mid) var(--out)}
@@ -172,7 +176,7 @@ html:lang(ja) .post-language{display:block}
 }
 
 @media print{
-  .post-progress,.toc,.toc-fold,.post-back,.post-next,.anchor,.post-language{display:none}
+  .post-progress,.toc-rail,.toc-fold,.post-back,.post-next,.anchor,.post-language{display:none}
   .post{display:block;padding:0}
   .prose{max-width:none;font-size:11pt;line-height:1.5}
   .prose a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em}
