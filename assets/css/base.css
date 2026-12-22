@@ -150,7 +150,7 @@ a:hover>.i-right{transform:translateX(4px)}
 .tool-menu[aria-expanded="true"] span:first-child{transform:rotate(45deg)}
 .tool-menu[aria-expanded="true"] span:last-child{transform:rotate(-45deg)}
 @media(max-width:1099px){.tool-search kbd{display:none}}
-@media(min-width:900px) and (max-width:1099px){html[lang="ja"] .top-nav{gap:0}html[lang="ja"] .top-nav a{padding-inline:.45rem}html[lang="ja"] .top-tools{gap:0}}
+@media(min-width:900px) and (max-width:1099px){.top-in{gap:.75rem}.top-nav,.top-tools{gap:0}.top-nav a{padding-inline:.45rem}.top-cta{white-space:nowrap;padding-inline:.8rem}}
 @media(max-width:899px){
   .top-in{flex-wrap:wrap;height:auto;min-height:var(--bar);gap:0 .5rem}
   .top-tools{margin-left:auto}
