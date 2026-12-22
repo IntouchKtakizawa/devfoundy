@@ -60,13 +60,14 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 [data-view="browse"] .main-products .media{flex:0 0 100%;aspect-ratio:3/2;margin-bottom:.85rem;border-radius:var(--r-3)}
 [data-view="browse"] .main-products .media img{transition:transform var(--slow) var(--out)}
 [data-view="browse"] .main-products .entry:hover .media-shot img{transform:translateY(-1.2%)}
-[data-view="browse"] .main-products .entry-text{flex:1 1 60%}
+[data-view="browse"] .main-products .entry-text{flex:1 1 100%}
 [data-view="browse"] .main-products h3{font-size:var(--t-2);font-stretch:108%;letter-spacing:-.03em;line-height:1.1}
 [data-view="browse"] .main-products .entry-kind{margin-top:.45rem;font-size:var(--t-body)}
 [data-view="browse"] .main-products .entry-line{font-size:var(--t-body);max-width:34rem}
 [data-view="browse"] .main-products .entry-links{flex:0 0 100%;flex-direction:row;justify-content:flex-start;gap:0 1.5rem}
 [data-view="browse"] .main-products .entry-links .link{min-height:44px;font-size:1rem}
 @media(min-width:900px){
+  [data-view="browse"] .main-products .entry-text{flex-basis:60%}
   [data-view="browse"] .main-products>ul{grid-template-columns:repeat(12,minmax(0,1fr))}
   [data-view="browse"] .main-products .media{aspect-ratio:auto;height:clamp(20rem,33vw,30rem)}
   [data-view="browse"] .main-products .entry{grid-column:span 5}

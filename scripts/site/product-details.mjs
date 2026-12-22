@@ -57,7 +57,7 @@ export const DETAILS = {
   },
 
   academy: {
-    title: t('DevFoundy Academy: free courses you practise in the browser — DevFoundy', 'DevFoundy Academy：ブラウザーで手を動かす無料コース — DevFoundy'),
+    title: t('DevFoundy Academy: free, hands-on courses — DevFoundy', 'DevFoundy Academy：ブラウザーで手を動かす無料コース — DevFoundy'),
     description: t('Free courses in AI, programming, computer science and creative technology, with code exercises, explained answers and a capstone project in every course.', 'AI、プログラミング、コンピューターサイエンス、クリエイティブ技術の無料コース。コード演習、解説付きの問題、総仕上げの制作課題がすべてのコースに付いています。'),
     lead: t('Read an idea, try it in the browser, then build something with it. The Academy is free and open to everyone.', '考え方を読み、ブラウザーで試し、それを使って何かを作ります。Academyは無料で、誰でも利用できます。'),
     academy: true,

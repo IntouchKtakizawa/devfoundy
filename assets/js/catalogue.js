@@ -37,7 +37,8 @@
     const params = new URLSearchParams(location.search);
     const kinds = form.elements.category, kind = params.get('category') || '', st = params.get('status') || '';
     q.value = params.get('q') || '';
-    kinds.value = has(kinds, kind) ? kind : '';
+    /* Not kinds.value = '': Chrome ignores an empty value on a radio list, so Back would keep the old filter. */
+    for (const radio of kinds) radio.checked = radio.value === (has(kinds, kind) ? kind : '');
     status.value = has(status.options, st) ? st : '';
     /* A link to one product wins over a filter that would hide it. */
     const target = document.getElementById(location.hash.slice(1));
