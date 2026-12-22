@@ -343,7 +343,7 @@ function render(keep) {
   if (!groups.length) {
     note.hidden = false;
     note.replaceChildren(Object.assign(document.createElement('strong'), { textContent: w('none', { q: input.value.trim() }) }), w('try'));
-    groups = [{ name: 'pages', hits: ['projects.html', 'journal.html', 'contact.html'].map(u => ({ item: entries.find(item => item.u === u), marks: {} })) }];
+    groups = [{ name: 'pages', hits: ['projects', 'journal', 'contact'].map(u => ({ item: entries.find(item => item.u === u), marks: {} })) }];
   }
   for (const { name, hits } of groups) {
     const group = document.createElement('div');

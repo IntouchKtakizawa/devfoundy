@@ -9,7 +9,7 @@
   function paintTheme() {
     const theme = chosen || (system.matches ? 'dark' : 'light');
     root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0f0e0e' : '#f5f5f3');
+    $$('meta[name="theme-color"]').forEach(meta => { meta.content = theme === 'dark' ? '#0f0e0e' : '#f5f5f3'; });
     const label = DF.lang === 'ja'
       ? (theme === 'dark' ? 'ライトモードに切り替える' : 'ダークモードに切り替える')
       : `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`;

@@ -1,8 +1,9 @@
 /* Regions for projects.html. Everything is in the HTML; assets/js/catalogue.js only filters it. */
 import { esc, right, SITE } from '../lib.mjs';
+import { crumbs, jsonLd, ORG } from '../social.mjs';
 import { CATEGORIES, CONCEPTS, STATUS } from '../products.mjs';
 import { JA, t } from '../pages/parts/ja.mjs';
-import { category, extra, ld, links, media, products, status } from '../pages/parts/media.mjs';
+import { category, extra, links, media, products, status } from '../pages/parts/media.mjs';
 
 /* What a search can match, in both languages. Long copy is reduced to its distinct words. */
 const SMALL = new Set('the and for with your you that this from are has have can its into when what each every one own not but they them their then than also only more most any all out how who'.split(' '));
@@ -63,8 +64,8 @@ export const catalogueConcepts = () => `<section class="page future" id="future"
 </section>`;
 
 export const catalogueHead = () => `${extra('', 'project-warning')}
-${ld({ '@graph': [
-  { '@type': 'CollectionPage', '@id': `${SITE}projects#page`, name: 'Products', url: `${SITE}projects`, publisher: { '@type': 'Organization', '@id': `${SITE}#org`, name: 'DevFoundy', url: SITE },
+${jsonLd({ '@graph': [
+  { '@type': 'CollectionPage', '@id': `${SITE}projects#page`, name: 'Products', url: `${SITE}projects`, publisher: ORG,
     mainEntity: { '@type': 'ItemList', numberOfItems: products.length, itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${SITE}products/${p.slug}` })) } },
-  { '@type': 'BreadcrumbList', itemListElement: [['DevFoundy', SITE], ['Products', `${SITE}projects`]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) }
+  crumbs([['DevFoundy', 'index.html'], ['Products', 'projects.html']])
 ] })}`;

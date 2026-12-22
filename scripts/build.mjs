@@ -6,11 +6,13 @@
  *   node scripts/build.mjs --check   write nothing; exit 1 if a file is out of date
  *
  * Most pages are written by hand. This script only fills the regions between
- * marker comments, and leaves every other character alone:
+ * marker comments. The one other change it makes is to links between pages,
+ * which lose their ".html" because the live host redirects those addresses:
  *
  *   <!-- df:head css="home" js="home" -->  …  <!-- /df:head -->
  *   <!-- df:header -->                     …  <!-- /df:header -->
  *   <!-- df:footer -->                     …  <!-- /df:footer -->
+ *   <!-- df:social image="default" -->     …  <!-- /df:social -->
  *   <!-- df:NAME key="value" -->           …  <!-- /df:NAME -->
  *
  * NAME is a function exported from scripts/site/regions/*.mjs, called with
@@ -23,7 +25,7 @@ import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROOT } from './site/lib.mjs';
+import { cleanLinks, ROOT } from './site/lib.mjs';
 import * as shell from './site/shell.mjs';
 
 const CHECK = process.argv.includes('--check');
@@ -38,6 +40,7 @@ let count = 0;
 
 function write(path, content) {
   count += 1;
+  if (path.endsWith('.html')) content = cleanLinks(content);
   const file = join(ROOT, path);
   if (existsSync(file) && readFileSync(file, 'utf8') === content) return;
   stale.push(path);

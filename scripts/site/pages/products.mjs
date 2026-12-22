@@ -4,17 +4,17 @@
  * nothing true to say is left out, so a product with little to show gets a
  * short page.
  */
-import { date, esc, out, read, right, SITE } from '../lib.mjs';
+import { date, esc, out, pageUrl as url, read, right, SITE } from '../lib.mjs';
 import { RELEASES, STATUS } from '../products.mjs';
 import { COURSES, PATHWAYS, SITE_RELEASES } from '../product-details.mjs';
 import { picture, shots } from '../shots.mjs';
 import { decode, dictionary, postTitle, t } from './parts/ja.mjs';
 import './parts/shot-text.mjs';
-import { category, extra, ld, links, media, names, product, products, status } from './parts/media.mjs';
+import { crumbs, jsonLd, ORG, social } from '../social.mjs';
+import { category, extra, links, media, names, product, products, status } from './parts/media.mjs';
 
 const root = '../';
 const ACADEMY = 'https://devfoundyacadamy.is-cool.dev/';
-const url = path => SITE + path.replace(/\.html$/, '');
 
 /* ---------- document ---------- */
 function document_({ path, title, description, image, css, js, data, tail = '', main }) {
@@ -25,19 +25,10 @@ function document_({ path, title, description, image, css, js, data, tail = '', 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${url(path)}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="DevFoundy">
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(description)}">
-<meta property="og:url" content="${url(path)}">
-<meta property="og:image" content="${SITE}${image}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+${social({ path, title, description, image })}
 <!-- df:head css="${css}" js="${js}" -->
 <!-- /df:head -->
-${[tail, ld(data)].filter(Boolean).join('\n')}
+${[tail, jsonLd(data)].filter(Boolean).join('\n')}
 </head>
 <body id="top">
 <!-- df:header -->
@@ -51,9 +42,6 @@ ${main}
 </html>
 `;
 }
-
-const publisher = { '@type': 'Organization', '@id': `${SITE}#org`, name: 'DevFoundy', url: SITE };
-const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url(path) })) });
 
 /* ---------- product page sections ---------- */
 const rows = list => `<dl class="rows">${list.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
@@ -184,19 +172,19 @@ function structured(p) {
   const { live, source } = p.links, path = `products/${p.slug}.html`, s = p.d.schema;
   const [shot] = shots(p.slug);
   return { '@graph': [
-    { ...s, '@id': `${url(path)}#product`, name: p.name, description: p.d.description, url: live && s['@type'] !== 'Course' ? live : url(path), mainEntityOfPage: url(path),
+    { ...s, '@id': `${url(path)}#product`, name: p.name, description: p.d.description, url: url(path), ...(live && { sameAs: live }), mainEntityOfPage: url(path),
       ...(p.version && { softwareVersion: p.version }), ...(p.licence && { license: `https://spdx.org/licenses/${p.licence === 'GPL-3.0' ? 'GPL-3.0-or-later' : p.licence}.html` }),
       ...(shot && s['@type'] !== 'ResearchProject' && { [/Software|VideoGame/.test(s['@type']) ? 'screenshot' : 'image']: `${SITE}assets/shots/${shot.file}` }),
-      ...(s['@type'] === 'SoftwareSourceCode' && { codeRepository: source }), ...(s['@type'] === 'Course' && { provider: publisher }),
-      ...(s['@type'] === 'ResearchProject' ? { parentOrganization: publisher } : { publisher }) },
-    crumbs([['DevFoundy', ''], ['Products', 'projects.html'], [p.name, path]])
+      ...(s['@type'] === 'SoftwareSourceCode' && { codeRepository: source }), ...(s['@type'] === 'Course' && { provider: ORG }),
+      ...(s['@type'] === 'ResearchProject' ? { parentOrganization: ORG } : { publisher: ORG }) },
+    crumbs([['DevFoundy', 'index.html'], ['Products', 'projects.html'], [p.name, path]])
   ] };
 }
 
 function productPage(p) {
   const tail = [p.links.warn && extra(root, 'project-warning'), p.d.trailer && extra(root, 'trailer')].filter(Boolean).join('\n');
   return document_({
-    path: `products/${p.slug}.html`, title: p.d.title, description: p.d.description, image: `assets/og/${p.slug}.jpg`, css: 'product', js: 'product', data: structured(p), tail,
+    path: `products/${p.slug}.html`, title: p.d.title, description: p.d.description, image: p.slug, css: 'product', js: 'product', data: structured(p), tail,
     main: [hero(p), stage(p), overview(p), points(p), trailer(p), academy(p), gallery(p), know(p), history(p), posts(p), next(p)].filter(Boolean).join('\n')
   });
 }
@@ -224,8 +212,8 @@ function changelog() {
   const options = [...new Map([...all, ...undated.map(p => ({ slug: p.slug, name: p.name }))].map(r => [r.slug, r.name]))];
   const description = t('Every dated release from DevFoundy’s apps, games and this website, with what changed in each one.', 'DevFoundyのアプリ、ゲーム、このウェブサイトの、日付が確認できるすべてのリリースと変更点です。');
   return document_({
-    path: 'changelog.html', title: t('Changelog — DevFoundy', '更新履歴 — DevFoundy'), description, image: 'assets/og/changelog.jpg', css: 'changelog', js: 'product',
-    data: { '@graph': [{ '@type': 'CollectionPage', '@id': `${url('changelog.html')}#page`, name: 'Changelog', description, url: url('changelog.html'), publisher }, crumbs([['DevFoundy', ''], ['Changelog', 'changelog.html']])] },
+    path: 'changelog.html', title: t('Changelog — DevFoundy', '更新履歴 — DevFoundy'), description, image: 'changelog', css: 'changelog', js: 'product',
+    data: { '@graph': [{ '@type': 'CollectionPage', '@id': `${url('changelog.html')}#page`, name: 'Changelog', description, url: url('changelog.html'), publisher: ORG }, crumbs([['DevFoundy', 'index.html'], ['Changelog', 'changelog.html']])] },
     main: `<header class="page log-hero">
   <h1>Changelog</h1>
   <p class="lede">${t('A release is listed here only when the product’s own changelog or repository records it.', 'ここに載せるのは、プロダクト自身の更新履歴やリポジトリに記録があるリリースだけです。')}</p>

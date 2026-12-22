@@ -20,6 +20,13 @@ export function asset(path) {
   return `${path}?v=${hashes.get(path)}`;
 }
 
+/* The live host answers /projects.html with a redirect to /projects, so every address leaves out ".html". */
+export const bare = path => path.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
+export const pageUrl = path => SITE + bare(path);
+
+/* Links between pages, in real <a> tags only. Source files can go on naming the .html file. */
+export const cleanLinks = html => html.replace(/<a\s[^>]*>/g, tag => tag.replace(/(\shref=")(?![a-z][a-z\d+.-]*:|\/\/)([^"?#]+\.html)(?=["?#])/i, (_, before, path) => `${before}${bare(path) || './'}`));
+
 /* How a page reaches the site root. 404.html is served at any depth, so it needs absolute paths. */
 export const rootOf = page => page === '404.html' ? '/' : '../'.repeat(page.split('/').length - 1);
 
