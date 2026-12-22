@@ -411,7 +411,8 @@ function choose(row, newTab) {
   if (page(target) === page(new URL(location.href))) {
     if (document.documentElement.classList.contains('menu-open')) document.querySelector('[data-menu]')?.click();
     dialog.close();
-    if (target.hash) location.hash = target.hash;
+    /* href, not hash: choosing the section already in the address must scroll to it again. */
+    if (target.hash) location.href = target.href;
     else scrollTo({ top: 0 });
     return;
   }

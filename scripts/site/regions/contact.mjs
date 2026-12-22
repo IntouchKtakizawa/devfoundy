@@ -7,8 +7,8 @@ export const contactProducts = () => PRODUCTS.map(p => `<option value="${p.slug}
 
 /* One plain line on what is there. A new entry in SOCIAL needs one too, so a missing line stops the build. */
 const ABOUT = {
-  YouTube: 'The DevFoundy channel, for videos.',
-  Instagram: 'The DevFoundy account, for pictures and short posts.',
+  YouTube: 'The DevFoundy channel.',
+  Instagram: 'The DevFoundy account.',
   GitHub: 'The code behind DevFoundy’s open projects.',
   Discord: 'My own profile, for a direct message. It isn’t a server.'
 };
