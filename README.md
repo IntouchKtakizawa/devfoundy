@@ -15,6 +15,7 @@ The official DevFoundy website — projects, development journal, educational re
 | `journal.html` and `blog/` | Development journal and articles |
 | `resources.html` and `resources/` | Learning resources |
 | `course/` | Course materials |
+| `music.html` and `assets/music/` | DevFoundy Music showcase |
 | `assets/` | Shared images and other static assets |
 
 ## Local preview
