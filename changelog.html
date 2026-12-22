@@ -4,21 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Changelog — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('./',l.href).href,page:'changelog'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<meta name="description" content="Every dated release from DevFoundy’s apps, games and this website, with what changed in each one.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/changelog">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="Changelog — DevFoundy">
+<meta property="og:description" content="Every dated release from DevFoundy’s apps, games and this website, with what changed in each one.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/changelog">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/changelog.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="changelog" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('./',l.href).href,page:'changelog'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="assets/prints/mark.svg">
 <link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="assets/css/changelog.css?v=a4cdfdda">
 <link rel="stylesheet" href="assets/music-player.css?v=ca782026">
 <script src="assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="assets/js/i18n.js?v=db638478" defer></script>
 <script src="assets/js/shell.js?v=128285b8" defer></script>
+<script src="assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://devfoundy.devfoundy.workers.dev/changelog#page","name":"Changelog","description":"Every dated release from DevFoundy’s apps, games and this website, with what changed in each one.","url":"https://devfoundy.devfoundy.workers.dev/changelog","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Changelog","item":"https://devfoundy.devfoundy.workers.dev/changelog"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +54,99 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>Changelog</h1></div></main>
+<main id="main">
+<header class="page log-hero">
+  <h1>Changelog</h1>
+  <p class="lede">A release is listed here only when the product’s own changelog or repository records it.</p>
+  <div class="log-filter" data-log-filter hidden><label for="log-product">Show</label><select class="field" id="log-product"><option value="">Everything</option><option value="timemachine">Project Timemachine</option><option value="website">This website</option><option value="jarvis">JARVIS</option><option value="foundyfit">FoundyFit</option><option value="foundy-flashcards">Foundy Flashcards</option><option value="stagewrite">StageWrite Studio</option><option value="foundycanvas">FoundyCanvas</option><option value="foundychess">FoundyChess</option><option value="foundyledger">FoundyLedger</option><option value="debateai">DebateAI</option></select><p class="sr" role="status" data-log-status data-no-i18n></p></div>
+</header>
+<div class="page log" data-log>
+    <section class="month" aria-labelledby="m-2026-12" data-month>
+      <div class="month-head"><h2 id="m-2026-12">December 2026</h2></div>
+      <ol><li class="release" id="timemachine-1-0-0" data-release="timemachine">
+        <div class="release-head"><h3><a href="products/timemachine.html">Project Timemachine</a> <span class="v">1.0.0</span></h3><time datetime="2026-12-22">22 Dec 2026</time></div>
+        <p class="release-title">First release, with every era open</p>
+        <details><summary>What changed</summary><ul class="notes"><li>All ten eras can be visited from the timeline in the laboratory.</li><li>Discoveries labelled as evidence, reconstruction or speculation.</li><li>A journal, a photo mode, and graphics settings from Low to Ultra.</li></ul></details>
+      </li>
+      <li class="release" id="website-2-2" data-release="website">
+        <div class="release-head"><h3>This website <span class="v">2.2</span></h3><time datetime="2026-12-22">22 Dec 2026</time></div>
+        <p class="release-title">Four more music tracks</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Who Am I, Broken Frequency, Grey Mirrors and Relic of Time, each with its own cover art.</li></ul></details>
+      </li>
+      <li class="release" id="website-2-1" data-release="website">
+        <div class="release-head"><h3>This website <span class="v">2.1</span></h3><time datetime="2026-12-22">22 Dec 2026</time></div>
+        <p class="release-title">DevFoundy Music and a site-wide player</p>
+        <details><summary>What changed</summary><ul class="notes"><li>A music page with three tracks, made with AI-assisted music production.</li><li>A player with a queue, shuffle, repeat and a visualiser that keeps its place between pages.</li></ul></details>
+      </li>
+      <li class="release" id="jarvis-0-5-0" data-release="jarvis">
+        <div class="release-head"><h3><a href="products/jarvis.html">JARVIS</a> <span class="v">0.5.0</span></h3><time datetime="2026-12-17">17 Dec 2026</time></div>
+        <p class="release-title">Everyday overhaul: faster voice and turn detection</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Replies stream in as they are written, and can be stopped, retried or edited.</li><li>Voice adapts to background noise and answers faster.</li><li>A first-run setup, one-click diagnostics and simpler settings.</li><li>Saved chats are never deleted, and a damaged file is set aside and recovered from.</li></ul></details>
+      </li>
+      <li class="release" id="foundyfit-1-1-0" data-release="foundyfit">
+        <div class="release-head"><h3><a href="products/foundyfit.html">FoundyFit</a> <span class="v">1.1.0</span></h3><time datetime="2026-12-06">6 Dec 2026</time></div>
+        <p class="release-title">Japanese, Thai, calendar reminders and Apple Health import</p>
+        <details><summary>What changed</summary><ul class="notes"><li>The whole app in Japanese and Thai, including notifications.</li><li>Export plans to a calendar app, so reminders arrive while FoundyFit is closed.</li><li>Import workouts from an Apple Health export, without duplicates.</li><li>A workout needs at least one finished set before it counts.</li></ul></details>
+      </li>
+      <li class="release" id="foundyfit-1-0-0" data-release="foundyfit">
+        <div class="release-head"><h3><a href="products/foundyfit.html">FoundyFit</a> <span class="v">1.0.0</span></h3><time datetime="2026-12-06">6 Dec 2026</time></div>
+        <p class="release-title">First public release</p>
+        <details><summary>What changed</summary><ul class="notes"><li>A dashboard you can rearrange, an activity calendar and a workout logger.</li><li>A private wellness journal with charts.</li><li>Achievements, challenges, and Foundy the mascot.</li><li>Installs like an app and works offline.</li></ul></details>
+      </li>
+      <li class="release" id="website-2-0" data-release="website">
+        <div class="release-head"><h3>This website <span class="v">2.0</span></h3><time datetime="2026-12">Dec 2026</time></div>
+        <p class="release-title">Product directory, Academy feature and a refined homepage</p>
+        
+      </li></ol>
+    </section>
+    <section class="month" aria-labelledby="m-2026-11" data-month>
+      <div class="month-head"><h2 id="m-2026-11">November 2026</h2></div>
+      <ol><li class="release" id="foundy-flashcards-1-1-0" data-release="foundy-flashcards">
+        <div class="release-head"><h3><a href="products/foundy-flashcards.html">Foundy Flashcards</a> <span class="v">1.1.0</span></h3><time datetime="2026-11-24">24 Nov 2026</time></div>
+        <p class="release-title">Simpler to use, on every screen size</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Five main places instead of a long menu, and one clear next step on Home.</li><li>Distraction-free study sessions on phones, with answer buttons in thumb reach.</li><li>Advanced options moved behind “More options”.</li><li>Fixed sideways scrolling on small screens and zooming when typing on iPhone.</li></ul></details>
+      </li>
+      <li class="release" id="foundy-flashcards-1-0-0" data-release="foundy-flashcards">
+        <div class="release-head"><h3><a href="products/foundy-flashcards.html">Foundy Flashcards</a> <span class="v">1.0.0</span></h3><time datetime="2026-11-24">24 Nov 2026</time></div>
+        <p class="release-title">First public release</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Decks, folders, tags and a card editor with Markdown, maths and images.</li><li>Import from text, Markdown, Word, PDF, CSV and Foundy JSON.</li><li>Six study modes, including FSRS spaced repetition and exams.</li><li>Statistics, complete backups and offline use.</li></ul></details>
+      </li>
+      <li class="release" id="stagewrite-2-0-0" data-release="stagewrite">
+        <div class="release-head"><h3><a href="products/stagewrite.html">StageWrite Studio</a> <span class="v">2.0.0</span></h3><time datetime="2026-11-21">21 Nov 2026</time></div>
+        <p class="release-title">Rebuilt from the ground up, phone first</p>
+        <details><summary>What changed</summary><ul class="notes"><li>A ground-up rewrite of version 1.6 in React and TypeScript.</li><li>Designed for phones first: a bottom tab bar, a floating transport and a chord editor that opens from the bottom of the screen.</li><li>Songs can have several sections, such as verse, chorus and bridge, with repeats.</li><li>A new harmony view, a tuner, and song sharing by link.</li><li>Version 1.6 is still available in the repository.</li></ul></details>
+      </li></ol>
+    </section>
+    <section class="month" aria-labelledby="undated" data-month>
+      <div class="month-head"><h2 id="undated">No dated release</h2><p>These are online too, but no release date is written down.</p></div>
+      <ol><li class="release" id="foundycanvas-0-1-0" data-release="foundycanvas">
+        <div class="release-head"><h3><a href="products/foundycanvas.html">FoundyCanvas</a> <span class="v">0.1.0</span></h3></div>
+        <p class="release-title">Foundation: the first public version</p><p class="release-why">The changelog still marks this version as unreleased, although the app is online.</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Infinite canvas with ideas, tasks, sticky notes and text.</li><li>Mind mapping from the keyboard, with automatic layouts.</li><li>Kanban board and task list that share the canvas data.</li><li>16 templates, a command palette, and import and export.</li></ul></details>
+      </li>
+      <li class="release" id="foundychess-0-1-0" data-release="foundychess">
+        <div class="release-head"><h3><a href="products/foundychess.html">FoundyChess</a> <span class="v">0.1.0</span></h3></div>
+        <p class="release-title">First version, still being shaped</p><p class="release-why">The changelog marks this version as unreleased, although the app is online.</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Live Stockfish 19 analysis and a game review with a documented method.</li><li>9,441 puzzles, opening search and spaced practice for a repertoire.</li><li>Since then: a redesigned interface on every page, a home screen that suggests what to do next, and new report tabs.</li></ul></details>
+      </li>
+      <li class="release" id="foundy-flashcards-next" data-release="foundy-flashcards">
+        <div class="release-head"><h3><a href="products/foundy-flashcards.html">Foundy Flashcards</a></h3></div>
+        <p class="release-title">Accounts, sync and shared decks</p><p class="release-why">Not yet in a numbered version</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Optional Google sign-in with sync between devices.</li><li>Private, unlisted and public deck links.</li><li>Explore: a place to search and preview published decks.</li></ul></details>
+      </li>
+      <li class="release" id="foundyledger-0-1-0" data-release="foundyledger">
+        <div class="release-head"><h3><a href="products/foundyledger.html">FoundyLedger</a> <span class="v">0.1.0</span></h3></div>
+        <p class="release-title">First release</p><p class="release-why">The changelog lists this release without a date.</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Accounts, transactions, budgets, recurring items and reports.</li><li>An Audit Centre with reconciliation and ten consistency checks.</li><li>Google sign-in with sync, encrypted backups and a demo mode.</li></ul></details>
+      </li>
+      <li class="release" id="debateai-0-1" data-release="debateai">
+        <div class="release-head"><h3><a href="products/debateai.html">DebateAI</a> <span class="v">0.1</span></h3></div>
+        <p class="release-title">First version</p><p class="release-why">The README describes this version without a release date.</p>
+        <details><summary>What changed</summary><ul class="notes"><li>Quick, Strong and Overkill modes, with speeches from 10 seconds to 30 minutes.</li><li>Works with Ollama, a ChatGPT account or an OpenAI API key when run locally.</li></ul></details>
+      </li></ol>
+    </section>
+</div>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

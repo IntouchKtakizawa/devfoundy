@@ -3,22 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Frontlines — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/frontlines'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>Frontlines: a strategy game in development — DevFoundy</title>
+<meta name="description" content="A real-time strategy game I am building, about controlling units, taking territory and fighting tactical battles. There is nothing to play yet.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/frontlines">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="Frontlines: a strategy game in development — DevFoundy">
+<meta property="og:description" content="A real-time strategy game I am building, about controlling units, taking territory and fighting tactical battles. There is nothing to play yet.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/frontlines">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/frontlines.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/frontlines'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","genre":"Real-time strategy","creativeWorkStatus":"In development","@id":"https://devfoundy.devfoundy.workers.dev/products/frontlines#product","name":"Frontlines","description":"A real-time strategy game I am building, about controlling units, taking territory and fighting tactical battles. There is nothing to play yet.","url":"https://devfoundy.devfoundy.workers.dev/products/frontlines","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/frontlines","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"Frontlines","item":"https://devfoundy.devfoundy.workers.dev/products/frontlines"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +54,28 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>Frontlines</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>Frontlines</h1>
+  <div class="hero-side">
+    <p class="lede">A real-time strategy game project with tactical battles.</p>
+    
+    
+    <p class="no-link">There is no public build or repository to open yet, so this page has no button.</p>
+  </div>
+</header>
+<div class="page stage"><span class="media media-print" style="--field:var(--cream);--vt:product-frontlines"><img src="../assets/prints/frontlines-tactical-map.svg" width="1440" height="600" alt="Illustration of a hexagonal battle map with flags, unit tokens and attack arrows" fetchpriority="high" decoding="async"></span></div>
+<section class="page overview">
+  <p class="lead">My ongoing attempt at a real-time strategy game: moving units, capturing territory, and making the systems underneath hold together.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-building">In development</span><span class="about">Not ready to open yet.</span></dd></div><div><dt>Category</dt><dd>Games & worlds</dd></div><div><dt>Built with</dt><dd><ul><li>TypeScript</li></ul></dd></div></dl>
+</section>
+<section class="page part posts" aria-labelledby="journal">
+  <h2 id="journal">From the journal</h2>
+  <div class="part-body"><ul><li><a href="../blog/why-i-want-to-try-game-development-again.html"><strong>Why I Want to Try Game Development Again</strong><time datetime="2026-11-06">6 Nov 2026</time></a></li><li><a href="../blog/beyond-development-learning-the-business-of-making-games.html"><strong>Beyond Development: Learning the Business of Making Games</strong><time datetime="2026-11-30">30 Nov 2026</time></a></li></ul></div>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="first-website.html"><span class="media media-print" style="--field:var(--indigo);--vt:product-first-website"><img src="../assets/prints/first-website-launch.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>Build &amp; Deploy Your First Website</strong></a><a class="turn" rel="next" href="stagecue-iem.html"><span class="media media-print" style="--field:var(--pink);--vt:product-stagecue-iem"><img src="../assets/prints/stagecue-iem-pack.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>StageCue IEM</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

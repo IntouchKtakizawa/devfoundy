@@ -3,22 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FoundyFit — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/foundyfit'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>FoundyFit: a playful, private activity tracker — DevFoundy</title>
+<meta name="description" content="Track workouts and activities, plan your week and keep a private wellness journal, in English, Japanese or Thai. Everything stays on your device.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/foundyfit">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="FoundyFit: a playful, private activity tracker — DevFoundy">
+<meta property="og:description" content="Track workouts and activities, plan your week and keep a private wellness journal, in English, Japanese or Thai. Everything stays on your device.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/foundyfit">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/foundyfit.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/foundyfit'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<link rel="stylesheet" href="../assets/project-warning.css?v=1ce33a20">
+<script src="../assets/project-warning.js?v=af2229e7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"HealthApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/foundyfit#product","name":"FoundyFit","description":"Track workouts and activities, plan your week and keep a private wellness journal, in English, Japanese or Thai. Everything stays on your device.","url":"https://intouchktakizawa.github.io/FoundyFit/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/foundyfit","softwareVersion":"1.1","screenshot":"https://devfoundy.devfoundy.workers.dev/assets/shots/foundyfit-1.webp","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"FoundyFit","item":"https://devfoundy.devfoundy.workers.dev/products/foundyfit"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +56,46 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>FoundyFit</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>FoundyFit</h1>
+  <div class="hero-side">
+    <p class="lede">A playful, privacy-first fitness and activity companion.</p>
+    <div class="actions"><a class="btn" href="https://intouchktakizawa.github.io/FoundyFit/" data-project-warning="FoundyFit" target="_blank" rel="noopener noreferrer">Open beta <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/IntouchKtakizawa/FoundyFit" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
+    
+    
+  </div>
+</header>
+<div class="page stage"><a class="zoom" href="../assets/shots/foundyfit-1.webp" data-zoom data-caption="A day's movement at a glance"><span class="media media-shot" style="--field:var(--orange);--vt:product-foundyfit"><img src="../assets/shots/foundyfit-1-720.webp" srcset="../assets/shots/foundyfit-1-720.webp 720w, ../assets/shots/foundyfit-1.webp 1440w" sizes="(min-width: 1360px) 1240px, 92vw" width="1440" height="900" alt="FoundyFit's overview with a level 2 badge, a completed daily check-in, 45 active minutes this week and the orange mascot." fetchpriority="high" decoding="async"></span></a></div>
+<section class="page overview">
+  <p class="lead">FoundyFit rewards showing up, variety and rest. It never scores your body, your food or the workouts you missed, and its mascot never looks sad.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-beta">Beta</span><span class="about">Usable, and still changing.</span></dd></div><div><dt>Version</dt><dd>1.1</dd></div><div><dt>Category</dt><dd>Fitness</dd></div><div><dt>Built with</dt><dd><ul><li>TypeScript</li><li>PWA</li></ul></dd></div></dl>
+</section>
+<section class="page part points" aria-labelledby="what">
+  <h2 id="what">What it does</h2>
+  <div class="part-body"><ul><li><h3>Plan on a calendar</h3><p>Month, week, day and agenda views, with recurring activities. Export your plans to your phone’s calendar to get reminders when the app is closed.</p></li><li><h3>Log a workout</h3><p>More than 60 exercises, your own routines, and live sessions with a timer.</p></li><li><h3>Check in with yourself</h3><p>An optional journal for sleep, hydration, energy, mood and soreness, with charts to compare weeks.</p></li><li><h3>Play along</h3><p>Levels, 46 achievements, challenges and coins to dress up Foundy. No real money and no loot boxes, and leaving a challenge is always free.</p></li><li><h3>Bring your history</h3><p>Import workouts from an Apple Health export. The file is read on your device.</p></li></ul></div>
+</section>
+<section class="page gallery" aria-labelledby="screens">
+  <h2 id="screens">Screens</h2>
+  <div class="wide" data-count="2"><figure><a class="zoom shot" href="../assets/shots/foundyfit-2.webp" data-zoom data-caption="Dress the mascot with earned coins"><img src="../assets/shots/foundyfit-2-720.webp" srcset="../assets/shots/foundyfit-2-720.webp 720w, ../assets/shots/foundyfit-2.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="FoundyFit's mascot page with a smiling orange character in a sweatband beside a wardrobe of hats to unlock." loading="lazy" decoding="async"></a><figcaption>Dress the mascot with earned coins</figcaption></figure><figure><a class="zoom shot" href="../assets/shots/foundyfit-3.webp" data-zoom data-caption="Browse exercises by type"><img src="../assets/shots/foundyfit-3-720.webp" srcset="../assets/shots/foundyfit-3-720.webp 720w, ../assets/shots/foundyfit-3.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="FoundyFit's exercise list in three columns, with filters for strength, cardio, stretching, mobility and sport." loading="lazy" decoding="async"></a><figcaption>Browse exercises by type</figcaption></figure></div>
+  <div class="tall"><figure><a class="zoom shot" href="../assets/shots/foundyfit-m.webp" data-zoom data-caption="The daily overview on a phone"><img src="../assets/shots/foundyfit-m-390.webp" srcset="../assets/shots/foundyfit-m-390.webp 390w, ../assets/shots/foundyfit-m.webp 780w" sizes="(min-width: 900px) 36vw, 60vw" width="780" height="1688" alt="FoundyFit's overview on a phone after a completed daily check-in." loading="lazy" decoding="async"></a><figcaption>The daily overview on a phone</figcaption></figure></div>
+</section>
+<section class="page part know" aria-labelledby="know">
+  <h2 id="know">Good to know</h2>
+  <div class="part-body"><dl class="rows"><div><dt>Your data</dt><dd>Stored on your device, with backup and restore, and export to CSV and JSON.</dd></div><div><dt>Offline</dt><dd>Works offline after the first load, and can be added to a home screen.</dd></div><div><dt>Languages</dt><dd>English, Japanese and Thai.</dd></div><div><dt>Accounts</dt><dd>None. Everything stays on one device.</dd></div></dl><div class="limits"><h3>Current limits</h3><ul><li>FoundyFit is not a medical device and gives no medical advice.</li><li>It can’t read Apple Health live. That would need a native app, so it imports an export file instead.</li></ul></div></div>
+</section>
+<section class="page part history" aria-labelledby="versions">
+  <h2 id="versions">Version history</h2>
+  <div class="part-body"><ol><li><div class="release-when"><strong>1.1.0</strong><span><time datetime="2026-12-06">6 Dec 2026</time></span></div><div><h3>Japanese, Thai, calendar reminders and Apple Health import</h3><ul class="notes"><li>The whole app in Japanese and Thai, including notifications.</li><li>Export plans to a calendar app, so reminders arrive while FoundyFit is closed.</li><li>Import workouts from an Apple Health export, without duplicates.</li><li>A workout needs at least one finished set before it counts.</li></ul></div></li><li><div class="release-when"><strong>1.0.0</strong><span><time datetime="2026-12-06">6 Dec 2026</time></span></div><div><h3>First public release</h3><ul class="notes"><li>A dashboard you can rearrange, an activity calendar and a workout logger.</li><li>A private wellness journal with charts.</li><li>Achievements, challenges, and Foundy the mascot.</li><li>Installs like an app and works offline.</li></ul></div></li></ol>
+    <a class="link" href="../changelog.html">See every release <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+</section>
+<section class="page part posts" aria-labelledby="journal">
+  <h2 id="journal">From the journal</h2>
+  <div class="part-body"><ul><li><a href="../blog/i-don-t-want-a-streak-to-decide-whether-i-enjoy-something.html"><strong>I Don't Want a Streak to Decide Whether I Enjoy Something</strong><time datetime="2026-10-18">18 Oct 2026</time></a></li></ul></div>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="kineticform.html"><span class="media media-shot" style="--field:var(--lime);--vt:product-kineticform"><img src="../assets/shots/kineticform-1-720.webp" srcset="../assets/shots/kineticform-1-720.webp 720w, ../assets/shots/kineticform-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>KineticForm</strong></a><a class="turn" rel="next" href="foundyledger.html"><span class="media media-shot" style="--field:var(--lime);--vt:product-foundyledger"><img src="../assets/shots/foundyledger-2-720.webp" srcset="../assets/shots/foundyledger-2-720.webp 720w, ../assets/shots/foundyledger-2.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>FoundyLedger</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

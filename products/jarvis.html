@@ -3,22 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JARVIS — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/jarvis'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>JARVIS: a personal assistant that runs on your Mac — DevFoundy</title>
+<meta name="description" content="Chat with it, talk to it, and ask it to remember things. JARVIS runs on your Mac and keeps your conversations, notes and memories there.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/jarvis">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="JARVIS: a personal assistant that runs on your Mac — DevFoundy">
+<meta property="og:description" content="Chat with it, talk to it, and ask it to remember things. JARVIS runs on your Mac and keeps your conversations, notes and memories there.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/jarvis">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/jarvis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/jarvis'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<link rel="stylesheet" href="../assets/project-warning.css?v=1ce33a20">
+<script src="../assets/project-warning.js?v=af2229e7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS","@id":"https://devfoundy.devfoundy.workers.dev/products/jarvis#product","name":"JARVIS","description":"Chat with it, talk to it, and ask it to remember things. JARVIS runs on your Mac and keeps your conversations, notes and memories there.","url":"https://intouchktakizawa.github.io/jarvis-local-assistant/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/jarvis","softwareVersion":"0.5","screenshot":"https://devfoundy.devfoundy.workers.dev/assets/shots/jarvis-1.webp","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"JARVIS","item":"https://devfoundy.devfoundy.workers.dev/products/jarvis"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +56,42 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>JARVIS</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>JARVIS</h1>
+  <div class="hero-side">
+    <p class="lede">A personal assistant with chat, voice, notes, memory, and interactive tools.</p>
+    <div class="actions"><a class="btn" href="https://intouchktakizawa.github.io/jarvis-local-assistant/" data-project-warning="JARVIS" target="_blank" rel="noopener noreferrer">Open interface <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/IntouchKtakizawa/jarvis-local-assistant" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
+    
+    
+  </div>
+</header>
+<div class="page stage"><a class="zoom" href="../assets/shots/jarvis-1.webp" data-zoom data-caption="The JARVIS interface before pairing"><span class="media media-shot" style="--field:var(--night-2);--vt:product-jarvis"><img src="../assets/shots/jarvis-1-720.webp" srcset="../assets/shots/jarvis-1-720.webp 720w, ../assets/shots/jarvis-1.webp 1440w" sizes="(min-width: 1360px) 1240px, 92vw" width="1440" height="900" alt="The JARVIS home screen with a glowing blue dog hologram, four suggestion cards and a message box, not yet paired to a Mac." fetchpriority="high" decoding="async"></span></a></div>
+<section class="page overview">
+  <p class="lead">An experiment in having an assistant of my own. It runs on a Mac, answers by text or voice, and shows some answers as maps, weather and small tools.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-demo">Demo</span><span class="about">Try part of it online. The full version needs your own setup.</span></dd></div><div><dt>Version</dt><dd>0.5</dd></div><div><dt>Category</dt><dd>AI</dd></div><div><dt>Built with</dt><dd><ul><li>Node.js</li><li>JavaScript</li><li>Local storage</li></ul></dd></div></dl>
+</section>
+<section class="page part points" aria-labelledby="what">
+  <h2 id="what">What it does</h2>
+  <div class="part-body"><ul><li><h3>Talk to it</h3><p>Speech is recognised on your Mac. Live voice lets you go back and forth without touching the keyboard.</p></li><li><h3>Ask it to remember</h3><p>Memories and notes can be searched, edited and deleted. Only what is relevant is sent with a question.</p></li><li><h3>More than text</h3><p>Weather, maps, photos, timers, checklists, calculators and a planner. You can turn each one off.</p></li><li><h3>Choose the model</h3><p>Connect a ChatGPT account, or run a local model with Ollama so the thinking happens on your Mac.</p></li></ul></div>
+</section>
+<section class="page gallery" aria-labelledby="screens">
+  <h2 id="screens">Screens</h2>
+  <div class="wide" data-count="1"><figure><a class="zoom shot" href="../assets/shots/jarvis-2.webp" data-zoom data-caption="Voice mode, waiting for its Mac"><img src="../assets/shots/jarvis-2-720.webp" srcset="../assets/shots/jarvis-2-720.webp 720w, ../assets/shots/jarvis-2.webp 1440w" sizes="(min-width: 1360px) 1280px, 92vw" width="1440" height="900" alt="JARVIS voice mode with the blue hologram, a Start live voice button and a waveform, waiting to be paired with a Mac." loading="lazy" decoding="async"></a><figcaption>Voice mode, waiting for its Mac</figcaption></figure></div>
+  <div class="tall"><figure><a class="zoom shot" href="../assets/shots/jarvis-m.webp" data-zoom data-caption="JARVIS on a phone, unpaired"><img src="../assets/shots/jarvis-m-390.webp" srcset="../assets/shots/jarvis-m-390.webp 390w, ../assets/shots/jarvis-m.webp 780w" sizes="(min-width: 900px) 36vw, 60vw" width="780" height="1688" alt="The JARVIS home screen on a phone, with suggestion cards, a message box and a note to pair with a Mac." loading="lazy" decoding="async"></a><figcaption>JARVIS on a phone, unpaired</figcaption></figure></div>
+</section>
+<section class="page part know" aria-labelledby="know">
+  <h2 id="know">Good to know</h2>
+  <div class="part-body"><dl class="rows"><div><dt>What you need</dt><dd>A Mac with Apple silicon, Node.js 22.9 or newer, and one AI connection. Windows and Linux are not supported.</dd></div><div><dt>The web interface</dt><dd>The page online is only the front. It has to be paired with JARVIS running on your Mac.</dd></div><div><dt>Your data</dt><dd>Conversations, notes and voice recordings stay on your Mac. With a ChatGPT account, your messages are sent to OpenAI.</dd></div></dl><div class="limits"><h3>Current limits</h3><ul><li>It can’t read email, calendars or files on your computer, or control other apps.</li><li>Timers only ring while the page is open.</li></ul></div></div>
+</section>
+<section class="page part history" aria-labelledby="versions">
+  <h2 id="versions">Version history</h2>
+  <div class="part-body"><ol><li><div class="release-when"><strong>0.5.0</strong><span><time datetime="2026-12-17">17 Dec 2026</time></span></div><div><h3>Everyday overhaul: faster voice and turn detection</h3><ul class="notes"><li>Replies stream in as they are written, and can be stopped, retried or edited.</li><li>Voice adapts to background noise and answers faster.</li><li>A first-run setup, one-click diagnostics and simpler settings.</li><li>Saved chats are never deleted, and a damaged file is set aside and recovered from.</li></ul></div></li></ol>
+    <a class="link" href="../changelog.html">See every release <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="debateai.html"><span class="media media-shot" style="--field:var(--night-2);--vt:product-debateai"><img src="../assets/shots/debateai-1-720.webp" srcset="../assets/shots/debateai-1-720.webp 720w, ../assets/shots/debateai-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>DebateAI</strong></a><a class="turn" rel="next" href="kineticpeak.html"><span class="media media-shot" style="--field:var(--orange);--vt:product-kineticpeak"><img src="../assets/shots/kineticpeak-1-720.webp" srcset="../assets/shots/kineticpeak-1-720.webp 720w, ../assets/shots/kineticpeak-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>KineticPeak</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

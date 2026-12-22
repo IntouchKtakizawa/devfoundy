@@ -3,22 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FoundyPortable — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/foundyportable'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>FoundyPortable: an early experiment — DevFoundy</title>
+<meta name="description" content="An early experiment in a developer workspace you can carry with you. So far it is a repository and a question.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/foundyportable">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="FoundyPortable: an early experiment — DevFoundy">
+<meta property="og:description" content="An early experiment in a developer workspace you can carry with you. So far it is a repository and a question.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/foundyportable">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/foundyportable.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/foundyportable'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","creativeWorkStatus":"In development","@id":"https://devfoundy.devfoundy.workers.dev/products/foundyportable#product","name":"FoundyPortable","description":"An early experiment in a developer workspace you can carry with you. So far it is a repository and a question.","url":"https://devfoundy.devfoundy.workers.dev/products/foundyportable","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/foundyportable","codeRepository":"https://github.com/IntouchKtakizawa/FoundyPortable","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"FoundyPortable","item":"https://devfoundy.devfoundy.workers.dev/products/foundyportable"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +54,24 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>FoundyPortable</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>FoundyPortable</h1>
+  <div class="hero-side">
+    <p class="lede">An early-stage project exploring a portable developer workspace.</p>
+    <div class="actions"><a class="btn" href="https://github.com/IntouchKtakizawa/FoundyPortable" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
+    
+    
+  </div>
+</header>
+<div class="page stage"><span class="media media-print" style="--field:var(--wash);--vt:product-foundyportable"><img src="../assets/prints/portable-ssd-laptop.svg" width="1440" height="600" alt="Illustration of a portable SSD connected to a laptop" fetchpriority="high" decoding="async"></span></div>
+<section class="page overview">
+  <p class="lead">Could a whole developer workspace travel with you? That is the question. So far there is a new repository and almost nothing in it.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-building">In development</span><span class="about">Not ready to open yet.</span></dd></div><div><dt>Category</dt><dd>Productivity</dd></div></dl>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="thumbnail-studio.html"><span class="media media-print" style="--field:var(--lavender);--vt:product-thumbnail-studio"><img src="../assets/prints/thumbnail-layered-frames.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>DevFoundy Thumbnail Studio</strong></a><a class="turn" rel="next" href="human-ai-attraction.html"><span class="media media-print" style="--field:var(--pink);--vt:product-human-ai-attraction"><img src="../assets/prints/human-ai-attraction-study.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>Human–AI Romantic Attraction</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

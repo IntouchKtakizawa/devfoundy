@@ -3,22 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sleeve — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/sleeve'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>Sleeve: a journal for the music you hear — DevFoundy</title>
+<meta name="description" content="Rate songs and albums from 0 to 10, keep notes, and look back on what you listened to. Sleeve needs no account and keeps your ratings in your browser.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/sleeve">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="Sleeve: a journal for the music you hear — DevFoundy">
+<meta property="og:description" content="Rate songs and albums from 0 to 10, keep notes, and look back on what you listened to. Sleeve needs no account and keeps your ratings in your browser.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/sleeve">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/sleeve.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/sleeve'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"MultimediaApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/sleeve#product","name":"Sleeve","description":"Rate songs and albums from 0 to 10, keep notes, and look back on what you listened to. Sleeve needs no account and keeps your ratings in your browser.","url":"https://sleeve.is-local.org/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/sleeve","screenshot":"https://devfoundy.devfoundy.workers.dev/assets/shots/sleeve-1.webp","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"Sleeve","item":"https://devfoundy.devfoundy.workers.dev/products/sleeve"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +54,41 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>Sleeve</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>Sleeve</h1>
+  <div class="hero-side">
+    <p class="lede">Discover music, rate songs and albums, and keep a listening journal.</p>
+    <div class="actions"><a class="btn" href="https://sleeve.is-local.org/" target="_blank" rel="noopener noreferrer">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
+    
+    
+  </div>
+</header>
+<div class="page stage"><a class="zoom" href="../assets/shots/sleeve-1.webp" data-zoom data-caption="Your taste, worked out from ratings"><span class="media media-shot" style="--field:var(--pink);--vt:product-sleeve"><img src="../assets/shots/sleeve-1-720.webp" srcset="../assets/shots/sleeve-1-720.webp 720w, ../assets/shots/sleeve-1.webp 1440w" sizes="(min-width: 1360px) 1240px, 92vw" width="1440" height="900" alt="Sleeve's Insights page in light theme: 8 records rated, an 8.3 average, 5 genres and bars for the highest-rated genres." fetchpriority="high" decoding="async"></span></a></div>
+<section class="page overview">
+  <p class="lead">A place to decide what you think of a record and remember it later. Search, score it out of ten, write a line about why.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-live">Live</span><span class="about">Ready to use today.</span></dd></div><div><dt>Category</dt><dd>Music & stage</dd></div><div><dt>Built with</dt><dd><ul><li>React</li><li>TypeScript</li><li>Vite</li><li>Local storage</li></ul></dd></div></dl>
+</section>
+<section class="page part points" aria-labelledby="what">
+  <h2 id="what">What it does</h2>
+  <div class="part-body"><ul><li><h3>Rate precisely</h3><p>Score songs and albums from 0 to 10 in steps of 0.1, add notes and mark favourites.</p></li><li><h3>Find something new</h3><p>Search Apple Music, explore a shuffled mix by genre, or roll a random song. Paste a Spotify link to rate that instead.</p></li><li><h3>Rate what you played</h3><p>Connect Last.fm or import your Spotify listening history, then rate those songs in one tap.</p></li><li><h3>Make a recap</h3><p>A picture of your month, your year or everything so far, sized for a story.</p></li><li><h3>Compare taste</h3><p>Share a link with your top 40 records and see how closely a friend agrees. Your notes are never included.</p></li></ul></div>
+</section>
+<section class="page gallery" aria-labelledby="screens">
+  <h2 id="screens">Screens</h2>
+  <div class="wide" data-count="2"><figure><a class="zoom shot" href="../assets/shots/sleeve-2.webp" data-zoom data-caption="Score a song and say why"><img src="../assets/shots/sleeve-2-720.webp" srcset="../assets/shots/sleeve-2-720.webp 720w, ../assets/shots/sleeve-2.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="Sleeve's rating panel with a song scored 8.0 out of 10, the tags Great Vocals and Atmospheric selected, and space for notes." loading="lazy" decoding="async"></a><figcaption>Score a song and say why</figcaption></figure><figure><a class="zoom shot" href="../assets/shots/sleeve-3.webp" data-zoom data-caption="The same insights after dark"><img src="../assets/shots/sleeve-3-720.webp" srcset="../assets/shots/sleeve-3-720.webp 720w, ../assets/shots/sleeve-3.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="Sleeve's Insights page in dark theme, with rating totals, a recap card and a taste comparison panel." loading="lazy" decoding="async"></a><figcaption>The same insights after dark</figcaption></figure></div>
+  <div class="tall"><figure><a class="zoom shot" href="../assets/shots/sleeve-m.webp" data-zoom data-caption="Rating a song on a phone"><img src="../assets/shots/sleeve-m-390.webp" srcset="../assets/shots/sleeve-m-390.webp 390w, ../assets/shots/sleeve-m.webp 780w" sizes="(min-width: 900px) 36vw, 60vw" width="780" height="1688" alt="Sleeve's rating panel on a phone, with a score of 8.0 out of 10 and two tags selected." loading="lazy" decoding="async"></a><figcaption>Rating a song on a phone</figcaption></figure></div>
+</section>
+<section class="page part know" aria-labelledby="know">
+  <h2 id="know">Good to know</h2>
+  <div class="part-body"><dl class="rows"><div><dt>Accounts</dt><dd>None needed.</dd></div><div><dt>Your data</dt><dd>Ratings and notes stay in this browser. Clearing its data removes them.</dd></div><div><dt>Backups</dt><dd>Export and restore as JSON, or export CSV for a spreadsheet.</dd></div><div><dt>Offline</dt><dd>Your collection is local, but search and artwork need an internet connection.</dd></div></dl></div>
+</section>
+<section class="page part posts" aria-labelledby="journal">
+  <h2 id="journal">From the journal</h2>
+  <div class="part-body"><ul><li><a href="../blog/why-i-build-things-nobody-asked-for.html"><strong>Why I Build Things Nobody Asked For</strong><time datetime="2026-11-20">20 Nov 2026</time></a></li></ul></div>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="foundy-flashcards.html"><span class="media media-shot" style="--field:var(--wash);--vt:product-foundy-flashcards"><img src="../assets/shots/foundy-flashcards-1-720.webp" srcset="../assets/shots/foundy-flashcards-1-720.webp 720w, ../assets/shots/foundy-flashcards-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>Foundy Flashcards</strong></a><a class="turn" rel="next" href="kineticform.html"><span class="media media-shot" style="--field:var(--lime);--vt:product-kineticform"><img src="../assets/shots/kineticform-1-720.webp" srcset="../assets/shots/kineticform-1-720.webp 720w, ../assets/shots/kineticform-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>KineticForm</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">

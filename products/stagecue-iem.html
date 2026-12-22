@@ -3,22 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>StageCue IEM — DevFoundy</title>
-<!-- df:head css="product" -->
-<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/stagecue-iem'};D.load=()=>D.dict||=Promise.all(['common',].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<title>StageCue IEM: cues and click tracks for live bands — DevFoundy</title>
+<meta name="description" content="An offline desktop system for cues, click and backing tracks at live shows, written in Rust. In development, and not ready for a real stage.">
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/products/stagecue-iem">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="StageCue IEM: cues and click tracks for live bands — DevFoundy">
+<meta property="og:description" content="An offline desktop system for cues, click and backing tracks at live shows, written in Rust. In development, and not ready for a real stage.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/products/stagecue-iem">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/stagecue-iem.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- df:head css="product" js="product" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'products/stagecue-iem'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="../assets/css/product.css?v=d1794573">
+<link rel="stylesheet" href="../assets/css/product.css?v=cdd82a05">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
+<script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
+<link rel="stylesheet" href="../assets/project-warning.css?v=1ce33a20">
+<script src="../assets/project-warning.js?v=af2229e7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","programmingLanguage":"Rust","creativeWorkStatus":"In development","@id":"https://devfoundy.devfoundy.workers.dev/products/stagecue-iem#product","name":"StageCue IEM","description":"An offline desktop system for cues, click and backing tracks at live shows, written in Rust. In development, and not ready for a real stage.","url":"https://devfoundy.devfoundy.workers.dev/products/stagecue-iem","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/stagecue-iem","codeRepository":"https://github.com/IntouchKtakizawa/StageCue_IEM","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"StageCue IEM","item":"https://devfoundy.devfoundy.workers.dev/products/stagecue-iem"}]}]}</script>
 </head>
-<body>
+<body id="top">
 <!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
@@ -41,7 +56,36 @@
   </div>
 </header>
 <!-- /df:header -->
-<main id="main"><div class="page"><h1>StageCue IEM</h1></div></main>
+<main id="main">
+<header class="page hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects.html">All products</a></nav>
+  <h1>StageCue IEM</h1>
+  <div class="hero-side">
+    <p class="lede">A stage-technology experiment built around live production workflows.</p>
+    <div class="actions"><a class="btn" href="https://github.com/IntouchKtakizawa/StageCue_IEM" data-project-warning="StageCue IEM" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
+    
+    
+  </div>
+</header>
+<div class="page stage"><span class="media media-print" style="--field:var(--pink);--vt:product-stagecue-iem"><img src="../assets/prints/stagecue-iem-pack.svg" width="1440" height="600" alt="Illustration of an in-ear monitor belt pack with two earpieces" fetchpriority="high" decoding="async"></span></div>
+<section class="page overview">
+  <p class="lead">A desktop system for the things a live band hears and the audience doesn’t: cues, a click and backing tracks. It is built to work without the internet.</p>
+  <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-building">In development</span><span class="about">Not ready to open yet.</span></dd></div><div><dt>Category</dt><dd>Music & stage</dd></div><div><dt>Built with</dt><dd><ul><li>Rust</li></ul></dd></div></dl>
+</section>
+<section class="page part points" aria-labelledby="what">
+  <h2 id="what">What it does</h2>
+  <div class="part-body"><ul><li><h3>Map the song</h3><p>Edit sections, tempo changes, ramps and pickups, starting from one of three templates.</p></li><li><h3>Plan the set</h3><p>A setlist, a mixer with routing checks, and a separate view for performing.</p></li><li><h3>Keep it safe</h3><p>Projects are saved atomically, with backups and recovery snapshots.</p></li></ul></div>
+</section>
+<section class="page part know" aria-labelledby="know">
+  <h2 id="know">Current limits</h2>
+  <div class="part-body"><div class="limits"><p>The audio output is still silent. Please don’t use it for a show.</p></div></div>
+</section>
+<section class="page part posts" aria-labelledby="journal">
+  <h2 id="journal">From the journal</h2>
+  <div class="part-body"><ul><li><a href="../blog/the-technology-behind-a-performance-interests-me-too.html"><strong>The Technology Behind a Performance Interests Me Too</strong><time datetime="2026-10-20">20 Oct 2026</time></a></li></ul></div>
+</section>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="frontlines.html"><span class="media media-print" style="--field:var(--cream);--vt:product-frontlines"><img src="../assets/prints/frontlines-tactical-map.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>Frontlines</strong></a><a class="turn" rel="next" href="thumbnail-studio.html"><span class="media media-print" style="--field:var(--lavender);--vt:product-thumbnail-studio"><img src="../assets/prints/thumbnail-layered-frames.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>DevFoundy Thumbnail Studio</strong></a></nav>
+</main>
 <!-- df:footer -->
 <footer class="foot">
   <div class="page">
