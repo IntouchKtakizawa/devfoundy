@@ -9,7 +9,7 @@
 
 ### Notes
 - Tracks were created using AI-assisted music production.
-- Because the pages are separate documents, there is a short gap when navigating while music plays.
+- Because the pages are separate documents, music pauses briefly when navigating; how long depends on the connection and whether the track is cached.
 
 ## 2.0 (2026-12)
 

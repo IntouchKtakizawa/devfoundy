@@ -255,7 +255,6 @@
       if (!track) return;
       const playing = state.wantPlaying && state.id === track.id;
       node.classList.toggle('is-playing', playing);
-      setAttr(node, 'aria-pressed', String(playing));
       setAttr(node, 'aria-label', t(playing ? 'pauseTrack' : 'playTrack', { title: track.title }));
     });
     document.querySelectorAll('[data-music-track]').forEach(node => {
@@ -363,6 +362,18 @@
   let pending = null;
   const blobs = new Map();
 
+  /* Safari only lets an element start from inside a click. A first download outlasts that window, so
+     the click plays a few milliseconds of silence to unlock the element before the track arrives.
+     Audio events are ignored while no track is loaded (state.loadedId is null). */
+  const SILENCE = 'data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+  let unlocked = false;
+  function unlock() {
+    if (unlocked || !navigator.userActivation?.isActive) return;
+    unlocked = true;
+    audio.src = SILENCE;
+    audio.play()?.catch(() => { unlocked = false; });
+  }
+
   function cancelLoad() {
     pending?.controller.abort();
     pending = null;
@@ -417,6 +428,7 @@
       const known = blobs.get(track.id) || (ranged ? url : null);
       if (!known) {
         state.status = 'buffering';
+        unlock();
         showDock(true);
         render();
         if (pending?.id !== track.id) {
@@ -575,6 +587,7 @@
   /* ---------- audio events ---------- */
 
   audio.addEventListener('loadedmetadata', () => {
+    if (!state.loadedId) return;
     if (state.pendingTime !== null) {
       const target = state.pendingTime;
       state.pendingTime = null;
@@ -589,17 +602,17 @@
   });
   audio.addEventListener('durationchange', renderTime);
   audio.addEventListener('seeked', () => { renderTime(); updateVisualizer(); updatePositionState(); });
-  const settle = () => { if (state.status === 'buffering') { state.status = ''; render(); } };
+  const settle = () => { if (state.loadedId && state.status === 'buffering') { state.status = ''; render(); } };
   audio.addEventListener('waiting', () => { if (state.wantPlaying) { state.status = 'buffering'; render(); } });
   audio.addEventListener('canplay', settle);
   audio.addEventListener('playing', () => {
-    if (audio.paused) return; // stale event: paused again before it was delivered
+    if (audio.paused || !state.loadedId) return; // stale or silent-unlock event
     state.status = '';
     state.wantPlaying = true;
     render();
   });
   audio.addEventListener('play', () => {
-    if (audio.paused) return;
+    if (audio.paused || !state.loadedId) return;
     channel?.postMessage({ type: 'playing' });
     // Covers playback started outside this UI, e.g. hardware media keys.
     if (!state.wantPlaying) { state.wantPlaying = true; render(); }
@@ -615,6 +628,7 @@
     if (audio.hasAttribute('src') && state.loadedId) fail();
   });
   audio.addEventListener('ended', () => {
+    if (!state.loadedId) return;
     if (state.repeat === 'one') { audio.currentTime = 0; play(); return; }
     const index = state.order.indexOf(state.id);
     if (index === state.order.length - 1 && state.repeat === 'off') {
