@@ -1,1 +1,232 @@
-/* home */
+/* Homepage. The dial is the hero; every section after it has its own layout. */
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.link{min-height:44px}
+
+/* Fields: rebind the text tokens so buttons, links and focus rings stay legible on them. */
+.dial,.contact-field{--ink:var(--on-orange);--ink-2:var(--on-orange);--ink-3:var(--on-orange);--bg:var(--orange);--orange-text:var(--on-orange);--ink-hover:#3d2219;--line:color-mix(in srgb,var(--on-orange) 28%,transparent);--line-2:color-mix(in srgb,var(--on-orange) 50%,transparent);background:var(--orange);color:var(--on-orange)}
+:is(.dial,.contact-field) .link:hover{text-decoration-color:currentColor}
+.night{--ink:var(--on-night);--ink-2:var(--on-night-2);--bg:var(--night);--orange-text:var(--orange);--line-2:#56524e;background:var(--night);color:var(--on-night);color-scheme:dark}
+[data-theme="dark"] .night{background:#171615}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.75rem clamp(2rem,5vw,5rem);align-items:end;padding-block:clamp(1.5rem,4vw,3.75rem) clamp(1.5rem,2.8vw,2.5rem)}
+.hero h1{font-size:var(--t-hero);line-height:.94;letter-spacing:-.05em;max-width:7em;margin-left:-.045em}
+html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.035em}
+.hero-side{display:grid;gap:1.5rem;padding-bottom:.35rem}
+
+/*
+ * The dial. --at is where the chosen spoke points: 3 o'clock beside the screen, 6 o'clock above it.
+ * A spoke is .375 of the wheel's width from the middle, so its tip lands exactly on the edge it points to.
+ */
+.stage{max-width:1600px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
+.dial{--at:0deg;--wheel:clamp(760px,73vw,1200px);position:relative;display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);overflow:hidden;border-radius:var(--r-3)}
+.dial-wheel{position:absolute;top:50%;left:calc(41% - var(--wheel)*.375);width:var(--wheel);height:var(--wheel);margin:calc(var(--wheel)/-2) 0 0 calc(var(--wheel)/-2)}
+.dial-wheel svg{width:100%;height:100%;fill:#201f22;rotate:calc(var(--at) + var(--turn,0)*-45deg);transition:rotate 720ms cubic-bezier(.6,-.05,.2,1.14)}
+.dial-spoke-names{fill:var(--orange);font-size:1.95px;font-weight:650;letter-spacing:-.03em;text-anchor:end}
+.js .dial-wheel{cursor:pointer}
+.dial-side{grid-column:2;position:relative;display:grid;gap:1rem;align-content:center;min-width:0;padding:clamp(1rem,1.8vw,1.75rem) clamp(1rem,1.8vw,1.75rem) clamp(1.25rem,2vw,2rem) 0}
+.dial-names{display:flex;justify-content:space-between;margin-inline:-.7rem}
+.dial-names a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .7rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:600;white-space:nowrap;transition:background var(--fast),color var(--fast)}
+.dial-names a:hover{background:var(--line)}
+.dial-names a.is-on{background:#201f22;color:var(--orange)}
+.dial-panels{display:grid}
+.dial-panel{grid-area:1/1;display:grid;gap:1.1rem;align-content:start;min-width:0}
+.dial-panel:not(.is-on){visibility:hidden}
+/* Not rendering the image is what stops the browser from fetching all eight. */
+.dial-panel:not(.is-on,.is-off) img{display:none}
+.dial-shot{overflow:hidden;aspect-ratio:16/10;border-radius:var(--r-2);background:#201f22}
+.dial-shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.dial-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.9rem 2rem;align-items:start}
+.dial-copy h3{font-size:clamp(1.5rem,2.1vw,2rem);font-stretch:108%;letter-spacing:-.03em;line-height:1.1}
+.dial-copy p{margin-top:.35rem;line-height:1.45;max-width:30rem}
+.dial-do{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.6rem 1.25rem}
+.dial-state{flex-basis:100%;display:flex;justify-content:flex-end;gap:.75rem;font-size:var(--t-mini);font-weight:550;line-height:1.2}
+.dial .status::before{background:var(--on-orange)}
+.dial .status-beta::before{background:none;box-shadow:inset 0 0 0 2px var(--on-orange)}
+@media(prefers-reduced-motion:no-preference){
+  .dial-wheel{animation:dial-settle 1.5s cubic-bezier(.25,.9,.25,1) backwards}
+  @keyframes dial-settle{from{rotate:-360deg}}
+  /* The old screen stays put (is-off) while the new one is uncovered over it. */
+  .is-moving .dial-panel.is-off .dial-shot{visibility:visible}
+  .is-moving .dial-panel.is-on{z-index:1}
+  .is-moving .dial-panel.is-on .dial-shot{animation:dial-cut 560ms var(--in-out)}
+  .is-moving .dial-panel.is-on img{animation:dial-slide 560ms var(--in-out)}
+  .is-moving .dial-panel.is-on .dial-copy{animation:dial-copy 420ms var(--out) 140ms backwards}
+  @keyframes dial-cut{from{clip-path:inset(var(--cut-top) 0 var(--cut-end) 0)}to{clip-path:inset(0)}}
+  @keyframes dial-slide{from{transform:translateY(var(--cut-from))}}
+  @keyframes dial-copy{from{opacity:0;transform:translateY(10px)}}
+}
+@media(max-width:999px){
+  .dial{--at:90deg;--wheel:clamp(400px,96vw,820px);display:block;padding-top:calc(var(--wheel)*.285)}
+  .dial-wheel{top:calc(var(--wheel)*-.09);left:50%}
+  .dial-spoke-names{display:none}
+  .dial-side{--inset:clamp(.75rem,3vw,1.75rem);padding:0 var(--inset) 1.5rem;gap:.75rem}
+  /* A strip that keeps the chosen name under the spoke. */
+  .dial-names{justify-content:flex-start;gap:.15rem;margin-inline:calc(-1*var(--inset));padding-inline:calc(50% + var(--inset) - 2.5rem);overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+  .dial-names::-webkit-scrollbar{display:none}
+  .dial-names a{font-size:1rem}
+}
+@media(max-width:699px){
+  .dial-copy{grid-template-columns:1fr}
+  .dial-do,.dial-state{justify-content:flex-start}
+  .dial-state{order:-1}
+}
+
+/* Routes */
+.routes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:2.5rem clamp(2rem,5vw,5rem)}
+.route-list{display:grid;gap:clamp(1.75rem,3vw,2.5rem)}
+.route-list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:.35rem 2rem;align-items:baseline}
+.route-list h3{font-size:clamp(1.35rem,2.1vw,1.85rem);letter-spacing:-.025em;grid-row:span 2}
+.route-list p{color:var(--ink-2)}
+.route-links{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.route-links .link{color:var(--ink)}
+
+/* Flagship */
+.night-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2rem clamp(2rem,5vw,5rem);align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.night .night-head h2{font-size:clamp(3rem,8.4vw,7.75rem);font-stretch:112%;letter-spacing:-.05em;line-height:.92;margin-left:-.04em}
+.night-head>div{display:grid;gap:1rem}
+.night-head .lede{color:var(--ink)}
+.night-head .actions{margin-top:.75rem}
+.chords{margin-top:clamp(4rem,8vw,7rem)}
+
+/* Releases */
+.releases-head,.journal-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+.ships a{display:grid;grid-template-columns:8.5rem minmax(0,1fr) minmax(0,1.5fr) auto;gap:.25rem 1.5rem;align-items:baseline;padding-block:1.15rem;border-top:1px solid var(--line)}
+.ships li:last-child a{border-bottom:1px solid var(--line)}
+.ships time{color:var(--ink-2);font-size:var(--t-small)}
+.ships-name b{font-weight:650}
+.ships-name span{color:var(--ink-2);font-size:var(--t-small);margin-left:.35rem}
+.ships-title{color:var(--ink-2);transition:color var(--fast)}
+.ships a:hover .ships-title{color:var(--ink)}
+.ships .i{align-self:center;color:var(--ink-3)}
+
+/* Academy */
+.school-top{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:center}
+.school-shot{display:block;overflow:hidden;aspect-ratio:7/5;padding:clamp(1.25rem,4vw,3.5rem) 0 0 clamp(1.25rem,4vw,3.5rem);border-radius:var(--r-3);background:var(--indigo)}
+.school-shot img{width:100%;height:100%;object-fit:cover;object-position:left top;border-top-left-radius:var(--r-2)}
+.school-copy{display:grid;gap:1.1rem}
+.school-copy .actions{margin-top:.75rem}
+.school-start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:2rem clamp(2rem,5vw,5rem);margin-top:clamp(3rem,6vw,5.5rem)}
+.school-start>div p{margin-top:.75rem;max-width:30rem}
+.courses a{display:grid;gap:.2rem;padding-block:1rem;border-bottom:1px solid var(--line)}
+.courses li:first-child a{padding-top:0}
+.courses strong{font-size:clamp(1.25rem,2vw,1.7rem);font-weight:650;letter-spacing:-.025em;line-height:1.2;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:.2em;transition:text-decoration-color var(--fast)}
+.courses a:hover strong{text-decoration-color:var(--orange)}
+.courses span{color:var(--ink-2)}
+.school-refs{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.75rem;margin-top:2rem}
+.school-refs>span{color:var(--ink-2)}
+
+/* Music */
+.music-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:1rem clamp(2rem,4vw,4rem);align-items:end;margin-bottom:clamp(1.75rem,3.5vw,3rem)}
+.music-head .lede{max-width:26rem}
+.records{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.75rem,1.6vw,1.5rem)}
+.record-art{position:relative;overflow:hidden;border-radius:var(--r-2)}
+.record-art img{width:100%}
+.record-play{position:absolute;left:.9rem;bottom:.9rem;display:grid;place-items:center;width:56px;height:56px;padding:0;border:0;border-radius:var(--r-1);background:var(--on-night);color:var(--night);transition:background var(--fast),transform var(--mid) var(--out)}
+.record-play.is-playing{background:var(--orange)}
+.record-play:hover{background:var(--orange);transform:scale(1.06)}
+.record-play:focus-visible{outline-color:var(--orange);box-shadow:0 0 0 3px #161514}
+.record-play svg{width:26px;fill:currentColor}
+.record h3{margin-top:1rem}
+.record p{display:flex;gap:.9rem;color:var(--ink-2);font-size:var(--t-small)}
+.record.is-current h3{color:var(--orange-text)}
+.music-note{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;color:var(--ink-2);font-size:var(--t-small)}
+
+/* Journal */
+.entries a{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.6rem 2.5rem;padding-block:clamp(1.25rem,2.6vw,2.25rem);border-top:1px solid var(--line)}
+.entries h3{flex:1 1 min(24rem,100%);max-width:21em;overflow-wrap:anywhere;font-size:clamp(1.6rem,4vw,3.5rem);font-stretch:108%;letter-spacing:-.04em;line-height:1.04;transition:color var(--fast)}
+.entries a:hover h3{color:var(--orange-text)}
+.entries time{color:var(--ink-2);font-size:var(--t-small)}
+.follow{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 2.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.follow>p{color:var(--ink-2)}
+.follow-list{display:flex;flex-wrap:wrap;gap:0 2rem}
+.follow-list a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font-weight:600}
+.follow-list a:hover{color:var(--orange-text)}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:center}
+.about-art{width:100%;border-radius:var(--r-3)}
+.about-copy{display:grid;gap:1.25rem;justify-items:start}
+.about-copy p{font-size:var(--t-lede);line-height:1.55;color:var(--ink-2);max-width:40rem}
+.about-more{grid-column:1/-1;border-block:1px solid var(--line)}
+.about-more summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;font-weight:600;cursor:pointer;list-style:none}
+.about-more summary::-webkit-details-marker{display:none}
+.about-more summary::after{content:"";width:14px;height:14px;flex:none;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat;transition:rotate var(--mid) var(--out)}
+.about-more[open] summary::after{rotate:135deg}
+.about-interests{columns:2;column-gap:clamp(2rem,5vw,5rem);padding-block:1rem 2.5rem}
+.about-interests article{break-inside:avoid;padding-bottom:2.25rem}
+.about-interests p{margin-top:.5rem;color:var(--ink-2)}
+
+/* Services and questions */
+.services-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem clamp(2rem,5vw,5rem);align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.service-pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.service-pair article{display:grid;gap:.9rem;align-content:start;padding:clamp(1.5rem,3vw,2.5rem) clamp(1.5rem,3vw,3rem) 0 0}
+.service-pair article+article{padding-inline:clamp(1.5rem,3vw,3rem) 0;border-left:1px solid var(--line)}
+.service-pair article>p{color:var(--ink-2)}
+.service-pair .link{color:var(--ink)}
+.service-kinds{display:flex;flex-wrap:wrap;gap:.1rem 1.25rem;font-weight:550;font-size:var(--t-small)}
+.service-pair .actions{margin-top:.75rem}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:2rem clamp(2rem,5vw,5rem);margin-top:clamp(4rem,8vw,7rem)}
+.faq h2{font-size:clamp(1.6rem,2.6vw,2.25rem)}
+.faq dl{display:grid;gap:1.75rem}
+.faq dt{font-weight:650;letter-spacing:-.01em}
+.faq dd{margin-top:.35rem;color:var(--ink-2);max-width:42rem}
+
+/* Feedback */
+.feedback{padding-block:clamp(4rem,8vw,7rem) clamp(2.5rem,4vw,4rem)}
+.ask{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1.75rem}
+.ask h2{font-size:clamp(1.35rem,2.1vw,1.85rem)}
+.ask p{color:var(--ink-2)}
+.quotes{display:grid;gap:2rem;flex-basis:100%}
+.quotes blockquote{font-size:var(--t-3);line-height:1.4;max-width:40rem}
+.quotes figcaption{margin-top:.6rem;color:var(--ink-2)}
+
+/* Contact */
+.contact{max-width:1600px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
+.contact-field{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:end;padding:clamp(2.5rem,7vw,7rem) clamp(1.25rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem);border-radius:var(--r-3)}
+.contact-field h2{font-size:clamp(2.6rem,6.6vw,6.25rem);font-stretch:112%;letter-spacing:-.05em;line-height:.96}
+.contact-field h2 span{display:block}
+.contact-side{display:grid;gap:1.5rem}
+.contact-more{display:grid;justify-items:start;padding-top:.75rem;border-top:1px solid var(--line)}
+
+/* Support */
+.support{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:3rem clamp(2rem,6vw,6rem)}
+.support-copy{display:grid;gap:1.1rem;align-content:start}
+.support-copy h2{margin-bottom:.5rem}
+.support-copy p{max-width:40rem;color:var(--ink-2)}
+.support-copy .support-name{color:var(--ink);font-weight:600}
+.support-ways h3{margin-bottom:.75rem}
+.support-ways a{display:grid;padding-block:.95rem;border-top:1px solid var(--line)}
+.support-ways strong{font-weight:600;text-decoration:underline;text-decoration-color:var(--line-2);text-decoration-thickness:1px;text-underline-offset:.3em;transition:text-decoration-color var(--fast)}
+.support-ways a:hover strong{text-decoration-color:var(--orange)}
+.support-ways span{color:var(--ink-2);font-size:var(--t-small)}
+
+/* The FoundyFit notice keeps its own stylesheet; these are the names it expects. */
+.project-warning-dialog{--white:var(--surface);--muted:var(--ink-2);--green:var(--ink)}
+
+@media(max-width:899px){
+  .hero{grid-template-columns:1fr;align-items:start}
+  .hero h1{font-size:min(14.8vw,6.5rem)}
+  .hero-side{gap:1.1rem}
+  .routes,.night-head,.school-top,.school-start,.music-head,.about,.services-head,.faq,.contact-field,.support{grid-template-columns:minmax(0,1fr)}
+  .about-art{max-width:26rem}
+  .ships a{grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1rem}
+  .ships time{grid-row:1;grid-column:2;text-align:right}
+  .ships-title{grid-column:1/-1}
+  .ships .i{display:none}
+}
+@media(max-width:699px){
+  .route-list li,.service-pair{grid-template-columns:minmax(0,1fr)}
+  .route-list h3{grid-row:auto}
+  .service-pair article,.service-pair article+article{padding-inline:0;border-left:0}
+  .service-pair article+article{margin-top:2rem;border-top:1px solid var(--line)}
+  .about-interests{columns:1}
+  .records{grid-template-columns:minmax(0,1fr);gap:0}
+  .record{display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 1rem;align-content:center;align-items:end;padding-block:.75rem;border-top:1px solid var(--line)}
+  .record-art{display:contents}
+  .record-art img{grid-row:1/3;grid-column:1;border-radius:var(--r-1)}
+  .record h3{grid-area:1/2;margin:0;padding-right:4rem}
+  .record p{grid-area:2/2;align-self:start;padding-right:4rem}
+  .record{position:relative}
+  .record-play{left:auto;right:0;bottom:calc(50% - 26px);width:52px;height:52px}
+}
