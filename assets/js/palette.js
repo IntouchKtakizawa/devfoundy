@@ -140,7 +140,8 @@ function build() {
       <input class="palette-input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" autofocus>
       <button class="palette-close" type="button"><span></span><kbd>esc</kbd></button>
     </div>
-    <div class="palette-body"><p class="palette-note" hidden></p><div id="palette-list" role="listbox"></div></div>
+    <p class="palette-note" hidden></p>
+    <div class="palette-list" id="palette-list" role="listbox"></div>
     <p class="palette-keys" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <i></i></span><span><kbd>↵</kbd> <i></i></span><span><kbd>${/Mac|iPhone|iPad/.test(navigator.platform) ? '⌘' : 'Ctrl'}</kbd><kbd>↵</kbd> <i></i></span></p>
     <div class="sr" role="status"></div>`;
   input = dialog.querySelector('input');
@@ -187,7 +188,7 @@ function label() {
   input.placeholder = w('placeholder');
   list.setAttribute('aria-label', w('results'));
   dialog.querySelector('.palette-close span').textContent = w('close');
-  dialog.querySelector('.palette-close').setAttribute('aria-label', w('close'));
+  dialog.querySelector('.palette-close').setAttribute('aria-label', `${w('close')} (esc)`);
   dialog.querySelectorAll('.palette-keys i').forEach((node, i) => { node.textContent = w(['move', 'go', 'tab'][i]); });
 }
 
@@ -359,7 +360,7 @@ function render(keep) {
     }
     list.append(group);
   }
-  list.parentElement.scrollTop = 0;
+  list.scrollTop = 0;
   select(Math.max(0, kept ? rows.findIndex(row => row.dataset.url === kept) : 0), Boolean(kept));
   const total = found.length ? rows.length : 0;
   live.textContent = !query ? '' : total === 1 ? w('one') : total ? w('count', { n: total }) : note.textContent;
@@ -374,7 +375,7 @@ function select(index, scroll = true) {
   input.setAttribute('aria-activedescendant', row.id);
   if (!scroll) return;
   /* At the top, bring the heading into view with the first row. */
-  if (active === 0) list.parentElement.scrollTop = 0;
+  if (active === 0) list.scrollTop = 0;
   else row.scrollIntoView({ block: 'nearest' });
 }
 
