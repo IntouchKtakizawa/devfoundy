@@ -39,3 +39,12 @@ After changing it, open an address that does not exist, such as `/no/such/page`,
 ## After publishing
 
 Open the live site and confirm that the updated page and its assets load correctly. If the change is not visible immediately, check the Cloudflare deployment status before editing again.
+
+## DevFoundy Music
+
+- Track list: `assets/music/tracks.js`. Each track has `<id>.m4a` (AAC, about 192 kbps, `moov` before `mdat`), `<id>.json` (waveform and visualizer data at 12 fps, 24 bands) and `<id>.svg` (cover art).
+- Player: `assets/music-player.js` and `.css`. Pages opt in by loading the stylesheet, `tracks.js`, then the player. Blog posts get these tags from `scripts/build-journal.mjs`.
+- Audio is never loaded until a visitor presses play, and a fresh visit never autoplays.
+- The live host ignores HTTP range requests, so there the player downloads a track in full before playing it. Hosts that answer `206` stream it directly. Check both paths when changing playback: `python3 -m http.server` ignores ranges too.
+- Keep source masters out of the repository. Only publish audio you have the rights to distribute.
+- When you change a music asset, raise its `?v=` value on every page that loads it.

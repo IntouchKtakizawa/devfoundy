@@ -9,7 +9,7 @@
     ...(window.devfoundyJournalTranslations || {}),
     ...(window.devfoundyPageTranslations?.[pagePath] || {})
   };
-  Object.assign(translations, {"Academy": "アカデミー", "Get in touch": "お問い合わせ"});
+  Object.assign(translations, {"Music": "ミュージック", "Academy": "アカデミー", "Get in touch": "お問い合わせ"});
   delete translations['.'];
   const originalTitle = document.title;
   const header = document.querySelector('header .nav') || document.querySelector('header');
