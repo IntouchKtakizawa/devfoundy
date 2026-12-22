@@ -24,7 +24,7 @@ const CHECK = process.argv.includes('--check');
 const NOTEBOOK_WORDS = 400;
 const FEED_LENGTH = 30;
 const NOT_PUBLIC = new Set(['404.html', 'coming-soon.html']);
-const VERSION = { css: 3, js: 3, translations: 2 };
+const VERSION = { css: 3, js: 3, translations: 3 };
 
 const START_HERE = [
   { slug: 'why-i-build-things-nobody-asked-for', reason: 'Why the projects exist' },

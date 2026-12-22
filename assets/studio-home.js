@@ -7,8 +7,8 @@
     "selected-work": "projects.html",
     sleeve: "projects.html#sleeve",
     "human-ai-attraction": "projects.html#human-ai-attraction",
-    "free-courses": "resources.html",
-    "free-shop": "resources.html",
+    "free-courses": "resources.html#free-courses",
+    "free-shop": "resources.html#free-shop",
   };
 
   function followHash() {
