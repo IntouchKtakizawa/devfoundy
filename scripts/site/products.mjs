@@ -41,7 +41,7 @@ export const PRODUCTS = [
     kind: 'Songwriting studio', category: 'music', core: true, flagship: true, status: 'live', version: '2.0',
     tagline: 'Turn a musical idea into chord progressions and arrangements.',
     links: { live: 'https://stagewrite.is-local.org/', liveLabel: 'Open app', source: gh('stagewrite-ai') },
-    stack: ['React', 'TypeScript', 'Web Audio'], print: 'stagewrite-score-poster.svg', tint: 'lavender'
+    licence: 'MIT', stack: ['React', 'TypeScript', 'Web Audio'], print: 'stagewrite-score-poster.svg', tint: 'lavender'
   },
   {
     slug: 'academy', anchor: 'devfoundy-academy', name: 'DevFoundy Academy', short: 'Academy',
@@ -73,7 +73,7 @@ export const PRODUCTS = [
   },
   {
     slug: 'sleeve', anchor: 'sleeve', name: 'Sleeve', short: 'Sleeve',
-    kind: 'Music journal', category: 'music', core: true, status: 'live', version: '1.1',
+    kind: 'Music journal', category: 'music', core: true, status: 'live',
     tagline: 'Discover music, rate songs and albums, and keep a listening journal.',
     links: { live: 'https://sleeve.is-local.org/', liveLabel: 'Open app' },
     stack: ['React', 'TypeScript', 'Vite', 'Local storage'], print: 'sleeve.svg', tint: 'pink'
@@ -124,7 +124,7 @@ export const PRODUCTS = [
   },
   {
     slug: 'debateai', anchor: 'debateai', name: 'DebateAI', short: 'DebateAI',
-    kind: 'Debate preparation', category: 'ai', status: 'demo',
+    kind: 'Debate preparation', category: 'ai', status: 'demo', version: '0.1',
     tagline: 'Prepare debate strategies and speeches that fit your speaking time.',
     links: { live: 'https://intouchktakizawa.github.io/DebateAI/', liveLabel: 'Open demo', source: gh('DebateAI') },
     licence: 'MIT', stack: ['Next.js', 'React', 'TypeScript'], tint: 'ink'
@@ -160,7 +160,7 @@ export const PRODUCTS = [
     slug: 'stagecue-iem', anchor: 'stagecue-iem', name: 'StageCue IEM', short: 'StageCue',
     kind: 'Stage technology', category: 'music', status: 'building',
     tagline: 'A stage-technology experiment built around live production workflows.',
-    links: { source: gh('StageCue_IEM'), warn: 'StageCue IEM' }, stack: ['Rust'], print: 'stagecue-iem-pack.svg', tint: 'pink'
+    links: { source: gh('StageCue_IEM'), warn: 'StageCue IEM' }, stack: ['Rust', 'Tauri', 'React'], print: 'stagecue-iem-pack.svg', tint: 'pink'
   },
   {
     slug: 'thumbnail-studio', anchor: 'devfoundy-thumbnail-studio', name: 'DevFoundy Thumbnail Studio', short: 'Thumbnail Studio',

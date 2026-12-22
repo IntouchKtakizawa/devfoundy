@@ -21,13 +21,13 @@
 <link rel="icon" href="assets/prints/mark.svg">
 <link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/base.css?v=b1dddc81">
-<link rel="stylesheet" href="assets/css/catalogue.css?v=b1f8e497">
+<link rel="stylesheet" href="assets/css/catalogue.css?v=fe1b7be2">
 <link rel="stylesheet" href="assets/music-player.css?v=ca782026">
 <script src="assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="assets/js/i18n.js?v=db638478" defer></script>
 <script src="assets/js/shell.js?v=128285b8" defer></script>
-<script src="assets/js/catalogue.js?v=53492405" defer></script>
+<script src="assets/js/catalogue.js?v=40d20eb9" defer></script>
 <!-- /df:head -->
 <!-- df:catalogue-head -->
 <link rel="stylesheet" href="assets/project-warning.css?v=1ce33a20">
@@ -64,7 +64,7 @@
   <p class="lede">Apps, games, courses and a few experiments. Most of them open in your browser, and each one says how finished it is.</p>
 </header>
 <!-- df:catalogue -->
-<form class="page finder" data-finder role="search" aria-label="Find a product" hidden>
+<form class="page finder" data-finder role="search" aria-label="Find a product">
   <div class="finder-search"><label class="sr" for="finder-q">Search products</label><input class="field" id="finder-q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search by name, topic or technology"></div>
   <fieldset class="finder-kinds"><legend class="sr">Category</legend><label><input type="radio" name="category" value="" checked><span>Everything</span></label><label><input type="radio" name="category" value="learning"><span>Learning</span></label><label><input type="radio" name="category" value="music"><span>Music &amp; stage</span></label><label><input type="radio" name="category" value="productivity"><span>Productivity</span></label><label><input type="radio" name="category" value="fitness"><span>Fitness</span></label><label><input type="radio" name="category" value="games"><span>Games &amp; worlds</span></label><label><input type="radio" name="category" value="ai"><span>AI</span></label></fieldset>
   <div class="finder-status"><label class="sr" for="finder-status">Status</label><select class="field" id="finder-status" name="status"><option value="">Any status</option><option value="live">Live</option><option value="beta">Beta</option><option value="demo">Demo</option><option value="building">In development</option><option value="research">Research</option></select></div>
@@ -178,7 +178,7 @@
       <p class="entry-status"><span class="status status-building">In development</span></p>
       <div class="entry-links"></div>
     </li>
-    <li class="entry" id="stagecue-iem" data-entry data-category="music" data-status="building" data-search="stagecue iem stagecue stage technology a stage-technology experiment built around live production workflows. music &amp; stage in development rust map the song plan the set keep it safe 舞台技術 公演の現場の流れをもとにした、舞台技術の実験です。 音楽・舞台 曲を組み立てる セットを準備する 失わないために desktop system things live band hears audience doesn cues click backing tracks built work without internet edit sections tempo changes ramps pickups starting three templates setlist mixer routing checks separate view performing projects saved atomically backups recovery snapshots">
+    <li class="entry" id="stagecue-iem" data-entry data-category="music" data-status="building" data-search="stagecue iem stagecue stage technology a stage-technology experiment built around live production workflows. music &amp; stage in development rust tauri react map the song plan the set keep it safe 舞台技術 公演の現場の流れをもとにした、舞台技術の実験です。 音楽・舞台 曲を組み立てる セットを準備する 失わないために desktop system things live band hears audience doesn cues click backing tracks built work without internet edit sections tempo changes ramps pickups starting three templates setlist mixer routing checks separate view performing projects saved atomically backups recovery snapshots">
       <span class="media media-print" style="--field:var(--pink);--vt:product-stagecue-iem"><img src="assets/prints/stagecue-iem-pack.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span>
       <div class="entry-text"><h3><a href="products/stagecue-iem.html">StageCue IEM</a></h3><p class="entry-kind">Stage technology</p><p class="entry-line">A stage-technology experiment built around live production workflows.</p></div>
       <p class="entry-status"><span class="status status-building">In development</span></p>

@@ -26,7 +26,7 @@ function entry(p, big) {
 export function catalogue() {
   const main = products.filter(p => p.core), rest = products.filter(p => !p.core);
   const used = new Set(products.map(p => p.status));
-  return `<form class="page finder" data-finder role="search" aria-label="${t('Find a product', 'プロダクトを探す')}" hidden>
+  return `<form class="page finder" data-finder role="search" aria-label="${t('Find a product', 'プロダクトを探す')}">
   <div class="finder-search"><label class="sr" for="finder-q">${t('Search products', 'プロダクトを検索')}</label><input class="field" id="finder-q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="${t('Search by name, topic or technology', '名前、内容、技術で検索')}"></div>
   <fieldset class="finder-kinds"><legend class="sr">Category</legend>${[['', t('Everything', 'すべて')], ...CATEGORIES.map(c => [c.id, c.name])].map(([id, name], i) => `<label><input type="radio" name="category" value="${id}"${i ? '' : ' checked'}><span>${esc(name)}</span></label>`).join('')}</fieldset>
   <div class="finder-status"><label class="sr" for="finder-status">Status</label><select class="field" id="finder-status" name="status"><option value="">${t('Any status', 'すべての状況')}</option>${Object.entries(STATUS).filter(([id]) => used.has(id)).map(([id, s]) => `<option value="${id}">${s.name}</option>`).join('')}</select></div>

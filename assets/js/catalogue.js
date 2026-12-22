@@ -66,7 +66,6 @@
   addEventListener('popstate', () => { typing = false; fromAddress(); });
   addEventListener('hashchange', fromAddress);
   addEventListener('devfoundy-language-change', () => apply(read()));
-  form.hidden = false;
   fromAddress();
 
   /* The picture beside the index shows whichever row is under the pointer or has focus. */
