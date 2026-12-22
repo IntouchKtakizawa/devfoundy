@@ -126,6 +126,7 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 .labels dl{display:grid;gap:.6rem;width:100%}
 .labels dl div{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:1rem;align-items:baseline}
 .labels dd{color:var(--ink-2);font-size:var(--t-small)}
+.labels .link{min-height:44px}
 .labels p{color:var(--ink-2);font-size:var(--t-small);max-width:40rem}
 @media(min-width:900px){.labels,.future{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
 @media(max-width:480px){.labels dl div{grid-template-columns:1fr;gap:.1rem;padding-bottom:.4rem}}
