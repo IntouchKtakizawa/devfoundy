@@ -30,7 +30,7 @@
   /* Mobile menu: a full-height sheet below the bar. Without JavaScript the links simply stay visible. */
   const menu = document.querySelector('[data-menu]');
   const nav = document.getElementById('navigation');
-  const wide = matchMedia('(min-width: 900px)');
+  const wide = matchMedia('(min-width: 56.25em)');
   if (menu && nav) {
     menu.hidden = false;
     const setMenu = (open, focus) => {

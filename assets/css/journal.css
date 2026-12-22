@@ -88,7 +88,7 @@ select.field{appearance:none;padding-right:2.5rem;background-image:linear-gradie
 .entry-dek{display:none;max-width:44rem;margin:-.45rem 0 .7rem;font-size:var(--t-small);color:var(--ink-2)}
 .is-filtering .entry-dek{display:block}
 
-@media(min-width:700px){
+@media(min-width:43.75em){
   .journal-tools{grid-template-columns:minmax(0,1fr) 15rem}
   .journal-start li{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
   .start-reason{grid-column:1/-1}
@@ -99,7 +99,7 @@ select.field{appearance:none;padding-right:2.5rem;background-image:linear-gradie
   .entry-category{display:block}
   .entry-time{text-align:right}
 }
-@media(min-width:1000px){
+@media(min-width:62.5em){
   .journal-head{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(2.5rem,5vw,5rem)}
   .front{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr)}
   .journal-start li{grid-template-columns:11rem minmax(0,1.62fr) minmax(0,1fr)}
@@ -109,5 +109,5 @@ select.field{appearance:none;padding-right:2.5rem;background-image:linear-gradie
   .month>:is(h4,h5){position:sticky;top:calc(var(--bar) + 1rem);align-self:start}
   .month>:is(h4,h5){padding-top:.75rem}
 }
-@media(max-width:519px){.journal-results{margin-left:0;flex-basis:100%;padding-bottom:.75rem}}
+@media(max-width:32.4375em){.journal-results{margin-left:0;flex-basis:100%;padding-bottom:.75rem}}
 @media print{.journal-tools,.journal-bar{display:none}.journal-view[hidden]{display:block}}

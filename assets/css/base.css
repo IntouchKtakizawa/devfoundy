@@ -1,4 +1,5 @@
-/* DevFoundy base: tokens, type, controls, header and footer. See docs/brand-system.md. */
+/* DevFoundy base: tokens, type, controls, header and footer. See docs/brand-system.md.
+   Breakpoints are in em (px / 16) so that larger browser text also moves to the roomier layout. */
 @font-face{font-family:"DF Sans";src:url("../fonts/df-sans.woff2") format("woff2");font-weight:400 750;font-stretch:100% 115%;font-display:swap}
 /* Matches DF Sans metrics closely enough that the swap does not move the page. */
 @font-face{font-family:"DF Fallback";src:local("Helvetica Neue"),local("Arial");size-adjust:104%;ascent-override:104.8%;descent-override:30.8%;line-gap-override:0%}
@@ -40,7 +41,7 @@
   --wash:#2c2a40;
   color-scheme:dark;
 }
-@media print{:root,:root[data-theme]{--bg:#fff;--surface:#fff;--ink:#161514;--ink-2:#55524f;--line:#dcdcd8;color-scheme:light}.top,.foot,.skip{display:none}}
+@media print{:root,:root[data-theme]{--bg:#fff;--surface:#fff;--sunken:#ebebe8;--ink:#161514;--ink-2:#55524f;--ink-3:#6b6763;--line:#dcdcd8;--line-2:#b7b6b1;--orange-text:#bb3710;color-scheme:light}.top,.foot,.skip{display:none}}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--bar) + 24px);background:var(--bg)}
@@ -149,9 +150,9 @@ a:hover>.i-right{transform:translateX(4px)}
 .tool-menu span:last-child{transform:translateY(4px)}
 .tool-menu[aria-expanded="true"] span:first-child{transform:rotate(45deg)}
 .tool-menu[aria-expanded="true"] span:last-child{transform:rotate(-45deg)}
-@media(max-width:1099px){.tool-search kbd{display:none}}
-@media(min-width:900px) and (max-width:1099px){.top-in{gap:.75rem}.top-nav,.top-tools{gap:0}.top-nav a{padding-inline:.45rem}.top-cta{white-space:nowrap;padding-inline:.8rem}}
-@media(max-width:899px){
+@media(max-width:68.6875em){.tool-search kbd{display:none}}
+@media(min-width:56.25em) and (max-width:68.6875em){.top-in{gap:.75rem}.top-nav,.top-tools{gap:0}.top-nav a{padding-inline:.45rem}.top-cta{white-space:nowrap;padding-inline:.8rem}}
+@media(max-width:56.1875em){
   .top-in{flex-wrap:wrap;height:auto;min-height:var(--bar);gap:0 .5rem}
   .top-tools{margin-left:auto}
   .tool{min-width:44px;height:44px}
@@ -164,9 +165,9 @@ a:hover>.i-right{transform:translateX(4px)}
   .js .top-nav a{justify-content:space-between;padding:.95rem 0;border-radius:0;border-bottom:1px solid var(--line);color:var(--ink);font-size:clamp(1.75rem,8vw,2.5rem);font-weight:650;font-stretch:108%;letter-spacing:-.03em;line-height:1.15;transition:opacity var(--mid) var(--out),translate var(--mid) var(--out)}
   .js .top-nav a[aria-current]{color:var(--orange-text)}
 }
-@media(max-width:899px) and (prefers-reduced-motion:no-preference){@starting-style{.js.menu-open .top-nav a{opacity:0;translate:0 14px}}.top-nav a:nth-child(2){transition-delay:30ms}.top-nav a:nth-child(3){transition-delay:60ms}.top-nav a:nth-child(4){transition-delay:90ms}.top-nav a:nth-child(5){transition-delay:120ms}}
-@media(max-width:519px){.top-in{flex-wrap:nowrap}.js .top-nav{flex-basis:auto}.top-tools{gap:0}.brand{gap:.5rem}.top-cta{display:none}.brand-word{font-size:1.3rem}.tool-lang{padding-inline:.35rem}}
-@media(max-width:349px){.top-in{padding-inline:8px;gap:0}.tool,.tool-menu{min-width:40px;width:40px;padding-inline:0}}
+@media(max-width:56.1875em) and (prefers-reduced-motion:no-preference){@starting-style{.js.menu-open .top-nav a{opacity:0;translate:0 14px}}.top-nav a:nth-child(2){transition-delay:30ms}.top-nav a:nth-child(3){transition-delay:60ms}.top-nav a:nth-child(4){transition-delay:90ms}.top-nav a:nth-child(5){transition-delay:120ms}}
+@media(max-width:32.4375em){.js .top-in{flex-wrap:nowrap}.js .top-nav{flex-basis:auto}.top-tools{gap:0}.brand{gap:.5rem}.top-cta{display:none}.brand-word{font-size:1.3rem}.tool-lang{padding-inline:.35rem}}
+@media(max-width:21.8125em){.top-in{padding-inline:8px;gap:0}.tool,.tool-menu{min-width:40px;width:40px;padding-inline:0}}
 
 /* Footer */
 .foot{border-top:1px solid var(--line);padding-block:clamp(3.5rem,7vw,6rem) 2rem;font-size:var(--t-small)}
@@ -180,13 +181,20 @@ a:hover>.i-right{transform:translateX(4px)}
 .foot li a:hover{color:var(--ink)}
 .foot-end{display:flex;justify-content:space-between;gap:1rem;margin-top:clamp(3rem,6vw,5rem);padding-top:1.5rem;border-top:1px solid var(--line);color:var(--ink-3)}
 .foot-end a:hover{color:var(--ink)}
-@media(max-width:899px){.foot-top{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}.foot li a{padding-block:.55rem}}
+@media(max-width:56.1875em){.foot-top{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}.foot li a{padding-block:.55rem}}
 
 /* Motion. Content is always visible; browsers with scroll-driven animation add a small rise. */
-@view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:180ms}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
   .rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
   @keyframes rise{from{opacity:.2;transform:translateY(36px)}}
 }}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}@view-transition{navigation:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Forced colours drop backgrounds and give clear borders a colour, so chosen states and the menu bars need naming. */
+@media(forced-colors:active){
+  .tool-menu span{background:ButtonText}
+  :root :is(.finder-kinds input:checked+span,.topics input:checked+span,.play-mood input:checked+span,.dial-names a.is-on,.journal-switch a[aria-current],.top-nav a[aria-current]){forced-color-adjust:none;border-color:Highlight;background:Highlight;color:HighlightText}
+  :root .journal-switch a[aria-current] *{color:inherit}
+  .finder-kinds span,.journal-switch a{border-color:Canvas}
+}

@@ -74,11 +74,11 @@ html:lang(ja) .language-en,html:not(:lang(ja)) .language-ja{display:none}
 html:lang(ja) .story-name{font-size:clamp(3rem,15.5vw,14rem);letter-spacing:-.05em}
 html:lang(ja) .story-close{font-size:clamp(1.75rem,6vw,5.4rem);line-height:1.2;word-break:auto-phrase}
 
-@media(max-width:1099px){
+@media(max-width:68.6875em){
   .story-body{grid-template-columns:minmax(0,1fr)}
   .chapters{display:none}
 }
-@media(max-width:719px){
+@media(max-width:44.9375em){
   .story-top,.chapter-art,.interests,.story-next,.job,.studio dl>div{grid-template-columns:minmax(0,1fr)}
   .story-portrait{grid-row:2}
   .chapter-art>img{aspect-ratio:16/10}

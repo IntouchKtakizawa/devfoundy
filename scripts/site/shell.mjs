@@ -41,6 +41,8 @@ export function head(page, { css = [], js = [], music = true } = {}) {
   ] : [];
   return [
     boot(page),
+    /* Inline because Chrome often looks for this before base.css arrives, then drops the transition with a console error. */
+    '<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>',
     '<meta name="theme-color" content="#f5f5f3">',
     `<link rel="icon" href="${r}assets/prints/mark.svg">`,
     `<link rel="preload" href="${r}assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>`,

@@ -57,13 +57,13 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
   @keyframes dial-copy{from{opacity:0;transform:translateY(10px)}}
 }
 /* Beside the wheel the eight names need about 720px; until there is room they take two rows. */
-@media(min-width:1000px) and (max-width:1279px){
+@media(min-width:62.5em) and (max-width:79.9375em){
   .dial-names{flex-wrap:wrap;justify-content:flex-start}
   .dial-copy{grid-template-columns:minmax(0,1fr)}
   .dial-do,.dial-state{justify-content:flex-start}
   .dial-state{order:-1}
 }
-@media(max-width:999px){
+@media(max-width:62.4375em){
   .dial{--at:90deg;--wheel:clamp(400px,96vw,820px);display:block;padding-top:calc(var(--wheel)*.285)}
   .dial-wheel{top:calc(var(--wheel)*-.09);left:50%}
   .dial-spoke-names{display:none}
@@ -73,7 +73,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
   .dial-names::-webkit-scrollbar{display:none}
   .dial-names a{font-size:1rem}
 }
-@media(max-width:699px){
+@media(max-width:43.6875em){
   .dial-copy{grid-template-columns:1fr}
   .dial-do,.dial-state{justify-content:flex-start}
   .dial-state{order:-1}
@@ -133,6 +133,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
 .record-play.is-playing{background:var(--orange)}
 .record-play:hover{background:var(--orange);transform:scale(1.06)}
 .record-play:focus-visible{outline-color:var(--orange);box-shadow:0 0 0 3px #161514}
+html:not(.js) .record-play{display:none}
 .record-play svg{width:26px;fill:currentColor}
 .record h3{margin-top:1rem}
 .record p{display:flex;gap:.9rem;color:var(--ink-2);font-size:var(--t-small)}
@@ -211,7 +212,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
 /* The FoundyFit notice keeps its own stylesheet; these are the names it expects. */
 .project-warning-dialog{--white:var(--surface);--muted:var(--ink-2);--green:var(--ink)}
 
-@media(max-width:899px){
+@media(max-width:56.1875em){
   .hero{grid-template-columns:1fr;align-items:start}
   .hero h1{font-size:min(14.8vw,6.5rem)}
   .hero-side{gap:1.1rem}
@@ -222,7 +223,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
   .ships-title{grid-column:1/-1}
   .ships .i{display:none}
 }
-@media(max-width:699px){
+@media(max-width:43.6875em){
   .route-list li,.service-pair{grid-template-columns:minmax(0,1fr)}
   .route-list h3{grid-row:auto}
   .service-pair article,.service-pair article+article{padding-inline:0;border-left:0}

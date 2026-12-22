@@ -104,10 +104,10 @@ pre code{font-size:inherit;overflow-wrap:normal}
 .mistakes code{color:var(--ink)}
 .py-end{display:grid;gap:1.5rem;margin-top:2.5rem}
 
-@media(max-width:1099px){
+@media(max-width:68.6875em){
   .example{grid-template-columns:1fr}
 }
-@media(max-width:899px){
+@media(max-width:56.1875em){
   .ref-hero,.course{grid-template-columns:1fr}
   .ref-list li{grid-template-columns:1fr}
   .ref-list .link{justify-self:start}
@@ -123,7 +123,7 @@ pre code{font-size:inherit;overflow-wrap:normal}
   .py-index .sheet-index ol{display:none}
   .py-index .sheet-index a{min-height:44px}
 }
-@media(max-width:639px){
+@media(max-width:39.9375em){
   .course-art img{aspect-ratio:16/10}
   .sheet :is(table,tbody,tr,td){display:block}
   .sheet thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

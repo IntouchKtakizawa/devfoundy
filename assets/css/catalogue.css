@@ -1,7 +1,7 @@
 /* Products page. An entry is a row; the main products are blown up while nothing is being filtered. */
 .cat-hero{display:grid;gap:1.5rem;padding-block:clamp(3rem,7vw,6.5rem) clamp(2rem,4vw,3.5rem)}
 .cat-hero h1{font-size:var(--t-hero);line-height:.95}
-@media(min-width:900px){.cat-hero{grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end;justify-content:space-between}}
+@media(min-width:56.25em){.cat-hero{grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end;justify-content:space-between}}
 
 /* Artwork: a screen on its product's field, or a print that fills the frame */
 .media{position:relative;display:block;overflow:hidden;border-radius:var(--r-2);background:var(--field);view-transition-name:var(--vt,none)}
@@ -22,9 +22,9 @@
 .finder-kinds input:focus-visible+span{outline:2px solid var(--orange-text);outline-offset:-2px;border-radius:4px}
 .finder .field{appearance:none}
 select.field{padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23888480' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6.5 4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:16px}
-@media(min-width:640px){.finder{grid-template-columns:minmax(0,24rem) 11rem;justify-content:space-between}.finder-kinds{grid-row:2;grid-column:1/-1}}
-@media(min-width:900px){.finder{padding-bottom:2.5rem}}
-@media(min-width:1360px){.finder{grid-template-columns:20rem auto 11rem;gap:2rem}.finder-kinds{grid-row:auto;grid-column:auto}}
+@media(min-width:40em){.finder{grid-template-columns:minmax(0,24rem) 11rem;justify-content:space-between}.finder-kinds{grid-row:2;grid-column:1/-1}}
+@media(min-width:56.25em){.finder{padding-bottom:2.5rem}}
+@media(min-width:85em){.finder{grid-template-columns:20rem auto 11rem;gap:2rem}.finder-kinds{grid-row:auto;grid-column:auto}}
 
 .result{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding-bottom:.75rem;font-weight:600}
 .result .link,.empty .btn{cursor:pointer}
@@ -49,14 +49,14 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 .entry-links{display:flex;flex-wrap:wrap;gap:0 1.25rem}
 .entry-links .link{position:relative;z-index:2;min-height:44px;font-size:var(--t-small)}
 .link-quiet{font-weight:450;color:var(--ink-2)}
-@media(min-width:760px){
+@media(min-width:47.5em){
   .entry{grid-template-columns:112px minmax(0,1fr) 7.5rem minmax(0,9.5rem);align-items:center;gap:0 1.5rem}
   .entry .media{grid-row:auto}
   .entry-links{justify-content:flex-end;flex-direction:column;align-items:flex-end;gap:0}
   .entry-links .link{min-height:32px}
 }
 
-@media(min-width:1000px){.entry{grid-template-columns:128px minmax(0,1.5fr) 8.5rem minmax(0,13rem);gap:0 1.75rem}}
+@media(min-width:62.5em){.entry{grid-template-columns:128px minmax(0,1.5fr) 8.5rem minmax(0,13rem);gap:0 1.75rem}}
 
 /* Browsing: the main products */
 .main-products>ul,.more-products ul{border-bottom:1px solid var(--line)}
@@ -73,11 +73,11 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 [data-view="browse"] .main-products .entry-line{font-size:var(--t-body);max-width:34rem}
 [data-view="browse"] .main-products .entry-links{flex:0 0 100%;flex-direction:row;justify-content:flex-start;gap:0 1.5rem}
 [data-view="browse"] .main-products .entry-links .link{min-height:44px;font-size:1rem}
-@media(min-width:640px) and (max-width:899px){
+@media(min-width:40em) and (max-width:56.1875em){
   [data-view="browse"] .main-products>ul{grid-template-columns:1fr 1fr}
   [data-view="browse"] .main-products .entry:is(:nth-child(1),:nth-child(6)){grid-column:1/-1}
 }
-@media(min-width:900px){
+@media(min-width:56.25em){
   [data-view="browse"] .main-products .entry-text{flex-basis:60%}
   [data-view="browse"] .main-products>ul{grid-template-columns:repeat(12,minmax(0,1fr))}
   [data-view="browse"] .main-products .media{aspect-ratio:auto;height:clamp(18rem,30vw,28rem)}
@@ -95,7 +95,7 @@ button.link{min-height:44px;padding:0;border:0;background:none}
   [data-view="browse"] .main-products .entry:is(:nth-child(1),:nth-child(6)) .entry-links{grid-row:4;margin-top:1rem}
   [data-view="browse"] .main-products .entry:is(:nth-child(1),:nth-child(6)) .entry-line{margin-top:1rem;font-size:var(--t-lede)}
 }
-@media(min-width:900px){[data-view="browse"] .main-products .entry:nth-child(1) h3{font-size:clamp(2.2rem,4vw,3.6rem)}}
+@media(min-width:56.25em){[data-view="browse"] .main-products .entry:nth-child(1) h3{font-size:clamp(2.2rem,4vw,3.6rem)}}
 
 /* Browsing: the rest, with one picture that follows the pointer */
 [data-view="browse"] .more-products{padding-top:var(--section)}
@@ -103,7 +103,7 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 .preview{display:none}
 [data-view="list"] :is(.more-products>h2,.main-products>h2){display:none}
 [data-view="list"] .main-products>ul{border-bottom:0}
-@media(min-width:1100px) and (hover:hover){
+@media(min-width:68.75em) and (hover:hover){
   .js [data-view="browse"] .more-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,25rem);gap:clamp(2rem,4vw,4rem)}
   .js [data-view="browse"] .more-products .entry{grid-template-columns:minmax(0,1fr) 7.5rem 11rem;padding-block:1.05rem}
   .js [data-view="browse"] .more-products .entry>.media{display:none}
@@ -125,8 +125,8 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 .labels dl div{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:1rem;align-items:baseline}
 .labels dd{color:var(--ink-2);font-size:var(--t-small)}
 .labels p{color:var(--ink-2);font-size:var(--t-small);max-width:40rem}
-@media(min-width:900px){.labels,.future{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
-@media(max-width:480px){.labels dl div{grid-template-columns:1fr;gap:.1rem;padding-bottom:.4rem}}
+@media(min-width:56.25em){.labels,.future{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+@media(max-width:30em){.labels dl div{grid-template-columns:1fr;gap:.1rem;padding-bottom:.4rem}}
 
 /* Ideas are set in a quieter ink than anything that exists */
 .future{display:grid;gap:2.5rem 3rem;padding-block:clamp(3rem,7vw,6rem) var(--section)}
@@ -136,4 +136,4 @@ button.link{min-height:44px;padding:0;border:0;background:none}
 .future li:last-child{border-bottom:1px solid var(--line)}
 .future h3{color:var(--ink-3);font-size:clamp(1.4rem,2.4vw,2rem);font-stretch:108%;letter-spacing:-.025em}
 .future li p{color:var(--ink-2)}
-@media(min-width:760px){.future li{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:baseline}}
+@media(min-width:47.5em){.future li{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:baseline}}
