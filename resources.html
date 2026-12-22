@@ -1,37 +1,47 @@
 <!DOCTYPE html>
-<html lang="en"><head><script>try{document.documentElement.dataset.language=localStorage.getItem("devfoundy-language")==="ja"?"ja":"en"}catch{document.documentElement.dataset.language="en"}</script><meta charset="utf-8"><script>(()=>{let theme='light';try{const saved=localStorage.getItem('devfoundy-theme');if(saved==='light'||saved==='dark')theme=saved;else if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}catch{if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}document.documentElement.dataset.theme=theme;})();</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><meta name="description" content="Free courses and quick HTML, CSS, Git and Python references from DevFoundy."><title>Free courses and coding references — DevFoundy</title><link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/resources"><link rel="icon" href="assets/prints/mark.svg"><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--tone-f6f4ee);color:var(--tone-202d27);line-height:1.6}a{color:inherit;text-decoration:none}h1,h2,h3,p{margin-top:0}
-.eyebrow{display:block;font-weight:700;text-transform:uppercase;color:var(--tone-657068)}
-.text-link{display:inline-flex;gap:12px;align-items:center;font-size:.95rem;font-weight:600;border-bottom:1px solid currentColor}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:12px 18px;font-weight:600}
-.projects-hero>p{max-width:36rem;margin:0;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.55;color:var(--tone-657068)}
-body .projects-hero.resources-hero::after{background-image:url("assets/prints/first-website-launch.svg")}
-html[lang="ja"] .resources-hero h1{font-size:clamp(2.7rem,5.6vw,5.4rem);line-height:1.12}html[lang="ja"] .resources-hero h1 em{display:inline-block;font-style:normal}.jump{display:flex;flex-wrap:wrap;gap:6px 26px;padding:18px 0;border-bottom:1px solid var(--studio-rule);font-size:.95rem;font-weight:600}.jump a{padding:6px 0}.jump a:hover{color:var(--studio-blue);text-decoration:underline;text-underline-offset:.3em}
-.group{padding:clamp(3rem,6vw,5.5rem) 0 0}.group-head{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:28px}.group-head h2{margin:.3em 0 0;font-size:clamp(2.3rem,4.6vw,4.4rem);line-height:1;letter-spacing:-.07em;font-weight:700}.group-head p{margin:0;max-width:26rem;color:var(--tone-657068)}
-.course{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px clamp(2rem,5vw,5rem);padding:32px 0;border-top:1px solid var(--studio-ink)}.course h3{margin:.45em 0 .3em;font-size:clamp(1.6rem,2.7vw,2.5rem);line-height:1.06;letter-spacing:-.055em}.course-subtitle{margin:0;font-family:var(--studio-serif);font-style:italic;font-size:1.15rem;color:var(--studio-blue)}.course p{line-height:1.62}.course-copy>p{max-width:62ch;margin-bottom:0;color:var(--tone-657068)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}.chips li{padding:4px 11px;border:1px solid var(--tone-b8c1b4);border-radius:20px;font-size:.8rem}
-.course-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:24px}
-.reference-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--studio-ink);border-bottom:1px solid var(--studio-rule)}.reference-card{display:flex;flex-direction:column;align-items:start;padding:24px 22px 28px;border-left:1px solid var(--studio-rule)}.reference-card:first-child{border-left:0;padding-left:0}.reference-card h3{margin:.7em 0 .5em;font-size:1.4rem;line-height:1.12;letter-spacing:-.045em}.reference-card p{margin-bottom:22px;font-size:.98rem;color:var(--tone-657068)}.reference-card .text-link{margin-top:auto}
-.footnote{max-width:70ch;margin:18px 0 0;font-size:.88rem;color:var(--tone-657068)}
-.references{padding-top:clamp(3rem,6vw,5rem);padding-bottom:clamp(3rem,6vw,5rem)}.reference{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:20px clamp(2rem,4vw,4rem);padding:34px 0 48px;border-top:1px solid var(--studio-ink)}.reference>div{min-width:0}.reference h2{margin:.35em 0 .4em;font-size:clamp(1.9rem,3vw,2.7rem);line-height:1.03;letter-spacing:-.06em}.reference-head p{color:var(--tone-657068)}
-.sheet table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.95rem}.sheet th,.sheet td{padding:11px 16px 11px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--studio-rule);overflow-wrap:anywhere}.sheet th{border-bottom:2px solid var(--studio-ink);font-size:.82rem}.sheet th:first-child{width:44%}.sheet td:first-child{font-weight:600}.sheet code{font:.88em/1.5 var(--studio-mono)}.sheet th code{font:inherit}.sheet td:nth-child(2) code,.sheet p code{padding:1px 4px;background:var(--tone-e9eddf)}.sheet>p{margin:20px 0 0;max-width:72ch;line-height:1.65;color:var(--tone-657068)}
-html:not([data-language="ja"]) .language-ja,html[data-language="ja"] .language-en{display:none}
-footer{border-top:1px solid;padding:24px 0}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem;color:var(--tone-657068)}footer a:hover{text-decoration:underline}
-@media(max-width:1000px){.reference-cards{grid-template-columns:1fr 1fr}.reference-card:nth-child(odd){border-left:0;padding-left:0}.reference-card:nth-child(n+3){border-top:1px solid var(--studio-rule)}}
-@media(max-width:760px){.course,.reference{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.reference-cards{grid-template-columns:1fr}.reference-card,.reference-card:first-child{padding:22px 0;border-left:0}.reference-card+.reference-card{border-top:1px solid var(--studio-rule)}.sheet table{font-size:.9rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.projects-hero,.jump,.group,footer{display:none!important}.reference{display:block;break-inside:auto}}
-</style><link rel="stylesheet" href="assets/theme.css?v=2"><script src="assets/theme.js?v=2" defer></script><link rel="stylesheet" href="assets/site-language.css?v=3"><script src="assets/page-translations.js?v=14" defer></script><script src="assets/site-language.js?v=7" defer></script><link rel="stylesheet" href="assets/music-player.css?v=1"><script src="assets/music/tracks.js?v=2" defer></script><script src="assets/music-player.js?v=2" defer></script></head>
-<body id="top"><a class="skip-link" href="#main">Skip to content</a><header><div class="wrap nav"><a class="brand" href="index.html" aria-label="DevFoundy home">DevFoundy<span>.</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button><nav id="navigation" aria-label="Main navigation">
-  <a href="index.html#ecosystem">Products</a>
-  <a href="projects.html">Projects</a>
-  <a href="music.html">Music</a>
-  <a href="journal.html">Journal</a>
-  <a href="index.html#about">About</a>
-  <a href="https://devfoundyacadamy.is-cool.dev/">Academy</a>
-  <a class="nav-cta" href="index.html#contact">Get in touch</a>
-</nav><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div></header>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free courses and quick HTML, CSS, Git and Python references from DevFoundy.">
+<title>Free courses and coding references — DevFoundy</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/resources">
+<!-- df:head css="article" js="resources" -->
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('./',l.href).href,page:'resources'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<meta name="theme-color" content="#f5f5f3">
+<link rel="icon" href="assets/prints/mark.svg">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css?v=4ddfe901">
+<link rel="stylesheet" href="assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="assets/music-player.css?v=c9d803f6">
+<script src="assets/music/tracks.js?v=be8f290f" defer></script>
+<script src="assets/music-player.js?v=b6f20d50" defer></script>
+<script src="assets/js/i18n.js?v=24e19e33" defer></script>
+<script src="assets/js/shell.js?v=128285b8" defer></script>
+<script src="assets/js/resources.js?v=a437b0d8" defer></script>
+<!-- /df:head -->
+</head>
+<body id="top"><!-- df:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-top>
+  <div class="page top-in">
+    <a class="brand" href="index.html" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+    <nav class="top-nav" id="navigation" aria-label="Main navigation">
+      <a href="projects.html">Products</a>
+      <a href="https://devfoundyacadamy.is-cool.dev/">Academy <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a>
+      <a href="journal.html">Journal</a>
+      <a href="music.html">Music</a>
+      <a href="my-story.html">About</a>
+    </nav>
+    <div class="top-tools">
+      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=a79f1ddb" data-css="assets/css/palette.css?v=e3982a3e" data-index="assets/search.json" aria-haspopup="dialog" aria-label="Search the site" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd>⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" aria-label="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
+      <a class="btn btn-ink top-cta" href="contact.html">Contact</a>
+      <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /df:header -->
 <main id="main" class="wrap"><section class="projects-hero resources-hero" aria-labelledby="resources-title"><a class="text-link" href="index.html">← Back to home</a><h1 id="resources-title">Learn something.<br>Make it <em>your own.</em></h1><p>Free courses to guide your next build, and free resources to keep beside your code.</p></section>
 <nav class="jump" aria-label="On this page"><a href="#free-courses">Free courses</a><a href="#html">HTML</a><a href="#css">CSS</a><a href="#git">Git</a><a href="python-if-cheat-sheet.html">Python if statements</a></nav>
 
@@ -452,4 +462,23 @@ footer{border-top:1px solid;padding:24px 0}footer .wrap{display:flex;justify-con
 <p>履歴が分かれたために <code>git pull</code> が失敗したら、強制操作や変更の破棄をする前に <code>git status</code> とエラー内容を確認しましょう。別のPCやWeb上で変更したときには <code>git pull</code> が役立ちますが、自分の変更をコミットする代わりにはなりません。</p>
 </div></div></section>
 </div></main>
-<footer><div class="wrap"><span>DevFoundy · Created by Kenta</span><a href="#top">Back to top ↑</a></div></footer><script>const menu=document.querySelector('.menu'),nav=document.getElementById('navigation');const setMenu=open=>{menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)};menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',event=>{if(event.target.closest('a'))setMenu(false)});document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});</script></body></html>
+<!-- df:footer -->
+<footer class="foot">
+  <div class="page">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+        <p>An independent software studio in Bangkok, run by Kenta Takizawa. Built out of curiosity.</p>
+        <a class="foot-mail" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>
+      </div>
+      <nav aria-labelledby="foot-products"><h2 id="foot-products">Products</h2><ul><li><a href="products/stagewrite.html">StageWrite Studio</a></li><li><a href="products/academy.html">DevFoundy Academy</a></li><li><a href="products/foundycanvas.html">FoundyCanvas</a></li><li><a href="products/foundychess.html">FoundyChess</a></li><li><a href="products/foundy-flashcards.html">Foundy Flashcards</a></li><li><a href="products/sleeve.html">Sleeve</a></li><li><a href="products/kineticform.html">KineticForm</a></li><li><a href="products/foundyfit.html">FoundyFit</a></li><li><a href="projects.html">See all products</a></li></ul></nav>
+      <nav aria-labelledby="foot-studio"><h2 id="foot-studio">The studio</h2><ul><li><a href="my-story.html">My story</a></li><li><a href="journal.html">Journal</a></li><li><a href="music.html">Music</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="resources.html">Resources</a></li><li><a href="index.html#services">Website services</a></li><li><a href="index.html#support">Support DevFoundy</a></li></ul></nav>
+      <nav aria-labelledby="foot-connect"><h2 id="foot-connect">Connect</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer">Discord <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="feed.xml">RSS feed</a></li></ul></nav>
+    </div>
+    <div class="foot-end">
+      <p>© 2026 DevFoundy. Created by Kenta.</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </div>
+</footer>
+<!-- /df:footer --></body></html>

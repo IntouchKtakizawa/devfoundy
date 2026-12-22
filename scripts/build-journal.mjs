@@ -24,7 +24,6 @@ const CHECK = process.argv.includes('--check');
 const NOTEBOOK_WORDS = 400;
 const FEED_LENGTH = 30;
 const NOT_PUBLIC = new Set(['404.html', 'coming-soon.html']);
-const VERSION = { css: 3, js: 3, translations: 3 };
 
 const START_HERE = [
   { slug: 'why-i-build-things-nobody-asked-for', reason: 'Why the projects exist' },
@@ -298,12 +297,7 @@ const meta = post => `<span>${escape(post.category)}</span> <span>${post.date}</
 posts.forEach(post => {
   let html = setCanonical(post.html, post.path);
 
-  const usesTranslations = html.includes('assets/site-language.js');
-  const player = '<link rel="stylesheet" href="../assets/music-player.css?v=1"><script src="../assets/music/tracks.js?v=2" defer></script><script src="../assets/music-player.js?v=2" defer></script>';
-  const head = player + '<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">'
-    + `<link rel="stylesheet" href="../assets/journal.css?v=${VERSION.css}">`
-    + (usesTranslations ? `<script src="../assets/journal-translations.js?v=${VERSION.translations}" defer></script>` : '');
-  html = insertBefore(html, usesTranslations ? '<link rel="stylesheet" href="../assets/site-language.css' : '</head>', block('head', head), post.path);
+  html = insertBefore(html, '</head>', block('head', '<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">'), post.path);
 
   const series = seriesOf(post.slug);
   if (series) {
@@ -367,7 +361,7 @@ output('journal.html', journal);
 
 /* ---------- sitemap and feed ---------- */
 
-const pages = readdirSync(ROOT)
+const pages = [...readdirSync(ROOT), ...readdirSync(join(ROOT, 'products')).map(file => `products/${file}`)]
   .filter(file => file.endsWith('.html') && !NOT_PUBLIC.has(file) && !/<meta name="robots" content="[^"]*noindex/.test(read(file)))
   .sort((a, b) => (b === 'index.html') - (a === 'index.html') || a.localeCompare(b));
 output('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

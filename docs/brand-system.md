@@ -1,56 +1,63 @@
-# DevFoundy brand system (source of truth)
+# DevFoundy brand system 3
 
-Recorded from the live code on 2026-12-14, before the DevFoundy 2.0 refinement.
-These values are fixed. The 2.0 work changes layout, motion and composition only.
+The rules for the redesigned site. Values live in `assets/css/base.css`; this file explains how to use them.
 
-## Logo and marks
+## Idea
 
-| Asset | File | Rule |
-| --- | --- | --- |
-| Asterisk mark | `assets/prints/mark.svg` | Orange `#fb633e` square, ink 8-spoke asterisk. Used as favicon and before the wordmark. |
-| Wordmark | `.brand` in `assets/theme.css` | "DevFoundy" in the display face, weight 800, tracking `-.075em`, followed by an orange full stop. |
-| Tiny star | `.tiny-star` in `assets/studio-home.css` | Clip-path asterisk used before mono labels. |
-| Mascot | `assets/prints/desktop.svg` | Cream desktop computer with a smiling blue screen on an orange field. |
-| Product prints | `assets/prints/{stagewrite,sleeve,kinetic,folders,notebook}.svg` | Halftone print illustrations; each sets a product's colour field. |
+DevFoundy is an independent software studio run by one person. The site should read like the front door of a product company that happens to be very small: confident type, real screenshots, plain words. The products are the decoration.
+
+Three things carry the identity:
+
+1. **The asterisk.** Eight ink spokes on an orange square (`assets/prints/mark.svg`). There are eight core products, one per spoke. The mark can turn, in steps of 45°. It is never redrawn, outlined or recoloured.
+2. **Orange `#fb633e`.** The only accent. It appears as a solid field, on primary buttons and on small details. It is never a gradient, a glow or a background tint behind text.
+3. **Real product screens.** Shown large, in a plain rounded frame. Where a product has no screen yet, its print illustration from `assets/prints/` stands in.
+
+The wordmark is "DevFoundy" at weight 800 with tight tracking, followed by an orange full stop. It keeps its Helvetica stack; do not set it in DF Sans.
 
 ## Colour
 
-Effective values (the legacy `--tone-*` names in `theme.css` map to these).
-
 | Role | Token | Light | Dark |
 | --- | --- | --- | --- |
-| Paper (page) | `--studio-paper` | `#faf8f1` | `#1a191e` |
-| Ink (text, buttons) | `--studio-ink` | `#212023` | `#f7f2e4` |
-| Muted text | `--tone-657068` | `#5c585b` | `#c2bdc4` |
-| Rule | `--studio-rule` | `#cbc7bc` | `#524e57` |
-| Surface | `--tone-fffefa` | `#fffdf6` | `#25232a` |
-| Blue (italic accent, hover) | `--studio-blue` | `#3339a9` | `#c0bbff` |
-| Blue hover | `--tone-3d604b` | `#293093` | `#cfcaff` |
-| Band indigo | `.studio-band` | `#292e93` on `#fff3d8` text | same |
-| Orange (mark) | `--studio-orange` | `#fb633e` | `#fb633e` |
-| Orange (accent text) | `--tone-779855` | `#ec6741` | `#ff9975` |
-| Lavender wash | `--tone-d9edac` | `#e6e5f8` | `#353347` |
+| Page | `--bg` | `#f5f5f3` | `#0f0e0e` |
+| Raised | `--surface` | `#ffffff` | `#1a1918` |
+| Recessed | `--sunken` | `#ebebe8` | `#080707` |
+| Text | `--ink`, `--ink-2`, `--ink-3` | `#161514`, `#55524f`, `#6b6763` | `#f4f2ef`, `#b3aeaa`, `#938e89` |
+| Lines | `--line`, `--line-2` | `#dcdcd8`, `#b7b6b1` | `#2b2927`, `#56524e` |
+| Orange field | `--orange` with `--on-orange` text | same in both | same in both |
+| Orange text | `--orange-text` | `#bb3710` | `#ff8a68` |
+| Always-dark band | `--night`, `--on-night` | same in both | same in both |
 
-Print fields (from the product prints): lavender `#b3a4ee` (StageWrite), pink `#f898ac` (Sleeve), lime `#cbdf7f` (KineticForm), cream `#faf0d0`.
+- `#fb633e` on the light page is about 3:1. Use `--orange-text` for words and `--on-orange` (near black) on orange. Never white on orange.
+- `--lavender`, `--pink`, `--lime`, `--cream`, `--indigo` and `--wash` are product fields. They sit behind that product's artwork and nowhere else.
+- Dark is its own design, not an inversion: surfaces get lighter as they rise, and there are no shadows.
 
-Contrast: orange `#fb633e` on paper is about 3:1. Use it for large display text, marks and decoration only, never body copy.
+## Type
 
-## Typography
+One family: **DF Sans**, a renamed subset of Mona Sans (SIL OFL, licence in `assets/fonts/OFL.txt`), weight 400–750 and width 100–115%. Headlines use extra width (`font-stretch: 108–112%`) and tight tracking. Japanese falls back to the system face.
 
-| Role | Stack | Usage |
-| --- | --- | --- |
-| Display / body | `--studio-display`: "Helvetica Neue", Helvetica, Arial | Headlines at weight 700–720 with tight tracking (`-.07em` to `-.082em`). |
-| Italic accent | `--studio-serif`: "Iowan Old Style", Palatino, Georgia | Italic 500, in blue, for the emphasised word in a headline (`h1 em`). |
-| Labels | `--studio-mono`: ui-monospace, SFMono-Regular | Uppercase, `.08em` tracking, about `.75rem`. |
+- Sentence case everywhere. No uppercase labels, no tracked-out eyebrows, no numbered section markers.
+- No serif or italic accent words, and no single word in a headline picked out in another colour.
+- `--mono` is for code only.
+- Body text is at least 16px and lines stay under about 70 characters.
 
-The inline `@import` of DM Sans and Manrope in `index.html` is overridden by `theme.css` and is not part of the rendered identity.
+## Layout
 
-## Shape and surface
+- `.page` holds the 1360px measure. Sections are separated by space first, by a line second, by a change of field last.
+- Do not wrap things in cards by default. Use a card only when the whole block is one link or one control.
+- Avoid three equal columns of icon, heading and text. Vary the composition between sections.
+- Radii: 8px for controls, 14px for media, 22px for large fields.
+- No gradients, glass, blobs, soft drop shadows or fake browser chrome.
 
-- Radius 3px on buttons and panels; hard 1px ink rules between sections.
-- Print shadow: `5px 5px 0 var(--studio-ink)` on framed illustrations. No soft drop shadows, no glass.
-- Width `--studio-width: 1392px`; gutter `clamp(1.2rem, 5vw, 5rem)`.
+## Motion
+
+- Purposeful: it shows where something came from or that an input landed. Use `--out` for entrances and `--in-out` for moves.
+- Content is never hidden waiting for a script. `.rise` adds a scroll-linked entrance only where the browser supports it.
+- `prefers-reduced-motion` removes movement and keeps the state change.
+
+## Status
+
+Status comes from `scripts/site/products.mjs` and uses the `.status` component: Live, Beta, Demo, In development, Research. A version appears only when the product itself states it. The mark shape changes along with the colour.
 
 ## Voice
 
-First person, plain, specific. No invented numbers, testimonials or partnerships. Statuses come from the products' own pages.
+First person, plain, specific. "I", not a pretend "we". Say what a product does and what it does not do. No invented numbers, quotes, customers or partnerships. No "seamless", "powerful", "unlock" or "elevate". British spelling. Buttons say what happens: "Open app", "Read the entry".

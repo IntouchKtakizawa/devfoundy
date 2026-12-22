@@ -1,9 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://devfoundy.devfoundy.workers.dev/</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/changelog</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/contact</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/journal</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/music</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/my-story</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/academy</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/debateai</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/first-website</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundy-flashcards</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundycanvas</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundychess</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundyfit</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundyledger</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/foundyportable</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/frontlines</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/human-ai-attraction</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/jarvis</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/kineticform</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/kineticpeak</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/little-world</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/midpoint</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/sleeve</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/stagecue-iem</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/stagewrite</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/thumbnail-studio</loc></url>
+  <url><loc>https://devfoundy.devfoundy.workers.dev/products/timemachine</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/projects</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/python-if-cheat-sheet</loc></url>
   <url><loc>https://devfoundy.devfoundy.workers.dev/resources</loc></url>

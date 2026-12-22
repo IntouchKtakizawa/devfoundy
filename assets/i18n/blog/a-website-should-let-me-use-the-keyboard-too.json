@@ -1,0 +1,23 @@
+{
+ "A Website Should Let Me Use the Keyboard Too — The DevFoundy Journal": "ウェブサイトは、キーボードトオを使用してみましょう - DevFoundyジャーナル",
+ "The DevFoundy journal / Interface details": "DevFoundyジャーナル / インターフェースの詳細",
+ "A Website Should Let Me Use the Keyboard Too": "ウェブサイトでもキーボードを使えるようにするべきだ",
+ "Buttons and forms are more useful when they don't assume everyone will interact with them in exactly the same way.": "ボタンやフォームは、誰もが全く同じように操作すると想定しない場合に、より有用になる。",
+ "October 27, 2026": "2026年10月27日",
+ "A website can look interactive while you move a pointer around it.": "ウェブサイト上でポインターを動かすと、インタラクティブに見えることがあります。",
+ "Hover effects appear. Buttons change colour. Menus open.": "ホバーエフェクトが表示されます。ボタンの色が変わります。メニューが開きます。",
+ "I'm also interested in what happens when someone uses the keyboard instead.": "キーボードを使った場合に何が起こるのかも興味があります。",
+ "Can they reach the same controls? Can they tell where they are? Can they complete the task without guessing which part of the page has attention?": "彼らは同じ操作ボタンにアクセスできるだろうか？自分がどこにいるのかを認識できるだろうか？ページのどの部分に注意を向けるべきかを推測することなく、タスクを完了できるだろうか？",
+ "The Current Position Should Be Visible": "現在の位置が見えるはずです",
+ "If I move between controls, I'd like the page to show which one is selected.": "コントロール間を移動した際に、どのコントロールが選択されているかをページに表示させたい。",
+ "A visible focus indicator gives that movement a location. Without it, the page might still be responding, but I can't easily follow what's happening.": "視覚的なフォーカスインジケーターがあれば、その動きの位置が分かります。それがなければ、ページは反応しているかもしれませんが、何が起こっているのかを簡単に把握できません。",
+ "I don't think that indication has to clash with the rest of the design.": "その表示がデザイン全体の他の部分と矛盾する必要はないと思います。",
+ "It just needs to be noticeable enough to do its job.": "役割を果たすのに十分なほど目立つだけでいいのです。",
+ "Shortcuts Need an Introduction": "ショートカット入門",
+ "Keyboard shortcuts can be useful too, but only if someone knows they exist.": "キーボードショートカットも便利だが、それはその存在を知っている場合に限る。",
+ "A shortcut shown beside a menu action gives it some context. A short help panel could make the options easier to discover.": "メニュー操作の横にショートカットが表示されると、操作内容が分かりやすくなります。簡単なヘルプパネルがあれば、オプションを見つけやすくなるでしょう。",
+ "I'd also want ordinary typing to keep behaving as expected. Pressing a key inside a text field shouldn't unexpectedly trigger an unrelated action.": "また、通常のタイピング動作は期待通りに動作してほしいです。テキストフィールド内でキーを押した際に、意図しない動作がトリガーされるようなことはあってはなりません。",
+ "These are details I want to check when working on interfaces.": "これらは、インターフェースを設計する際に確認しておきたい詳細事項です。",
+ "The broader idea is that the visual version of a control isn't the whole control. It has behaviour, a position in the task, and different ways someone might need to interact with it.": "より広い意味で言えば、コントロールの視覚的な表現は、コントロールのすべてではない。コントロールには動作があり、タスク内での位置があり、ユーザーがそれとやり取りする必要のあるさまざまな方法がある。",
+ "I want the things I build to account for more than the way I happened to test them first.": "私が作るものは、たまたま最初にテストした方法だけでなく、もっと多くのことを考慮に入れたものであってほしい。"
+}

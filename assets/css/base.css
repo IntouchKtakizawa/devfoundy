@@ -1,0 +1,190 @@
+/* DevFoundy base: tokens, type, controls, header and footer. See docs/brand-system.md. */
+@font-face{font-family:"DF Sans";src:url("../fonts/df-sans.woff2") format("woff2");font-weight:400 750;font-stretch:100% 115%;font-display:swap}
+/* Matches DF Sans metrics closely enough that the swap does not move the page. */
+@font-face{font-family:"DF Fallback";src:local("Helvetica Neue"),local("Arial");size-adjust:104%;ascent-override:104.8%;descent-override:30.8%;line-gap-override:0%}
+
+:root{
+  --bg:#f5f5f3;--surface:#fff;--sunken:#ebebe8;
+  --ink:#161514;--ink-2:#55524f;--ink-3:#6b6763;
+  --line:#dcdcd8;--line-2:#b7b6b1;
+  --orange:#fb633e;--orange-hot:#ff7a59;--on-orange:#1c0d08;--orange-text:#bb3710;
+  --ink-hover:#33302e;
+  /* Fixed darks for bands that stay dark in both themes. */
+  --night:#0f0e0e;--night-2:#1b1a19;--night-line:#343130;--on-night:#f4f2ef;--on-night-2:#b3aeaa;
+  /* Product fields. Taken from the print illustrations; used behind product artwork only. */
+  --lavender:#b3a4ee;--pink:#f898ac;--lime:#cbdf7f;--cream:#faf0d0;--indigo:#3339a9;--wash:#dcdaf2;
+
+  --font:"DF Sans","DF Fallback","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --t-hero:clamp(2.9rem,8.2vw,7.5rem);
+  --t-1:clamp(2.5rem,5.6vw,4.75rem);
+  --t-2:clamp(1.9rem,3.6vw,3.1rem);
+  --t-3:clamp(1.3rem,1.9vw,1.6rem);
+  --t-lede:clamp(1.125rem,1.5vw,1.35rem);
+  --t-body:1.0625rem;--t-small:.9375rem;--t-mini:.8125rem;
+
+  --page:1360px;--gutter:clamp(1.25rem,4vw,3.5rem);
+  --section:clamp(5rem,11vw,10rem);
+  --r-1:8px;--r-2:14px;--r-3:22px;
+  --bar:64px;
+
+  --out:cubic-bezier(.16,1,.3,1);--in-out:cubic-bezier(.65,0,.35,1);
+  --fast:140ms;--mid:260ms;--slow:620ms;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0f0e0e;--surface:#1a1918;--sunken:#080707;
+  --ink:#f4f2ef;--ink-2:#b3aeaa;--ink-3:#938e89;
+  --line:#2b2927;--line-2:#56524e;
+  --orange-text:#ff8a68;--ink-hover:#d9d5d0;
+  --wash:#2c2a40;
+  color-scheme:dark;
+}
+@media print{:root{--bg:#fff}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--bar) + 24px);background:var(--bg)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-body)/1.6 var(--font);letter-spacing:-.008em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:break-word}
+h1,h2,h3,h4{margin:0;font-weight:650;text-wrap:balance;line-height:1.05}
+h1{font-size:var(--t-1);font-stretch:112%;letter-spacing:-.035em}
+h2{font-size:var(--t-2);font-stretch:108%;letter-spacing:-.03em;line-height:1.08}
+h3{font-size:var(--t-3);letter-spacing:-.018em;line-height:1.2}
+p{margin:0;text-wrap:pretty}
+ul,ol{margin:0;padding:0;list-style:none}
+img,svg,video,canvas{display:block;max-width:100%}
+img{height:auto}
+figure,dl,dd,blockquote{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+::selection{background:var(--orange);color:var(--on-orange)}
+:focus-visible{outline:2px solid var(--orange-text);outline-offset:3px;border-radius:4px}
+kbd{font:500 .75rem/1 var(--font)}
+html:lang(ja) body{font-family:"DF Sans","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;line-height:1.8;line-break:strict}
+html:lang(ja) :is(h1,h2,h3){letter-spacing:-.01em;line-height:1.3;word-break:auto-phrase}
+/* Japanese pages wait (at most 1.5 s) for their text rather than flashing English. */
+.ja-wait body{visibility:hidden}
+
+/* Layout */
+.page{width:100%;max-width:calc(var(--page) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section)}
+.section-head{display:grid;gap:1.25rem;max-width:46rem;margin-bottom:clamp(2.25rem,5vw,4.5rem)}
+.lede{font-size:var(--t-lede);line-height:1.5;color:var(--ink-2);max-width:38rem}
+.muted{color:var(--ink-2)}
+.small{font-size:var(--t-small)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;z-index:200;top:10px;left:10px;padding:.7rem 1rem;border-radius:var(--r-1);background:var(--ink);color:var(--bg);transform:translateY(-200%)}
+.skip:focus{transform:none}
+
+/* Icons: 16px grid, 1.5px stroke */
+.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.i .fill{fill:currentColor;stroke:none}
+.i-out{width:.7em;height:.7em;transition:transform var(--mid) var(--out)}
+.i-right{transition:transform var(--mid) var(--out)}
+a:hover>.i-out{transform:translate(2px,-2px)}
+a:hover>.i-right{transform:translateX(4px)}
+
+/* Controls */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.7rem 1.25rem;border:1px solid transparent;border-radius:var(--r-1);background:var(--orange);color:var(--on-orange);font-weight:600;font-size:1rem;line-height:1.2;text-align:center;transition:background var(--fast),border-color var(--fast),transform var(--fast)}
+.btn:hover{background:var(--orange-hot)}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:var(--bg)}
+.btn-ink:hover{background:var(--ink-hover)}
+.btn-line{background:transparent;color:inherit;border-color:var(--line-2)}
+.btn-line:hover{background:transparent;border-color:currentColor}
+.link{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--line-2);text-decoration-thickness:1px;text-underline-offset:.35em;transition:text-decoration-color var(--fast)}
+.link:hover{text-decoration-color:var(--orange)}
+.prose-link,.prose a:not([class]){text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:.2em;text-decoration-thickness:1.5px}
+.field{width:100%;min-height:48px;padding:.7rem .95rem;border:1px solid var(--line-2);border-radius:var(--r-1);background:var(--surface);font-size:1rem}
+.field::placeholder{color:var(--ink-3);opacity:1}
+.field:hover{border-color:var(--ink-3)}
+.field:focus-visible{outline-offset:0;border-color:var(--orange-text)}
+
+/* Status: a shape as well as a colour, so it never depends on hue alone. */
+.status{display:inline-flex;align-items:center;gap:.5rem;font-size:var(--t-mini);font-weight:550;line-height:1.2;color:var(--ink-2);white-space:nowrap}
+.status::before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:#1f9d55}
+.status-beta::before{background:var(--orange)}
+.status-demo::before{background:linear-gradient(90deg,var(--orange) 50%,transparent 50%);box-shadow:inset 0 0 0 1.5px var(--orange)}
+.status-building::before{background:none;box-shadow:inset 0 0 0 1.5px var(--ink-3)}
+.status-research::before{background:none;box-shadow:inset 0 0 0 1.5px var(--ink-3);border-radius:2px}
+
+/* The mark */
+.mark{width:28px;height:28px}
+.mark-field{fill:var(--orange)}
+.mark-spokes{fill:#201f22}
+
+/* Product screenshots sit in a plain frame, never a fake browser. */
+.shot{overflow:hidden;border-radius:var(--r-2);background:var(--sunken);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent)}
+.shot img{width:100%}
+
+/* Header */
+.top{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid transparent;transition:border-color var(--mid)}
+.top.is-stuck{border-color:var(--line)}
+.top-sentinel{position:absolute;top:0;height:8px;width:1px}
+.top-in{display:flex;align-items:center;gap:1.5rem;height:var(--bar)}
+.brand{display:inline-flex;align-items:center;gap:.65rem;flex:none}
+.brand-word{font:800 1.45rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.075em;padding-right:.075em}
+.brand-word i{font-style:normal;color:var(--orange)}
+.brand .mark-spokes{transition:rotate var(--slow) var(--out)}
+.brand:hover .mark-spokes{rotate:90deg}
+.top-nav{display:flex;align-items:center;gap:.25rem;margin-left:auto}
+.top-nav a{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:500;color:var(--ink-2);transition:color var(--fast)}
+.top-nav a:hover{color:var(--ink)}
+.top-nav a[aria-current]{color:var(--ink);font-weight:600}
+.top-nav .i-out{color:var(--ink-3)}
+.top-tools{display:flex;align-items:center;gap:.375rem}
+.tool{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-width:40px;height:40px;padding:0 .65rem;border:0;border-radius:var(--r-1);background:transparent;color:var(--ink-2);font-size:var(--t-small);font-weight:500;transition:color var(--fast),background var(--fast)}
+.tool:hover{color:var(--ink);background:var(--sunken)}
+.tool .i{width:17px;height:17px}
+.tool kbd{color:var(--ink-3)}
+.tool-theme .i{transition:rotate var(--slow) var(--out)}
+[data-theme="dark"] .tool-theme .i{rotate:180deg}
+.tool-lang{font-size:.85rem}
+.top-cta{min-height:40px;padding:.5rem 1rem;font-size:var(--t-small);margin-left:.35rem}
+.tool-menu{display:none;position:relative;width:44px;height:44px;padding:0;color:var(--ink)}
+.tool-menu span{position:absolute;left:12px;right:12px;top:21px;height:1.5px;background:currentColor;transition:transform var(--mid) var(--out)}
+.tool-menu span:first-child{transform:translateY(-4px)}
+.tool-menu span:last-child{transform:translateY(4px)}
+.tool-menu[aria-expanded="true"] span:first-child{transform:rotate(45deg)}
+.tool-menu[aria-expanded="true"] span:last-child{transform:rotate(-45deg)}
+@media(max-width:1099px){.tool-search kbd{display:none}}
+@media(max-width:899px){
+  .top-in{flex-wrap:wrap;height:auto;min-height:var(--bar);gap:0 .5rem}
+  .top-tools{margin-left:auto}
+  .tool{min-width:44px;height:44px}
+  .js .tool-menu{display:inline-flex}
+  .top-nav{order:3;flex-basis:100%;flex-wrap:wrap;margin:0 0 .5rem -.8rem}
+  .js .top-nav{display:none}
+  .js.menu-open{overflow:hidden}
+  .js.menu-open .top{border-color:transparent}
+  .js.menu-open .top-nav{position:fixed;inset:var(--bar) 0 0;z-index:99;display:flex;flex-flow:column nowrap;align-items:stretch;gap:0;margin:0;padding:1rem var(--gutter) 3rem;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+  .js .top-nav a{justify-content:space-between;padding:.95rem 0;border-radius:0;border-bottom:1px solid var(--line);color:var(--ink);font-size:clamp(1.75rem,8vw,2.5rem);font-weight:650;font-stretch:108%;letter-spacing:-.03em;line-height:1.15;transition:opacity var(--mid) var(--out),translate var(--mid) var(--out)}
+  .js .top-nav a[aria-current]{color:var(--orange-text)}
+}
+@media(max-width:899px) and (prefers-reduced-motion:no-preference){@starting-style{.js.menu-open .top-nav a{opacity:0;translate:0 14px}}.top-nav a:nth-child(2){transition-delay:30ms}.top-nav a:nth-child(3){transition-delay:60ms}.top-nav a:nth-child(4){transition-delay:90ms}.top-nav a:nth-child(5){transition-delay:120ms}}
+@media(max-width:519px){.top-cta{display:none}.brand-word{font-size:1.3rem}.tool-lang{padding-inline:.35rem}}
+
+/* Footer */
+.foot{border-top:1px solid var(--line);padding-block:clamp(3.5rem,7vw,6rem) 2rem;font-size:var(--t-small)}
+.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr .8fr;gap:3rem 2rem}
+.foot-brand{display:grid;gap:1.25rem;align-content:start;justify-items:start}
+.foot-brand p{color:var(--ink-2);max-width:19rem}
+.foot-mail{font-weight:600;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:.35em}
+.foot-mail:hover{text-decoration-color:var(--orange)}
+.foot h2{font-size:var(--t-small);font-stretch:100%;letter-spacing:0;line-height:1.4;margin-bottom:.9rem}
+.foot li a{display:inline-flex;align-items:center;gap:.4rem;padding-block:.32rem;color:var(--ink-2)}
+.foot li a:hover{color:var(--ink)}
+.foot-end{display:flex;justify-content:space-between;gap:1rem;margin-top:clamp(3rem,6vw,5rem);padding-top:1.5rem;border-top:1px solid var(--line);color:var(--ink-3)}
+.foot-end a:hover{color:var(--ink)}
+@media(max-width:899px){.foot-top{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}.foot li a{padding-block:.55rem}}
+
+/* Motion. Content is always visible; browsers with scroll-driven animation add a small rise. */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:180ms}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+  .rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  @keyframes rise{from{opacity:.2;transform:translateY(36px)}}
+}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}@view-transition{navigation:none}}

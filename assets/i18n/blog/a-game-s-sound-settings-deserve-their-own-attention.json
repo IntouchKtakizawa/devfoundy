@@ -1,0 +1,23 @@
+{
+ "A Game's Sound Settings Deserve Their Own Attention — The DevFoundy Journal": "ゲームのサウンド設定は、自分の意図を悪化させる — DevFoundy Journal",
+ "The DevFoundy journal / Game design": "DevFoundyジャーナル / ゲームデザイン",
+ "A Game's Sound Settings Deserve Their Own Attention": "ゲームのサウンド設定は、それ自体に注目に値する",
+ "Music, effects, and dialogue don't all need to be controlled by the same slider.": "音楽、効果音、セリフはすべて同じスライダーで制御する必要はありません。",
+ "October 13, 2026": "2026年10月13日",
+ "Sound can contribute a lot to a game. It can give an action some weight, help explain what's happening, or set the mood of a place.": "音はゲームに大きく貢献する要素です。アクションに重みを与えたり、何が起こっているのかを説明したり、場所の雰囲気を演出したりすることができます。",
+ "But I also think being able to adjust it is part of enjoying the experience.": "しかし、それに合わせて調整できることも、その体験を楽しむ一部だと私は思います。",
+ "If a game only gives me one volume control, I'm making one decision about several different things.": "ゲームに音量調節機能が1つしかない場合、私は複数の異なる事柄について1つの決定を下していることになる。",
+ "Maybe I want quieter music while keeping the dialogue clear. Maybe I want to hear the effects without having a menu theme play at the same volume.": "もしかしたら、セリフは聞き取りやすくしつつ、BGMはもっと静かに聴きたいのかもしれません。あるいは、メニュー画面のテーマ曲と同じ音量で再生されずに、効果音だけを聴きたいのかもしれません。",
+ "Those seem like reasonable choices to make separately.": "それらは別々に選択する妥当な選択肢のように思える。",
+ "Let Me Hear What I'm Changing": "私が何を変えようとしているのか聞かせてください",
+ "A slider is more useful when I can understand the result of moving it.": "スライダーは、動かした結果が理解できる場合に、より便利に使える。",
+ "If I'm adjusting dialogue volume while nobody is speaking, I might have to leave the menu, listen, and return several times before finding a setting I like.": "誰も話していない時に会話の音量を調整しようとすると、好みの設定を見つけるまでに、メニューを一度閉じて、聞き直して、また戻るという作業を何度も繰り返さなければならないかもしれません。",
+ "A short sample would make that easier.": "短いサンプルがあれば、もっと分かりやすくなるでしょう。",
+ "I wouldn't want every adjustment to trigger a loud demonstration. But having a clear way to preview the different categories seems thoughtful.": "調整するたびに大きなデモ音が鳴るのは避けたいところですが、さまざまなカテゴリを事前に確認できる明確な方法があるのは、配慮が行き届いていると思います。",
+ "The Opening Matters Too": "オープニングも重要だ",
+ "I'd appreciate being able to reach these settings before a game begins its first scene.": "ゲームの最初のシーンが始まる前にこれらの設定にアクセスできるようになるとありがたいです。",
+ "The same applies to the volume of the menu itself. It's an odd experience if the first thing I need to do is rush through an introduction to find the control that makes it comfortable.": "メニュー自体の音量についても同様です。まず最初に、快適な音量設定を見つけるために、導入部分を急いで読み飛ばさなければならないというのは、なんとも奇妙な体験です。",
+ "These details probably aren't what most people would put at the top of a game's description.": "こうした詳細は、おそらくほとんどの人がゲームの説明文の冒頭に載せるようなものではないだろう。",
+ "Still, they influence how someone settles into the experience.": "それでも、それらは人がその体験にどう馴染むかに影響を与える。",
+ "I like thinking about them because they're a reminder that making something enjoyable also involves letting different people adjust it to suit themselves.": "それらを考えるのが好きなのは、何かを楽しいものにするには、様々な人が自分に合わせて調整できるようにすることも必要だということを思い出させてくれるからだ。"
+}
