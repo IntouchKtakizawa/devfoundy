@@ -104,7 +104,7 @@ export function strings(html) {
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<(script|style|svg|pre|code)\b[\s\S]*?<\/\1>/g, '')
     .replace(/<(\w+)[^>]*\sdata-no-i18n[^>]*>[\s\S]*?<\/\1>/g, '');
-  for (const [, text] of body.matchAll(/\s(?:aria-label|placeholder|alt|title|data-label)="([^"]*)"/g)) if (text.trim()) found.add(clean(text));
+  for (const [, text] of body.matchAll(/\s(?:aria-label|placeholder|alt|title|data-label|data-caption)="([^"]*)"/g)) if (text.trim()) found.add(clean(text));
   for (const text of body.replace(/<[^>]*>/g, '\n\u0000').split('\u0000')) if (text.trim()) found.add(clean(text));
   return [...found];
 }
