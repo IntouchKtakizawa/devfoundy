@@ -1,4 +1,5 @@
 /* The parts every page shares: <head> assets, header and footer. */
+import { existsSync } from 'node:fs';
 import { asset, EMAIL, MARK, out, rootOf } from './lib.mjs';
 import { core } from './products.mjs';
 
@@ -24,7 +25,8 @@ export const SOCIAL = [
 function boot(page) {
   const root = rootOf(page);
   const key = page.replace(/\.html$/, '');
-  return `<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\\/DevFoundy(?:\\/|$)/i.test(l.pathname)){l.replace('${'https://devfoundy.devfoundy.workers.dev/'}'+l.pathname.replace(/^\\/DevFoundy\\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('${root || './'}',l.href).href,page:'${key}'};D.load=()=>D.dict||=Promise.all(['common',${page.startsWith('blog/') ? `'journal',` : ''}D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>`;
+  const hasDictionary = existsSync(new URL(`../../assets/i18n/${key}.json`, import.meta.url));
+  return `<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\\/DevFoundy(?:\\/|$)/i.test(l.pathname)){l.replace('${'https://devfoundy.devfoundy.workers.dev/'}'+l.pathname.replace(/^\\/DevFoundy\\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('${root || './'}',l.href).href,page:'${key}'};D.load=()=>D.dict||=Promise.all(['common',${page.startsWith('blog/') ? `'journal',` : ''}${hasDictionary ? 'D.page' : ''}].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>`;
 }
 
 /* options.css / options.js name files in assets/css and assets/js. */

@@ -130,7 +130,7 @@ a:hover>.i-right{transform:translateX(4px)}
 .brand .mark-spokes{transform-origin:24px 24px;transition:rotate var(--slow) var(--out)}
 .brand:hover .mark-spokes{rotate:90deg}
 .top-nav{display:flex;align-items:center;gap:.25rem;margin-left:auto}
-.top-nav a{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:500;color:var(--ink-2);transition:color var(--fast)}
+.top-nav a{white-space:nowrap;display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-radius:var(--r-1);font-size:var(--t-small);font-weight:500;color:var(--ink-2);transition:color var(--fast)}
 .top-nav a:hover{color:var(--ink)}
 .top-nav a[aria-current]{color:var(--ink);font-weight:600}
 .top-nav .i-out{color:var(--ink-3)}
@@ -150,6 +150,7 @@ a:hover>.i-right{transform:translateX(4px)}
 .tool-menu[aria-expanded="true"] span:first-child{transform:rotate(45deg)}
 .tool-menu[aria-expanded="true"] span:last-child{transform:rotate(-45deg)}
 @media(max-width:1099px){.tool-search kbd{display:none}}
+@media(min-width:900px) and (max-width:1099px){html[lang="ja"] .top-nav{gap:0}html[lang="ja"] .top-nav a{padding-inline:.45rem}html[lang="ja"] .top-tools{gap:0}}
 @media(max-width:899px){
   .top-in{flex-wrap:wrap;height:auto;min-height:var(--bar);gap:0 .5rem}
   .top-tools{margin-left:auto}
@@ -165,6 +166,7 @@ a:hover>.i-right{transform:translateX(4px)}
 }
 @media(max-width:899px) and (prefers-reduced-motion:no-preference){@starting-style{.js.menu-open .top-nav a{opacity:0;translate:0 14px}}.top-nav a:nth-child(2){transition-delay:30ms}.top-nav a:nth-child(3){transition-delay:60ms}.top-nav a:nth-child(4){transition-delay:90ms}.top-nav a:nth-child(5){transition-delay:120ms}}
 @media(max-width:519px){.top-in{flex-wrap:nowrap}.js .top-nav{flex-basis:auto}.top-tools{gap:0}.brand{gap:.5rem}.top-cta{display:none}.brand-word{font-size:1.3rem}.tool-lang{padding-inline:.35rem}}
+@media(max-width:349px){.top-in{padding-inline:8px;gap:0}.tool,.tool-menu{min-width:40px;width:40px;padding-inline:0}}
 
 /* Footer */
 .foot{border-top:1px solid var(--line);padding-block:clamp(3.5rem,7vw,6rem) 2rem;font-size:var(--t-small)}
