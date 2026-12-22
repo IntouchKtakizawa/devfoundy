@@ -2,7 +2,9 @@
   const root = document.documentElement;
   // Resolve dictionaries relative to this script so clones work under any base URL.
   const siteRoot = new URL('../', document.currentScript.src);
-  const pagePath = location.pathname.slice(siteRoot.pathname.length) || 'index.html';
+  // Cloudflare serves /projects.html as /projects, but the dictionaries use file names.
+  let pagePath = location.pathname.slice(siteRoot.pathname.length) || 'index.html';
+  if (!/\.[a-z0-9]+$/i.test(pagePath)) pagePath += '.html';
   const translations = {
     ...(window.devfoundyJournalTranslations || {}),
     ...(window.devfoundyPageTranslations?.[pagePath] || {})

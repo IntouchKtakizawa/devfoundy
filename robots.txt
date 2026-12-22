@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devfoundy.devfoundy.workers.dev/sitemap.xml
