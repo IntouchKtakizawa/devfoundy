@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="Before I read every feature, I want to see what using the thing actually looks like.">
+<title>A Demo Tells Me More Than a Feature List — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="A Demo Tells Me More Than a Feature List">
 <meta property="og:description" content="Before I read every feature, I want to see what using the thing actually looks like.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-10-03">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list">
-<title>A Demo Tells Me More Than a Feature List — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"A Demo Tells Me More Than a Feature List","description":"Before I read every feature, I want to see what using the thing actually looks like.","datePublished":"2026-10-03","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":275,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"A Demo Tells Me More Than a Feature List","item":"https://devfoundy.devfoundy.workers.dev/blog/a-demo-tells-me-more-than-a-feature-list"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/a-demo-tells-me-more-than-a-feature-list'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,25 +55,61 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>A Demo Tells Me More Than a Feature List</h1><p class="dek">Before I read every feature, I want to see what using the thing actually looks like.</p><div class="meta"><span>By Kenta</span><time datetime="2026-10-03">October 3, 2026</time><span>2 min read</span></div></header><div class="article-body"><p>Imagine a project page with twenty features listed at the top.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">A Demo Tells Me More Than a Feature List</h1>
+<p class="lede">Before I read every feature, I want to see what using the thing actually looks like.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-10-03">October 3, 2026</time> <span>2 min read</span></p>
+</header>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol><li><a href="#give-me-one-complete-example">Give Me One Complete Example</a></li><li><a href="#show-the-ordinary-version">Show the Ordinary Version</a></li><li><a href="#something-to-remember-for-my-own-projects">Something to Remember for My Own Projects</a></li></ol></nav></div>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#give-me-one-complete-example">Give Me One Complete Example</a></li><li><a href="#show-the-ordinary-version">Show the Ordinary Version</a></li><li><a href="#something-to-remember-for-my-own-projects">Something to Remember for My Own Projects</a></li></ol></nav></details>
+<!-- journal:title:end -->
+<div class="article-body prose"><p>Imagine a project page with twenty features listed at the top.</p>
 <p>It supports this. It integrates with that. It has a dashboard, customisation, and several things described as powerful.</p>
 <p>I might understand every individual word and still have no idea what I&#x27;m supposed to do with the product.</p>
 <p>That&#x27;s why I like a clear demonstration.</p>
-<h2>Give Me One Complete Example</h2>
+<h2 id="give-me-one-complete-example">Give Me One Complete Example</h2>
 <p>A useful demo doesn&#x27;t have to show everything.</p>
 <p>If it&#x27;s a creative tool, let me see someone start with an idea and produce something they can keep. If it&#x27;s a small utility, show the input and the result.</p>
 <p>Even a few screenshots can explain that journey if they&#x27;re chosen carefully.</p>
 <p>I want to understand the difference the tool makes. Once I can see that, the individual features have some context.</p>
-<h2>Show the Ordinary Version</h2>
+<h2 id="show-the-ordinary-version">Show the Ordinary Version</h2>
 <p>There&#x27;s something reassuring about seeing an example that feels achievable.</p>
 <p>A completely polished result can be impressive, but it might also leave me wondering how much work happened outside the demonstration.</p>
 <p>What was entered? What was changed? Which parts were already prepared?</p>
 <p>I don&#x27;t need a recording of every second. I just want a fair idea of what the experience involves.</p>
-<h2>Something to Remember for My Own Projects</h2>
+<h2 id="something-to-remember-for-my-own-projects">Something to Remember for My Own Projects</h2>
 <p>When you&#x27;re familiar with something you&#x27;ve built, it&#x27;s easy to assume the purpose is obvious.</p>
 <p>You know what every section does. You know why the options are there. A visitor has none of that background.</p>
 <p>So when I explain a project, I want to start with an example someone can follow.</p>
-<p>The feature list can still be there. But I&#x27;d rather give people something concrete to picture before asking them to read it.</p></div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Projects</span> <span>October 11, 2026</span></p><h3><a href="why-i-want-to-try-a-tool-before-making-an-account.html">Why I Want to Try a Tool Before Making an Account</a></h3><p>If a tool can show me what it does before asking me to sign up, I appreciate the chance to explore.</p></li><li><p class="post-label"><span>Development</span> <span>October 6, 2026</span></p><h3><a href="the-first-screen-of-an-empty-app.html">The First Screen of an Empty App</a></h3><p>An app without any projects yet still needs to feel like somewhere you can begin.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="what-i-wish-a-free-programming-course-included.html"><span class="post-label">Previous post</span> <span>What I Wish a Free Programming Course Included</span></a><a class="post-following" rel="next" href="naming-things-is-part-of-designing-them.html"><span class="post-label">Next post</span> <span>Naming Things Is Part of Designing Them</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>The feature list can still be there. But I&#x27;d rather give people something concrete to picture before asking them to read it.</p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="why-i-want-to-try-a-tool-before-making-an-account.html">Why I Want to Try a Tool Before Making an Account</a></h3><p>If a tool can show me what it does before asking me to sign up, I appreciate the chance to explore.</p><p class="meta"><span>Projects</span> <time datetime="2026-10-11">October 11, 2026</time></p></li>
+<li><h3><a href="the-first-screen-of-an-empty-app.html">The First Screen of an Empty App</a></h3><p>An app without any projects yet still needs to feel like somewhere you can begin.</p><p class="meta"><span>Development</span> <time datetime="2026-10-06">October 6, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="what-i-wish-a-free-programming-course-included.html"><span>Previous post</span> <strong>What I Wish a Free Programming Course Included</strong></a>
+<a class="post-following" rel="next" href="naming-things-is-part-of-designing-them.html"><span>Next post</span> <strong>Naming Things Is Part of Designing Them</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -82,4 +128,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

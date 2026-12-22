@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="Knowing that something failed is useful. Understanding what I can do about it is better.">
+<title>An Error Message Should Give Me a Next Step — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="An Error Message Should Give Me a Next Step">
 <meta property="og:description" content="Knowing that something failed is useful. Understanding what I can do about it is better.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-10-05">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step">
-<title>An Error Message Should Give Me a Next Step — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"An Error Message Should Give Me a Next Step","description":"Knowing that something failed is useful. Understanding what I can do about it is better.","datePublished":"2026-10-05","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":277,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"An Error Message Should Give Me a Next Step","item":"https://devfoundy.devfoundy.workers.dev/blog/an-error-message-should-give-me-a-next-step"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/an-error-message-should-give-me-a-next-step'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,25 +55,61 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>An Error Message Should Give Me a Next Step</h1><p class="dek">Knowing that something failed is useful. Understanding what I can do about it is better.</p><div class="meta"><span>By Kenta</span><time datetime="2026-10-05">October 5, 2026</time><span>2 min read</span></div></header><div class="article-body"><p>“Something went wrong.”</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">An Error Message Should Give Me a Next Step</h1>
+<p class="lede">Knowing that something failed is useful. Understanding what I can do about it is better.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-10-05">October 5, 2026</time> <span>2 min read</span></p>
+</header>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol><li><a href="#explain-the-part-that-matters">Explain the Part That Matters</a></li><li><a href="#please-tell-me-what-happened-to-my-work">Please Tell Me What Happened to My Work</a></li><li><a href="#frustration-doesnt-need-extra-frustration">Frustration Doesn&#x27;t Need Extra Frustration</a></li></ol></nav></div>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#explain-the-part-that-matters">Explain the Part That Matters</a></li><li><a href="#please-tell-me-what-happened-to-my-work">Please Tell Me What Happened to My Work</a></li><li><a href="#frustration-doesnt-need-extra-frustration">Frustration Doesn&#x27;t Need Extra Frustration</a></li></ol></nav></details>
+<!-- journal:title:end -->
+<div class="article-body prose"><p>“Something went wrong.”</p>
 <p>I understand what that sentence means. I just don&#x27;t know what I&#x27;m supposed to do with the information.</p>
 <p>Should I try again? Change something? Wait? Did the thing I was working on disappear?</p>
 <p>An error message can leave someone with more questions than they had before.</p>
-<h2>Explain the Part That Matters</h2>
+<h2 id="explain-the-part-that-matters">Explain the Part That Matters</h2>
 <p>I don&#x27;t expect an application to explain its entire internal problem to me.</p>
 <p>If a file is too large, tell me the size limit. If a field needs a particular format, show an example. If a connection failed, say whether it&#x27;s reasonable to retry.</p>
 <p>Those details help me make a decision.</p>
 <p>A long technical message might contain more information, but that doesn&#x27;t necessarily make it more useful to the person trying to finish a task.</p>
-<h2>Please Tell Me What Happened to My Work</h2>
+<h2 id="please-tell-me-what-happened-to-my-work">Please Tell Me What Happened to My Work</h2>
 <p>The question I&#x27;d usually care about most is whether my work is still there.</p>
 <p>If an upload failed, is the original file safe? If a save didn&#x27;t finish, can I keep the page open and try again?</p>
 <p>I&#x27;d like the interface to explain what it actually knows, without making promises it can&#x27;t support.</p>
 <p>Even a simple message saying that a draft is still on the screen can make the situation less confusing.</p>
-<h2>Frustration Doesn&#x27;t Need Extra Frustration</h2>
+<h2 id="frustration-doesnt-need-extra-frustration">Frustration Doesn&#x27;t Need Extra Frustration</h2>
 <p>I don&#x27;t particularly want a joke when something important has failed.</p>
 <p>A friendly tone is fine. But clarity would matter more to me in that moment.</p>
 <p>This is one of those parts of software that might not seem exciting while you&#x27;re designing the successful version of a task.</p>
-<p>But when the successful version doesn&#x27;t happen, the explanation becomes part of the experience too.</p></div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Development</span> <span>October 24, 2026</span></p><h3><a href="describe-the-bug-before-trying-to-fix-it.html">Describe the Bug Before Trying to Fix It</a></h3><p>“It doesn&#x27;t work” is a starting reaction. A more specific description gives me something I can investigate.</p></li><li><p class="post-label"><span>Development</span> <span>October 6, 2026</span></p><h3><a href="the-first-screen-of-an-empty-app.html">The First Screen of an Empty App</a></h3><p>An app without any projects yet still needs to feel like somewhere you can begin.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="naming-things-is-part-of-designing-them.html"><span class="post-label">Previous post</span> <span>Naming Things Is Part of Designing Them</span></a><a class="post-following" rel="next" href="the-first-screen-of-an-empty-app.html"><span class="post-label">Next post</span> <span>The First Screen of an Empty App</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>But when the successful version doesn&#x27;t happen, the explanation becomes part of the experience too.</p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="describe-the-bug-before-trying-to-fix-it.html">Describe the Bug Before Trying to Fix It</a></h3><p>“It doesn't work” is a starting reaction. A more specific description gives me something I can investigate.</p><p class="meta"><span>Development</span> <time datetime="2026-10-24">October 24, 2026</time></p></li>
+<li><h3><a href="the-first-screen-of-an-empty-app.html">The First Screen of an Empty App</a></h3><p>An app without any projects yet still needs to feel like somewhere you can begin.</p><p class="meta"><span>Development</span> <time datetime="2026-10-06">October 6, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="naming-things-is-part-of-designing-them.html"><span>Previous post</span> <strong>Naming Things Is Part of Designing Them</strong></a>
+<a class="post-following" rel="next" href="the-first-screen-of-an-empty-app.html"><span>Next post</span> <strong>The First Screen of an Empty App</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -82,4 +128,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

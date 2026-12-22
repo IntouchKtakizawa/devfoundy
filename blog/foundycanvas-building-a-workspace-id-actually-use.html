@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="A visual workspace for brainstorming, mind mapping, and planning projects, designed around how I actually work.">
+<title>FoundyCanvas: Building a Workspace I'd Actually Use — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="FoundyCanvas: Building a Workspace I'd Actually Use">
 <meta property="og:description" content="A visual workspace for brainstorming, mind mapping, and planning projects, designed around how I actually work.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-11-30">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use">
-<title>FoundyCanvas: Building a Workspace I'd Actually Use — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Projects">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"FoundyCanvas: Building a Workspace I'd Actually Use","description":"A visual workspace for brainstorming, mind mapping, and planning projects, designed around how I actually work.","datePublished":"2026-11-30","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Projects","wordCount":534,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"FoundyCanvas: Building a Workspace I'd Actually Use","item":"https://devfoundy.devfoundy.workers.dev/blog/foundycanvas-building-a-workspace-id-actually-use"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/foundycanvas-building-a-workspace-id-actually-use'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,13 +55,26 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><h1>FoundyCanvas: Building a Workspace I'd Actually Use</h1><div class="meta"><time datetime="2026-11-30">November 30, 2026</time><span>·</span><span>DevFoundy Development Journal</span></div></header><div class="article-body"><p>I've recently started developing a new application under DevFoundy called <strong>FoundyCanvas</strong>, a digital workspace designed for brainstorming, mind mapping, project planning, and organizing ideas.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">FoundyCanvas: Building a Workspace I'd Actually Use</h1>
+<p class="meta"><a href="../journal.html?category=Projects#archive">Projects</a> <time datetime="2026-11-30">November 30, 2026</time> <span>3 min read</span></p>
+</header>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol lang="en"><li><a href="#from-ideas-to-an-organized-workspace">From Ideas to an Organized Workspace</a></li><li><a href="#why-id-rather-use-foundycanvas-than-miro">Why I'd Rather Use FoundyCanvas Than Miro</a></li><li><a href="#moving-beyond-a-local-application">Moving Beyond a Local Application</a></li><li><a href="#building-something-i-actually-need">Building Something I Actually Need</a></li><li><a href="#whats-next">What's Next?</a></li></ol></nav></div>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol lang="en"><li><a href="#from-ideas-to-an-organized-workspace">From Ideas to an Organized Workspace</a></li><li><a href="#why-id-rather-use-foundycanvas-than-miro">Why I'd Rather Use FoundyCanvas Than Miro</a></li><li><a href="#moving-beyond-a-local-application">Moving Beyond a Local Application</a></li><li><a href="#building-something-i-actually-need">Building Something I Actually Need</a></li><li><a href="#whats-next">What's Next?</a></li></ol></nav></details>
+<p class="post-language" lang="ja" data-no-i18n>この記事の本文は英語のみです。</p>
+<!-- journal:title:end -->
+<div class="article-body prose" lang="en"><p>I've recently started developing a new application under DevFoundy called <strong>FoundyCanvas</strong>, a digital workspace designed for brainstorming, mind mapping, project planning, and organizing ideas.</p>
 <p>Unlike some of my previous projects, FoundyCanvas is something I can genuinely see myself using regularly.</p>
-<h2>From Ideas to an Organized Workspace</h2>
+<h2 id="from-ideas-to-an-organized-workspace">From Ideas to an Organized Workspace</h2>
 <p>As someone who constantly works on software projects, game development, research, and other creative initiatives, I often find myself having too many ideas scattered across different platforms.</p>
 <p>FoundyCanvas aims to bring these ideas together into a single, flexible visual workspace.</p>
 <p>Rather than relying exclusively on traditional documents or task lists, I want to be able to visually connect ideas, organize development plans, explore concepts, and understand how different parts of a project relate to one another.</p>
-<h2>Why I'd Rather Use FoundyCanvas Than Miro</h2>
+<h2 id="why-id-rather-use-foundycanvas-than-miro">Why I'd Rather Use FoundyCanvas Than Miro</h2>
 <p>Miro is an incredibly capable platform with an extensive collection of collaboration and planning tools. However, having more features doesn't necessarily mean having a better experience for every individual.</p>
 <p>Personally, I prefer a workspace that is designed around how I think and work.</p>
 <p>With FoundyCanvas, I have the freedom to decide how the interface behaves, which features are necessary, and how information should be presented. I don't have to adapt my workflow to an existing product. Instead, I can adapt the product to my workflow.</p>
@@ -65,7 +88,7 @@
 <li>Features driven by actual user needs.</li>
 </ul>
 <p>I'm not trying to claim that FoundyCanvas is already better than Miro. Miro is a mature product backed by years of development. However, FoundyCanvas has the potential to become a better fit for my personal workflow.</p>
-<h2>Moving Beyond a Local Application</h2>
+<h2 id="moving-beyond-a-local-application">Moving Beyond a Local Application</h2>
 <p>I'm also considering expanding FoundyCanvas into a cloud-connected platform.</p>
 <p>Some of my future plans include:</p>
 <ul>
@@ -78,17 +101,45 @@
 </ul>
 <p>The idea of being able to open a canvas, invite friends or collaborators, and collectively develop ideas is something I'm particularly excited about.</p>
 <p>I want to explore affordable cloud infrastructure that would allow FoundyCanvas to remain accessible while supporting these capabilities.</p>
-<h2>Building Something I Actually Need</h2>
+<h2 id="building-something-i-actually-need">Building Something I Actually Need</h2>
 <p>One of the most rewarding aspects of software development is being able to solve your own problems.</p>
 <p>FoundyCanvas isn't simply another project to add to my portfolio. It's a tool that could become part of my everyday workflow, whether I'm planning Frontlines, designing future DevFoundy applications, organizing research, or brainstorming entirely new projects.</p>
 <p>Being both the developer and an active user also means that I can continuously identify problems, experiment with improvements, and refine the experience through real usage.</p>
-<h2>What's Next?</h2>
+<h2 id="whats-next">What's Next?</h2>
 <p>FoundyCanvas is still in its early stages, and there is plenty of room for experimentation.</p>
 <p>Rather than attempting to compete directly with established platforms, my current priority is to create something useful, enjoyable, and genuinely practical.</p>
 <p>If it eventually becomes useful to other people as well, that would make the project even more rewarding.</p>
 <div class="closing"><p>Sometimes, the best reason to build software isn't because the world needs another application.</p>
 <p>It's because you want a better way to do something yourself.</p>
-<p>— <strong>DevFoundy</strong></p></div></div><!-- journal:next:start --><div class="post-next"><section class="post-try" aria-labelledby="post-try-title"><div><p class="post-label">Try it</p><h2 id="post-try-title">FoundyCanvas</h2><p>A free visual workspace for ideas, mind maps and project plans.</p></div><a class="post-try-link" href="https://foundycanvas.is-a-fullstack.dev/app/"><span>Open FoundyCanvas</span> <span aria-hidden="true">↗</span></a></section><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Projects</span> <span>November 13, 2026</span></p><h3><a href="a-mind-full-of-ideas-but-never-enough-time.html">A Mind Full of Ideas, but Never Enough Time</a></h3><p>On capturing personal concepts, building beyond my current skills, refining ideas with AI, and why having more ideas than time is still a blessing.</p></li><li><p class="post-label"><span>Projects</span> <span>November 2, 2026</span></p><h3><a href="build-a-smaller-first-version.html">Your First Version Probably Needs Less</a></h3><p>A practical way to narrow an idea, finish its main task, and decide which features can wait.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="beyond-personal-projects-building-something-bigger.html"><span class="post-label">Previous post</span> <span>Beyond Personal Projects: Building Something Bigger</span></a><a class="post-following" rel="next" href="beyond-development-learning-the-business-of-making-games.html"><span class="post-label">Next post</span> <span>Beyond Development: Learning the Business of Making Games</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>— <strong>DevFoundy</strong></p></div></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-try" aria-labelledby="post-try-title">
+<div class="post-try-art shot"><img src="../assets/shots/foundycanvas-1-720.webp" srcset="../assets/shots/foundycanvas-1-720.webp 720w, ../assets/shots/foundycanvas-1.webp 1440w" sizes="(max-width: 899px) calc(100vw - 2.5rem), 34rem" width="1440" height="900" alt="" loading="lazy" decoding="async"></div>
+<div class="post-try-text"><h2 id="post-try-title">FoundyCanvas</h2><p>A free, open-source visual workspace for ideas, mind maps and project plans.</p>
+<p class="post-try-links"><a class="btn" href="https://foundycanvas.is-a-fullstack.dev/app/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="../products/foundycanvas.html">See the product page <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></p></div>
+</section>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="a-mind-full-of-ideas-but-never-enough-time.html">A Mind Full of Ideas, but Never Enough Time</a></h3><p>On capturing personal concepts, building beyond my current skills, refining ideas with AI, and why having more ideas than time is still a blessing.</p><p class="meta"><span>Projects</span> <time datetime="2026-11-13">November 13, 2026</time></p></li>
+<li><h3><a href="build-a-smaller-first-version.html">Your First Version Probably Needs Less</a></h3><p>A practical way to narrow an idea, finish its main task, and decide which features can wait.</p><p class="meta"><span>Projects</span> <time datetime="2026-11-02">November 2, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="beyond-personal-projects-building-something-bigger.html"><span>Previous post</span> <strong>Beyond Personal Projects: Building Something Bigger</strong></a>
+<a class="post-following" rel="next" href="beyond-development-learning-the-business-of-making-games.html"><span>Next post</span> <strong>Beyond Development: Learning the Business of Making Games</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -107,4 +158,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

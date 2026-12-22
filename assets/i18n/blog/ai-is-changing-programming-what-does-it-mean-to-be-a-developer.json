@@ -1,12 +1,5 @@
 {
  "AI Is Changing Programming, But What Does It Really Mean to Be a Developer? — The DevFoundy Journal": "AIはプログラミングを変えていますが、それは本当に開発者であることを意味していますか? — DevFoundyジャーナル",
- "The DevFoundy journal / Building with AI": "DevFoundyジャーナル / AIを活用した建築",
- "AI Is Changing Programming, But What Does It Really Mean to Be a Developer?": "AIはプログラミングを変えつつあるが、開発者であるとは一体どういうことなのだろうか？",
- "My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.": "AIを活用した開発に関する私の見解、コードを理解することが依然として重要な理由、そして私たちが構築するソフトウェアに責任を持つとはどういうことか。",
- "By Kenta | Founder of DevFoundry": "Kenta | DevFoundy創設者",
- "·": "・",
- "November 6, 2026": "2026年11月6日",
- "10 min read": "10分で読める",
  "Introduction: Programming Is Changing": "はじめに：プログラミングは変化している",
  "Artificial intelligence has changed the way we approach programming, and I believe we're only at the beginning of that transformation.": "人工知能はプログラミングへの取り組み方を変えましたが、私はその変革はまだ始まったばかりだと考えています。",
  "A few years ago, developing software usually meant spending hours writing code, debugging errors, and figuring out how to turn an idea into something functional. Today, AI can generate entire sections of code in seconds, explain complicated functions, and help people build applications that might previously have taken them months to develop.": "数年前までは、ソフトウェア開発といえば、何時間もかけてコードを書いたり、エラーをデバッグしたり、アイデアを機能的なものにする方法を考え出したりすることを意味していました。しかし今日では、AIはコード全体を数秒で生成したり、複雑な関数を説明したり、以前なら開発に何ヶ月もかかっていたようなアプリケーションの構築を支援したりすることができます。",
@@ -130,9 +123,5 @@
  "It's about having an idea, understanding the problem, making thoughtful decisions, and turning that idea into something genuinely useful.": "それは、アイデアを思いつき、問題を理解し、思慮深い決断を下し、そのアイデアを真に役立つものに変えることなのです。",
  "And regardless of how advanced AI becomes, I believe those qualities will continue to matter.": "そして、AIがどれほど高度化しようとも、これらの資質は今後も重要であり続けると私は信じています。",
  "Written by Kenta, Founder of DevFoundry.": "DevFoundyの創設者であるケンタが執筆しました。",
- "DevFoundry explores software development, web design, AI-assisted engineering, and the process of turning ideas into real digital products.": "DevFoundyは、ソフトウェア開発、ウェブデザイン、AIを活用したエンジニアリング、そしてアイデアを実際のデジタル製品へと変えるプロセスを探求します。",
- "By Kenta | Founder of DevFoundy": "Kenta | DevFoundy創設者",
- "For example, when designing software such as StageWrite Studio or working on DevFoundy, I believe it's better to develop a clear concept before asking AI to implement it.": "例えば、StageWrite Studioのようなソフトウェアを設計したり、DevFoundyの開発に取り組んだりする際には、AIに実装を依頼する前に、明確なコンセプトを開発する方が良いと私は考えています。",
- "Written by Kenta, Founder of DevFoundy.": "DevFoundyの創設者であるケンタが執筆しました。",
- "DevFoundy explores software development, web design, AI-assisted engineering, and the process of turning ideas into real digital products.": "DevFoundyは、ソフトウェア開発、ウェブデザイン、AIを活用したエンジニアリング、そしてアイデアを実際のデジタル製品へと変えるプロセスを探求します。"
+ "DevFoundry explores software development, web design, AI-assisted engineering, and the process of turning ideas into real digital products.": "DevFoundyは、ソフトウェア開発、ウェブデザイン、AIを活用したエンジニアリング、そしてアイデアを実際のデジタル製品へと変えるプロセスを探求します。"
 }

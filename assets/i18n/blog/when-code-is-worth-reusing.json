@@ -1,11 +1,6 @@
 {
  "When Is Code Actually Worth Reusing? — The DevFoundy Journal": "コードを実際に再利用する価値はありますか? — DevFoundyジャーナル",
- "The DevFoundy journal / Developer resources": "DevFoundyジャーナル / 開発者向けリソース",
- "When Is Code Actually Worth Reusing?": "コードを再利用する価値は、一体いつ生まれるのか？",
  "A component earns its place when it makes the next project easier to understand and build.": "次のプロジェクトが理解し、構築しやすくなると、コンポーネントがその場を獲得します。",
- "·": "・",
- "November 2, 2026": "2026年11月2日",
- "3 min read": "3分で読めます",
  "You copy a component into a new project. Then you discover it needs a particular theme, three helper files, a different folder structure, and a set of styles you didn’t know existed.": "コンポーネントを新しいプロジェクトにコピーします。 その後、特定のテーマ、3つのヘルパーファイル、異なるフォルダ構造、およびあなたが存在しなかったスタイルのセットが必要であることを発見します。",
  "By the time you’ve untangled it, writing a simpler version yourself starts to look appealing.": "あなたがそれを解明した時、よりシンプルなバージョンを書いて、あなた自身が魅力的に見え始めます。",
  "That’s the standard I want to keep in mind for DevFoundy’s developer resources. Having code available is a starting point. Making it worth using takes more care.": "それは私がDevFoundyの開発者リソースを念頭に置いたい標準です。 利用できるコードを持つことは開始ポイントです。 使いやすさを増大させる。",

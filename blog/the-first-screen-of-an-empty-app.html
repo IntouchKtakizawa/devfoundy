@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="An app without any projects yet still needs to feel like somewhere you can begin.">
+<title>The First Screen of an Empty App — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="The First Screen of an Empty App">
 <meta property="og:description" content="An app without any projects yet still needs to feel like somewhere you can begin.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-10-06">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app">
-<title>The First Screen of an Empty App — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"The First Screen of an Empty App","description":"An app without any projects yet still needs to feel like somewhere you can begin.","datePublished":"2026-10-06","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":274,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"The First Screen of an Empty App","item":"https://devfoundy.devfoundy.workers.dev/blog/the-first-screen-of-an-empty-app"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/the-first-screen-of-an-empty-app'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,25 +55,61 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>The First Screen of an Empty App</h1><p class="dek">An app without any projects yet still needs to feel like somewhere you can begin.</p><div class="meta"><span>By Kenta</span><time datetime="2026-10-06">October 6, 2026</time><span>2 min read</span></div></header><div class="article-body"><p>An empty application is an interesting design problem.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">The First Screen of an Empty App</h1>
+<p class="lede">An app without any projects yet still needs to feel like somewhere you can begin.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-10-06">October 6, 2026</time> <span>2 min read</span></p>
+</header>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol><li><a href="#empty-doesnt-mean-unfinished">Empty Doesn&#x27;t Mean Unfinished</a></li><li><a href="#an-example-can-help-if-its-clearly-an-example">An Example Can Help, If It&#x27;s Clearly an Example</a></li><li><a href="#the-beginning-deserves-attention">The Beginning Deserves Attention</a></li></ol></nav></div>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#empty-doesnt-mean-unfinished">Empty Doesn&#x27;t Mean Unfinished</a></li><li><a href="#an-example-can-help-if-its-clearly-an-example">An Example Can Help, If It&#x27;s Clearly an Example</a></li><li><a href="#the-beginning-deserves-attention">The Beginning Deserves Attention</a></li></ol></nav></details>
+<!-- journal:title:end -->
+<div class="article-body prose"><p>An empty application is an interesting design problem.</p>
 <p>There aren&#x27;t any projects to display. There isn&#x27;t a history to browse. The things that normally make the page feel useful don&#x27;t exist yet.</p>
 <p>But for someone opening the app for the first time, that isn&#x27;t an unusual situation. It&#x27;s the starting point.</p>
-<h2>Empty Doesn&#x27;t Mean Unfinished</h2>
+<h2 id="empty-doesnt-mean-unfinished">Empty Doesn&#x27;t Mean Unfinished</h2>
 <p>I think a blank screen can accidentally make a working feature look broken.</p>
 <p>If I&#x27;m looking at a completely empty area, I might wonder whether something is loading or whether I&#x27;ve opened the wrong page.</p>
 <p>A short explanation would help.</p>
 <p>“You haven&#x27;t created a project yet” tells me what&#x27;s happening. A clear action underneath tells me where to begin.</p>
 <p>That already feels much more welcoming than a large empty box.</p>
-<h2>An Example Can Help, If It&#x27;s Clearly an Example</h2>
+<h2 id="an-example-can-help-if-its-clearly-an-example">An Example Can Help, If It&#x27;s Clearly an Example</h2>
 <p>Sometimes it&#x27;s difficult to understand what belongs in a space until you see something there.</p>
 <p>A sample project or preview could make the purpose easier to understand. But I&#x27;d want it labelled clearly, so I don&#x27;t mistake it for something I created.</p>
 <p>I would also want an easy way to dismiss it.</p>
 <p>An example should help me start my own work. It shouldn&#x27;t become another thing I need to clean up first.</p>
-<h2>The Beginning Deserves Attention</h2>
+<h2 id="the-beginning-deserves-attention">The Beginning Deserves Attention</h2>
 <p>It&#x27;s tempting to design a page around the version where everything is already filled in.</p>
 <p>That version usually looks more impressive. It also gives you more material to arrange.</p>
 <p>But I want to remember the person who hasn&#x27;t done anything yet.</p>
-<p>They need enough context to take the first step. If the empty state provides that, it has a real job of its own.</p></div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Development</span> <span>October 5, 2026</span></p><h3><a href="an-error-message-should-give-me-a-next-step.html">An Error Message Should Give Me a Next Step</a></h3><p>Knowing that something failed is useful. Understanding what I can do about it is better.</p></li><li><p class="post-label"><span>Games</span> <span>October 17, 2026</span></p><h3><a href="sometimes-the-menu-is-the-hardest-part-of-starting-a-game.html">Sometimes the Menu Is the Hardest Part of Starting a Game</a></h3><p>Before the first level, there&#x27;s another experience: working out how to get into it.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="an-error-message-should-give-me-a-next-step.html"><span class="post-label">Previous post</span> <span>An Error Message Should Give Me a Next Step</span></a><a class="post-following" rel="next" href="i-want-my-work-to-be-able-to-leave-an-app.html"><span class="post-label">Next post</span> <span>I Want My Work to Be Able to Leave an App</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>They need enough context to take the first step. If the empty state provides that, it has a real job of its own.</p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="an-error-message-should-give-me-a-next-step.html">An Error Message Should Give Me a Next Step</a></h3><p>Knowing that something failed is useful. Understanding what I can do about it is better.</p><p class="meta"><span>Development</span> <time datetime="2026-10-05">October 5, 2026</time></p></li>
+<li><h3><a href="sometimes-the-menu-is-the-hardest-part-of-starting-a-game.html">Sometimes the Menu Is the Hardest Part of Starting a Game</a></h3><p>Before the first level, there's another experience: working out how to get into it.</p><p class="meta"><span>Games</span> <time datetime="2026-10-17">October 17, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="an-error-message-should-give-me-a-next-step.html"><span>Previous post</span> <strong>An Error Message Should Give Me a Next Step</strong></a>
+<a class="post-following" rel="next" href="i-want-my-work-to-be-able-to-leave-an-app.html"><span>Next post</span> <strong>I Want My Work to Be Able to Leave an App</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -82,4 +128,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

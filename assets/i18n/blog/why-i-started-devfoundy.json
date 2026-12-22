@@ -1,11 +1,6 @@
 {
  "Why I Started DevFoundy — The DevFoundy Journal": "DevFoundyを始める理由 — DevFoundy Journal",
- "The DevFoundy journal / Building in public": "DevFoundy ジャーナル / 公共のビル",
- "Stop Rebuilding the Same Stuff: Why I Started DevFoundy": "同じものを何度も作り直すのはやめよう：私がDevFoundyを始めた理由",
  "Less time on the same foundations. More time building the part that made you start the project.": "同じ基礎のより少ない時間。 プロジェクトを立ち上げた部品を建設する時間が増えます。",
- "·": "・",
- "November 1, 2026": "2026年11月1日",
- "4 min read": "4 分読み",
  "You start a new project. You’re excited about the idea. Then you spend the next few hours building the same things you’ve already built before.": "新規プロジェクトを始める アイデアを思い浮かべる。 それからあなたは、あなたが既に構築したのと同じものを構築する次の数時間滞在します。",
  "The familiar setup work": "身近なセットアップ作業",
  "Authentication": "認証",
@@ -55,5 +50,6 @@
  "Nice. I don’t have to build this again.": "ニース。 再びビルドする必要はありません。",
  "That’s the goal.": "それは目標です。",
  "Welcome to DevFoundy.": "DevFoundyへようこそ。",
- "Now let’s build something.": "何かをビルドしてみましょう。"
+ "Now let’s build something.": "何かをビルドしてみましょう。",
+ "Why I started DevFoundy: useful components, templates, tools, and honest notes on building software without rebuilding the same foundations.": "DevFoundyを始めた理由。同じ土台を何度も作り直さずにソフトウェアを作るための、役立つコンポーネント、テンプレート、ツール、そして率直なメモについて。"
 }

@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- journal:head:start -->
 <meta name="description" content="My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.">
+<title>AI Is Changing Programming, But What Does It Really Mean to Be a Developer? — The DevFoundy Journal</title>
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
 <meta property="og:title" content="AI Is Changing Programming, But What Does It Really Mean to Be a Developer?">
 <meta property="og:description" content="My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.">
-<meta property="og:type" content="article">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
 <meta property="article:published_time" content="2026-11-06">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer">
-<title>AI Is Changing Programming, But What Does It Really Mean to Be a Developer? — The DevFoundy Journal</title>
-
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"AI Is Changing Programming, But What Does It Really Mean to Be a Developer?","description":"My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.","datePublished":"2026-11-06","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":2000,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"AI Is Changing Programming, But What Does It Really Mean to Be a Developer?","item":"https://devfoundy.devfoundy.workers.dev/blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/ai-is-changing-programming-what-does-it-mean-to-be-a-developer'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,15 +55,28 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>AI Is Changing Programming, But What Does It Really Mean to Be a Developer?</h1><p class="dek">My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.</p><div class="meta"><span>By Kenta | Founder of DevFoundry</span><span aria-hidden="true">·</span><time datetime="2026-11-06">November 6, 2026</time><span aria-hidden="true">·</span><span>10 min read</span></div></header><div class="article-body">
-<h2>Introduction: Programming Is Changing</h2>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">AI Is Changing Programming, But What Does It Really Mean to Be a Developer?</h1>
+<p class="lede">My perspective on AI-assisted development, why understanding code still matters, and what it means to take responsibility for the software we build.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-11-06">November 6, 2026</time> <span>10 min read</span></p>
+</header>
+<div class="toc-rail"><nav class="toc" aria-label="On this page" data-toc><p>On this page</p><ol><li><a href="#introduction-programming-is-changing">Introduction: Programming Is Changing</a></li><li><a href="#ai-is-changing-programming-not-eliminating-programmers">1. AI Is Changing Programming, Not Eliminating Programmers</a></li><li><a href="#what-actually-makes-someone-a-developer">2. What Actually Makes Someone a Developer?</a></li><li><a href="#understanding-code-is-still-crucial">3. Understanding Code Is Still Crucial</a></li><li><a href="#why-human-design-decisions-still-matter">4. Why Human Design Decisions Still Matter</a></li><li><a href="#does-it-matter-whether-a-human-or-ai-wrote-the-code">5. Does It Matter Whether a Human or AI Wrote the Code?</a></li><li><a href="#who-deserves-credit-for-ai-generated-software">6. Who Deserves Credit for AI-Generated Software?</a></li><li><a href="#should-beginners-still-learn-traditional-programming">7. Should Beginners Still Learn Traditional Programming?</a></li><li><a href="#what-will-programming-look-like-in-ten-years">8. What Will Programming Look Like in Ten Years?</a></li><li><a href="#final-thoughts-being-a-developer-is-about-more-than-writing-code">Final Thoughts: Being a Developer Is About More Than Writing Code</a></li></ol></nav></div>
+<details class="toc-fold"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#introduction-programming-is-changing">Introduction: Programming Is Changing</a></li><li><a href="#ai-is-changing-programming-not-eliminating-programmers">1. AI Is Changing Programming, Not Eliminating Programmers</a></li><li><a href="#what-actually-makes-someone-a-developer">2. What Actually Makes Someone a Developer?</a></li><li><a href="#understanding-code-is-still-crucial">3. Understanding Code Is Still Crucial</a></li><li><a href="#why-human-design-decisions-still-matter">4. Why Human Design Decisions Still Matter</a></li><li><a href="#does-it-matter-whether-a-human-or-ai-wrote-the-code">5. Does It Matter Whether a Human or AI Wrote the Code?</a></li><li><a href="#who-deserves-credit-for-ai-generated-software">6. Who Deserves Credit for AI-Generated Software?</a></li><li><a href="#should-beginners-still-learn-traditional-programming">7. Should Beginners Still Learn Traditional Programming?</a></li><li><a href="#what-will-programming-look-like-in-ten-years">8. What Will Programming Look Like in Ten Years?</a></li><li><a href="#final-thoughts-being-a-developer-is-about-more-than-writing-code">Final Thoughts: Being a Developer Is About More Than Writing Code</a></li></ol></nav></details>
+<!-- journal:title:end -->
+<div class="article-body prose">
+<h2 id="introduction-programming-is-changing">Introduction: Programming Is Changing</h2>
 <p>Artificial intelligence has changed the way we approach programming, and I believe we're only at the beginning of that transformation.</p>
 <p>A few years ago, developing software usually meant spending hours writing code, debugging errors, and figuring out how to turn an idea into something functional. Today, AI can generate entire sections of code in seconds, explain complicated functions, and help people build applications that might previously have taken them months to develop.</p>
 <p>In my opinion, AI has already replaced a significant amount of traditional coding work. However, that doesn't mean programming knowledge is becoming useless.</p>
 <p>In fact, I believe it's becoming important in a different way.</p>
 <p>The question is no longer just whether someone can write code. It's whether they understand what they're building, why they're building it, and how to make it work properly.</p>
 <p>This raises an interesting question: <strong>What actually makes someone a developer in the age of AI?</strong></p>
-<h2>1. AI Is Changing Programming, Not Eliminating Programmers</h2>
+<h2 id="ai-is-changing-programming-not-eliminating-programmers">1. AI Is Changing Programming, Not Eliminating Programmers</h2>
 <p>I believe AI has already become capable of handling many tasks that developers traditionally performed themselves.</p>
 <p>Instead of manually writing every function, developers can now explain their requirements to AI and receive working code within seconds.</p>
 <p>But there's something important that I don't think we should forget.</p>
@@ -64,7 +87,7 @@
 <p>That's where human judgment becomes essential.</p>
 <p>I don't believe the future of programming is simply about replacing developers with AI. I think it's about changing the role developers play.</p>
 <p>Rather than spending all their time writing instructions for computers, developers may increasingly focus on making decisions, understanding systems, reviewing solutions, and directing how software is created.</p>
-<h2>2. What Actually Makes Someone a Developer?</h2>
+<h2 id="what-actually-makes-someone-a-developer">2. What Actually Makes Someone a Developer?</h2>
 <p>My definition of a developer has changed over time.</p>
 <p>Previously, I thought of developers mainly as people who received requirements and turned them into functioning software.</p>
 <p>But now, I see development as something broader.</p>
@@ -77,7 +100,7 @@
 <p>However, if someone uses AI to bring their own ideas to life, actively directs the development process, understands the software, and continuously improves it, I believe they are participating in real software development.</p>
 <p>They're simply developing in a different era.</p>
 <p><strong>The tools we use shouldn't be the only thing that defines our abilities. What matters is how effectively and responsibly we use them.</strong></p>
-<h2>3. Understanding Code Is Still Crucial</h2>
+<h2 id="understanding-code-is-still-crucial">3. Understanding Code Is Still Crucial</h2>
 <p>Even though I strongly support AI-assisted development, I don't believe developers should become completely dependent on it.</p>
 <p>One of my biggest concerns is what happens when AI isn't available.</p>
 <p>Imagine you're working on an important application and suddenly lose access to your AI tools. Maybe the service is unavailable, or perhaps the generated code introduces an issue that the AI repeatedly fails to solve.</p>
@@ -89,7 +112,7 @@
 <p>Personally, I think understanding how software works is more valuable than simply memorizing syntax.</p>
 <p>AI can help us write code faster, but it shouldn't replace our willingness to learn what that code actually does.</p>
 <p><strong>A developer should be able to explain their software, not just demonstrate that it works.</strong></p>
-<h2>4. Why Human Design Decisions Still Matter</h2>
+<h2 id="why-human-design-decisions-still-matter">4. Why Human Design Decisions Still Matter</h2>
 <p>One area where I believe human involvement remains especially important is design.</p>
 <p>AI has become incredibly capable at programming, and modern AI tools can also analyze images, interpret layouts, and generate user interfaces.</p>
 <p>However, generating a design and making good design decisions aren't necessarily the same thing.</p>
@@ -105,7 +128,7 @@
 <p>People understand frustration, convenience, personal preferences, and the emotional experience of using a product through their own lives.</p>
 <p>AI can recognize patterns in user behavior and help evaluate designs, but that doesn't remove the value of human creativity, empathy, and judgment.</p>
 <p><strong>AI can help build an interface. Humans still need to decide what experience that interface should create.</strong></p>
-<h2>5. Does It Matter Whether a Human or AI Wrote the Code?</h2>
+<h2 id="does-it-matter-whether-a-human-or-ai-wrote-the-code">5. Does It Matter Whether a Human or AI Wrote the Code?</h2>
 <p>There's a lot of debate about AI-assisted programming, particularly around the term <em>vibe coding</em>.</p>
 <p>Some developers argue that relying heavily on AI requires less skill than traditional programming.</p>
 <p>I understand why people might feel that way, especially when they've spent years learning programming languages, algorithms, and software engineering principles.</p>
@@ -120,7 +143,7 @@
 <p>But I don't believe manually writing every line of code automatically makes a product better.</p>
 <p>Likewise, using AI doesn't automatically make a product worse.</p>
 <p>What matters is the quality of the finished software and whether the developer has taken responsibility for making it reliable and useful.</p>
-<h2>6. Who Deserves Credit for AI-Generated Software?</h2>
+<h2 id="who-deserves-credit-for-ai-generated-software">6. Who Deserves Credit for AI-Generated Software?</h2>
 <p>Another interesting question is who deserves credit when AI writes most of an application's code.</p>
 <p>Personally, I believe AI's contribution should be acknowledged.</p>
 <p>If AI played a major role in creating something, I don't see a reason to hide that fact.</p>
@@ -130,7 +153,7 @@
 <p>Without those people, the tools we use today wouldn't exist.</p>
 <p>I think it's important to recognize both the role AI plays in modern development and the human work that makes it possible.</p>
 <p>For me, being transparent about using AI is more meaningful than pretending every line of code was written manually.</p>
-<h2>7. Should Beginners Still Learn Traditional Programming?</h2>
+<h2 id="should-beginners-still-learn-traditional-programming">7. Should Beginners Still Learn Traditional Programming?</h2>
 <p>Absolutely.</p>
 <p>Even though I believe AI-assisted development is becoming a major part of the industry, I would still encourage beginners to learn traditional programming fundamentals.</p>
 <p>Understanding variables, conditions, loops, functions, and basic program structure gives developers a foundation they can build upon.</p>
@@ -141,7 +164,7 @@
 <p>Most importantly, don't stop learning just because AI can produce an answer faster.</p>
 <p>I believe the strongest developers of the future will be people who understand programming principles while also knowing how to use AI effectively.</p>
 <p>Those two skills should complement each other rather than compete.</p>
-<h2>8. What Will Programming Look Like in Ten Years?</h2>
+<h2 id="what-will-programming-look-like-in-ten-years">8. What Will Programming Look Like in Ten Years?</h2>
 <p>Predicting the future of technology is difficult, especially when AI is developing so quickly.</p>
 <p>However, I believe the next decade could bring major changes not only to software development but also to robotics and automation.</p>
 <p>I wouldn't be surprised if humanoid robots become increasingly capable and more common in real-world environments.</p>
@@ -153,7 +176,7 @@
 <p>It exists because generations of researchers, engineers, mathematicians, and programmers developed the foundations that made it possible.</p>
 <p>I think those contributions deserve enormous recognition.</p>
 <p>The next generation of developers may use completely different tools, but they'll still be building upon the achievements of the people who came before them.</p>
-<h2>Final Thoughts: Being a Developer Is About More Than Writing Code</h2>
+<h2 id="final-thoughts-being-a-developer-is-about-more-than-writing-code">Final Thoughts: Being a Developer Is About More Than Writing Code</h2>
 <p>I don't believe the future of software development should be a competition between traditional programmers and AI-assisted developers.</p>
 <p>Both approaches have value.</p>
 <p>Traditional programming teaches us how systems work, how to solve problems logically, and how to understand the technology we depend on.</p>
@@ -169,7 +192,30 @@
 <hr>
 <p><em>Written by Kenta, Founder of DevFoundry.</em></p>
 <p><em>DevFoundry explores software development, web design, AI-assisted engineering, and the process of turning ideas into real digital products.</em></p>
-</div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Development</span> <span>December 15, 2026</span></p><h3><a href="the-future-of-software-engineering-beyond-writing-code.html">The Future of Software Engineering: Beyond Writing Code</a></h3><p>How AI is changing software engineering, and why technical knowledge, product thinking and human judgment still matter.</p></li><li><p class="post-label"><span>Development</span> <span>November 3, 2026</span></p><h3><a href="keep-ai-generated-code-understandable.html">Keep AI-Generated Code Understandable</a></h3><p>Smaller changes, specific questions, and checking the behaviour behind a convincing explanation.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="why-i-love-computer-science-ui-ux-and-web-design.html"><span class="post-label">Previous post</span> <span>Why I Love Computer Science, UI/UX, and Web Design</span></a><a class="post-following" rel="next" href="chess-video-games-and-the-art-of-thinking-ahead.html"><span class="post-label">Next post</span> <span>Chess, Video Games, and the Art of Thinking Ahead</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+</div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="the-future-of-software-engineering-beyond-writing-code.html">The Future of Software Engineering: Beyond Writing Code</a></h3><p>How AI is changing software engineering, and why technical knowledge, product thinking and human judgment still matter.</p><p class="meta"><span>Development</span> <time datetime="2026-12-15">December 15, 2026</time></p></li>
+<li><h3><a href="keep-ai-generated-code-understandable.html">Keep AI-Generated Code Understandable</a></h3><p>Smaller changes, specific questions, and checking the behaviour behind a convincing explanation.</p><p class="meta"><span>Development</span> <time datetime="2026-11-03">November 3, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="why-i-love-computer-science-ui-ux-and-web-design.html"><span>Previous post</span> <strong>Why I Love Computer Science, UI/UX, and Web Design</strong></a>
+<a class="post-following" rel="next" href="chess-video-games-and-the-art-of-thinking-ahead.html"><span>Next post</span> <strong>Chess, Video Games, and the Art of Thinking Ahead</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -188,4 +234,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>

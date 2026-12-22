@@ -1,9 +1,5 @@
 {
  "Describe the Bug Before Trying to Fix It — The DevFoundy Journal": "修正しようとする前にバグを記述 — DevFoundy Journal",
- "The DevFoundy journal / Learning development": "DevFoundyジャーナル／学習開発",
- "Describe the Bug Before Trying to Fix It": "バグを修正する前に、バグの内容を記述してください。",
- "“It doesn't work” is a starting reaction. A more specific description gives me something I can investigate.": "「うまくいかない」というのが最初の反応です。もっと具体的な説明があれば、調査の糸口が見つかります。",
- "October 24, 2026": "2026年10月24日",
  "When something in a project doesn't work, it's tempting to start changing things immediately.": "プロジェクトで何かがうまくいかない場合、すぐに変更を加えたくなるものです。",
  "There's a problem on the screen, and the obvious aim is to make it disappear.": "画面に問題が発生しており、当然の目的はそれを消すことである。",
  "But before choosing a fix, I think there's value in describing the problem properly.": "しかし、解決策を選ぶ前に、問題を適切に説明することが重要だと私は思います。",

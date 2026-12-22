@@ -2,29 +2,39 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="I&#x27;m curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.">
-<meta property="og:title" content="The Part of APIs That Interests Me">
-<meta property="og:description" content="I&#x27;m curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.">
-<meta property="og:type" content="article">
-<meta property="article:published_time" content="2026-10-23">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me">
+<!-- journal:head:start -->
+<meta name="description" content="I'm curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.">
 <title>The Part of APIs That Interests Me — The DevFoundy Journal</title>
-
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="The Part of APIs That Interests Me">
+<meta property="og:description" content="I'm curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg">
+<meta property="article:published_time" content="2026-10-23">
+<meta property="article:author" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="article:section" content="Development">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"The Part of APIs That Interests Me","description":"I'm curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.","datePublished":"2026-10-23","inLanguage":"en","url":"https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me","mainEntityOfPage":{"@type":"WebPage","@id":"https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me"},"image":"https://devfoundy.devfoundy.workers.dev/assets/og/journal.jpg","articleSection":"Development","wordCount":278,"author":{"@type":"Person","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"publisher":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"},"isPartOf":{"@type":"Blog","name":"The DevFoundy journal","url":"https://devfoundy.devfoundy.workers.dev/journal"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://devfoundy.devfoundy.workers.dev/journal"},{"@type":"ListItem","position":3,"name":"The Part of APIs That Interests Me","item":"https://devfoundy.devfoundy.workers.dev/blog/the-part-of-apis-that-interests-me"}]}]}</script>
+<!-- journal:head:end -->
 <!-- df:head css="article" js="article" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('../',l.href).href,page:'blog/the-part-of-apis-that-interests-me'};D.load=()=>D.dict||=Promise.all(['common','journal',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=0068648a">
-<link rel="stylesheet" href="../assets/css/article.css?v=db393667">
+<link rel="stylesheet" href="../assets/css/article.css?v=264e6a76">
 <link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
 <script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
 <script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
-<script src="../assets/js/article.js?v=db393667" defer></script>
+<script src="../assets/js/article.js?v=36a17f88" defer></script>
 <!-- /df:head -->
-<!-- journal:head:start --><link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml"><!-- journal:head:end --></head><body><!-- df:header -->
+</head><body>
+<!-- df:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" data-top>
   <div class="page top-in">
@@ -45,22 +55,56 @@
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">The DevFoundy journal / Development</div><h1>The Part of APIs That Interests Me</h1><p class="dek">I&#x27;m curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.</p><div class="meta"><span>By Kenta</span><time datetime="2026-10-23">October 23, 2026</time><span>2 min read</span></div></header><div class="article-body"><p>APIs are one of the areas where I still want to build a stronger understanding.</p>
+<!-- /df:header -->
+<main id="main"><article class="post">
+<!-- journal:title:start -->
+<div class="post-progress" aria-hidden="true" data-progress></div>
+<header class="post-head">
+<a class="post-back" href="../journal.html"><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg><span>Journal</span></a>
+<h1 id="post-title">The Part of APIs That Interests Me</h1>
+<p class="lede">I'm curious about how separate pieces of software can work together, even though I still have plenty to learn about building those connections.</p>
+<p class="meta"><a href="../journal.html?category=Development#archive">Development</a> <time datetime="2026-10-23">October 23, 2026</time> <span>2 min read</span></p>
+</header>
+<!-- journal:title:end -->
+<div class="article-body prose"><p>APIs are one of the areas where I still want to build a stronger understanding.</p>
 <p>What interests me is the possibility of connecting things that already have their own jobs.</p>
 <p>Instead of one application doing absolutely everything, it can communicate with another system and use a specific capability or piece of information.</p>
 <p>That makes me curious about what becomes possible when the connection works well.</p>
-<h2>The Connection Is Part of the Design</h2>
+<h2 id="the-connection-is-part-of-the-design">The Connection Is Part of the Design</h2>
 <p>From the outside, an integration might look like one button or a small piece of a page.</p>
 <p>But there are several questions behind it.</p>
 <p>What information is being requested? What comes back? How does the application decide what to show? What happens if the other service isn&#x27;t available?</p>
 <p>Those are the things I&#x27;d like to understand more clearly, rather than only knowing that a feature currently works.</p>
-<h2>A Useful Example Would Be Small</h2>
+<h2 id="a-useful-example-would-be-small">A Useful Example Would Be Small</h2>
 <p>If I were exploring an unfamiliar API, I&#x27;d want to begin with a request I could explain.</p>
 <p>Ask for one thing. Look at the response. Work out how a small part of it becomes something useful on the screen.</p>
 <p>That seems like a more manageable starting point than connecting several systems before I understand the first one.</p>
 <p>It would also give me a clearer idea of which part to examine when the result is unexpected.</p>
 <p>I find this area exciting because it changes how I think about a software idea. Sometimes the question isn&#x27;t only what I can build from scratch. It&#x27;s also how existing capabilities could fit together.</p>
-<p>I still have a lot to learn about doing that reliably. But it&#x27;s a kind of problem I want to get better at understanding.</p></div><!-- journal:next:start --><div class="post-next"><section class="post-related" aria-labelledby="post-related-title"><h2 id="post-related-title">Read next</h2><ul><li><p class="post-label"><span>Development</span> <span>October 7, 2026</span></p><h3><a href="i-want-my-work-to-be-able-to-leave-an-app.html">I Want My Work to Be Able to Leave an App</a></h3><p>If I make something in a tool, I&#x27;d like a practical way to keep using it elsewhere.</p></li><li><p class="post-label"><span>Development</span> <span>October 26, 2026</span></p><h3><a href="when-i-don-t-understand-a-technical-word.html">When I Don&#x27;t Understand a Technical Word</a></h3><p>I&#x27;d rather ask what a term means than let it stand in for an explanation I haven&#x27;t understood.</p></li></ul></section><nav class="post-order" aria-label="Previous and next posts"><a class="post-previous" rel="prev" href="a-readme-is-my-first-conversation-with-a-project.html"><span class="post-label">Previous post</span> <span>A README Is My First Conversation With a Project</span></a><a class="post-following" rel="next" href="describe-the-bug-before-trying-to-fix-it.html"><span class="post-label">Next post</span> <span>Describe the Bug Before Trying to Fix It</span></a></nav></div><!-- journal:next:end --><nav class="article-footer" aria-label="After the article"><a href="../journal.html">← Back to the journal</a><a href="../index.html#contact">Have an idea? Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<p>I still have a lot to learn about doing that reliably. But it&#x27;s a kind of problem I want to get better at understanding.</p></div>
+<!-- journal:next:start -->
+<div class="post-next">
+<div class="post-share">
+<button class="btn btn-line" type="button" data-share hidden>Share</button>
+<button class="btn btn-line" type="button" data-copy><span>Copy link</span></button>
+<span class="sr" role="status" data-copied></span>
+</div>
+<section class="post-related" aria-labelledby="post-related-title">
+<h2 id="post-related-title">Read next</h2>
+<ul>
+<li><h3><a href="i-want-my-work-to-be-able-to-leave-an-app.html">I Want My Work to Be Able to Leave an App</a></h3><p>If I make something in a tool, I'd like a practical way to keep using it elsewhere.</p><p class="meta"><span>Development</span> <time datetime="2026-10-07">October 7, 2026</time></p></li>
+<li><h3><a href="when-i-don-t-understand-a-technical-word.html">When I Don't Understand a Technical Word</a></h3><p>I'd rather ask what a term means than let it stand in for an explanation I haven't understood.</p><p class="meta"><span>Development</span> <time datetime="2026-10-26">October 26, 2026</time></p></li>
+</ul>
+</section>
+<nav class="post-order" aria-label="Previous and next posts">
+<a class="post-previous" rel="prev" href="a-readme-is-my-first-conversation-with-a-project.html"><span>Previous post</span> <strong>A README Is My First Conversation With a Project</strong></a>
+<a class="post-following" rel="next" href="describe-the-bug-before-trying-to-fix-it.html"><span>Next post</span> <strong>Describe the Bug Before Trying to Fix It</strong></a>
+</nav>
+<nav class="post-end" aria-label="After the article"><a class="link" href="../journal.html">Back to the journal</a> <a class="link" href="../contact.html">Have an idea? Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></nav>
+</div>
+<!-- journal:next:end -->
+</article></main>
+<!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">
@@ -79,4 +123,5 @@
     </div>
   </div>
 </footer>
-<!-- /df:footer --></body></html>
+<!-- /df:footer -->
+</body></html>
