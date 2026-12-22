@@ -51,6 +51,10 @@
 
   // Same wording as the page translations; titles stay in English.
   const GENRES_JA = {
+    'Explosive alt rock': 'エクスプローシブ・オルタナロック',
+    'Brooding alt rock': 'ブルーディング・オルタナロック',
+    'Progressive metal': 'プログレッシブメタル',
+    'Deathcore': 'デスコア',
     'Gothic metalcore': 'ゴシック・メタルコア',
     'Dark gothic metal': 'ダーク・ゴシックメタル',
     'Dark symphonic metal': 'ダーク・シンフォニックメタル'

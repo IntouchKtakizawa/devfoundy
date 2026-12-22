@@ -16,5 +16,29 @@ window.DevFoundyTracks = [
     "title": "The Reflection",
     "genre": "Dark symphonic metal",
     "duration": 300.043
+  },
+  {
+    "id": "who-am-i",
+    "title": "Who Am I",
+    "genre": "Explosive alt rock",
+    "duration": 289.131
+  },
+  {
+    "id": "broken-frequency",
+    "title": "Broken Frequency",
+    "genre": "Brooding alt rock",
+    "duration": 250.52
+  },
+  {
+    "id": "grey-mirrors",
+    "title": "Grey Mirrors",
+    "genre": "Progressive metal",
+    "duration": 299.957
+  },
+  {
+    "id": "relic-of-time",
+    "title": "Relic of Time",
+    "genre": "Deathcore",
+    "duration": 264.203
   }
 ];
