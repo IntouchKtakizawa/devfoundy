@@ -161,7 +161,7 @@
   dialog.innerHTML = `
     <div class="mp-sheet">
       <header class="mp-sheet-head">
-        <span class="mp-eyebrow" data-mp-heading></span>
+        <span class="mp-heading" data-mp-heading></span>
         ${button('collapse', icon.close, 'autofocus')}
       </header>
       <div class="mp-stage">
@@ -175,7 +175,7 @@
         </div>
       </div>
       <div class="mp-queue">
-        <h3 class="mp-eyebrow" data-mp-tracks-heading></h3>
+        <h3 class="mp-heading" data-mp-tracks-heading></h3>
         <ol>${tracks.map(track => `<li><button type="button" class="mp-item" data-mp="pick" data-mp-id="${track.id}">
             <img src="" alt="" width="44" height="44" data-mp-thumb="${track.id}">
             <span class="mp-item-text"><span class="mp-item-title" lang="en"></span><span class="mp-item-genre"></span></span>
@@ -550,6 +550,7 @@
     state.order = buildOrder(null);
     storage.remove('sessionStorage', SESSION_KEY);
     if (dialog.open) dialog.close();
+    dock.classList.remove('is-restored');
     showDock(false);
     render();
     if ('mediaSession' in navigator) {
@@ -676,6 +677,7 @@
     state.status = '';
     select(saved.id, Number.isFinite(saved.time) ? Math.max(0, saved.time) : 0);
     applyVolume();
+    dock.classList.add('is-restored');
     showDock(true);
   }
 
@@ -798,8 +800,7 @@
           const data = {
             fps: json.fps || 12,
             bands: json.bands || 24,
-            values: Uint8Array.from(atob(json.data || ''), char => char.charCodeAt(0)),
-            peaks: Array.isArray(json.peaks) ? json.peaks : []
+            values: Uint8Array.from(atob(json.data || ''), char => char.charCodeAt(0))
           };
           loaded.set(id, data);
           return data;
@@ -808,6 +809,18 @@
         .catch(() => { dataCache.delete(id); return null; }));
     }
     return dataCache.get(id);
+  }
+
+  /* Waveform peaks for every track, in one small file written by the build. The band data above is
+     about 140 KB a track, so it is only fetched for the visualizer. */
+  let peaks = null;
+  let peaksRequest = null;
+  function loadPeaks() {
+    peaksRequest ||= fetch(new URL('peaks.json', musicBase))
+      .then(response => { if (!response.ok) throw new Error(String(response.status)); return response.json(); })
+      .then(json => { peaks = json; })
+      .catch(() => { peaksRequest = null; });
+    return peaksRequest;
   }
 
   // Sizes the backing store to the CSS box; returns null while the canvas is not laid out.
@@ -884,21 +897,21 @@
   const waves = new Map(); // canvas -> last drawn playhead bucket
   function drawWave(canvas) {
     const id = canvas.dataset.musicWave;
-    const data = loaded.get(id);
-    if (!data?.peaks.length) return;
+    const data = peaks?.[id];
+    if (!data?.length) return;
     const surface = prepare(canvas);
     if (!surface) return;
     const { context, width, height } = surface;
     const isCurrent = state.active && state.id === id;
     const progress = isCurrent && duration() ? position() / duration() : 0;
     const style = getComputedStyle(canvas);
-    const idle = style.getPropertyValue('--wave-idle').trim() || 'rgba(128,128,128,.45)';
-    const count = Math.max(1, Math.min(data.peaks.length, Math.floor((width + 1) / 3)));
+    const idle = style.getPropertyValue('--wave-idle').trim() || style.color;
+    const count = Math.max(1, Math.min(data.length, Math.floor((width + 1) / 3)));
     const slot = width / count;
     for (let bar = 0; bar < count; bar += 1) {
-      const from = Math.floor((bar * data.peaks.length) / count);
-      const to = Math.max(from + 1, Math.floor(((bar + 1) * data.peaks.length) / count));
-      const peak = Math.max(...data.peaks.slice(from, to));
+      const from = Math.floor((bar * data.length) / count);
+      const to = Math.max(from + 1, Math.floor(((bar + 1) * data.length) / count));
+      const peak = Math.max(...data.slice(from, to));
       const barHeight = Math.max(2, (clamp(peak, 0, 100) / 100) * height);
       // With nothing playing the waveform shows in the idle colour.
       context.fillStyle = (bar + 0.5) / count <= progress ? style.color : idle;
@@ -915,7 +928,7 @@
       drawWave(canvas);
     });
   }
-  const showWave = canvas => loadData(canvas.dataset.musicWave).then(data => { if (data) drawWave(canvas); });
+  const showWave = canvas => loadPeaks().then(() => drawWave(canvas));
   const viewObserver = 'IntersectionObserver' in window && new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (!entry.isIntersecting) return;
@@ -1067,7 +1080,7 @@
   }).observe(document.body, { childList: true, subtree: true });
 
   new MutationObserver(redraw).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-  // site-language.js restores cached labels before firing this, so every string is rewritten.
+  // i18n.js restores the page's own labels before firing this, so every string is rewritten.
   window.addEventListener('devfoundy-language-change', () => { render(); updateMetadata(); });
 
   /* ---------- start ---------- */
