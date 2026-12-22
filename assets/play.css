@@ -9,14 +9,17 @@
   transition: transform .5s cubic-bezier(.22, 1, .36, 1);
 }
 .play-face { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; }
-.play-layer:is(.is-awake, .is-winking) .play-face,
-.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-face { visibility: visible; }
+.play-layer:is(.is-awake, .is-winking) .play-face { visibility: visible; }
 .play-eyes { transform: translate(var(--look-x, 0), var(--look-y, 0)); }
 .play-mouth { transform: translate(calc(var(--look-x, 0px) * .4), calc(var(--look-y, 0px) * .4)); }
 .play-eye-wink, .play-grin, .is-winking .play-eye-open { visibility: hidden; }
-.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-smile { visibility: hidden; }
-.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-grin,
 .is-winking .play-eye-wink { visibility: inherit; }
+/* The original drawing stays completely still when the visitor prefers reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-face { visibility: visible; }
+  .play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-smile { visibility: hidden; }
+  .play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-grin { visibility: inherit; }
+}
 
 .play-screen {
   position: absolute; left: 29.6%; top: 25.8%; width: 29.2%; height: 31.8%;
@@ -33,7 +36,7 @@
 .play-screen:is(:hover, :focus-visible) .play-sticker { transform: rotate(-4deg) translate(-2px, -2px); box-shadow: 5px 5px 0 #252029; }
 
 /* ---------- Open: the desktop, in the illustration's own print colours ---------- */
-.play-open > img { display: none; }
+.desktop-print.play-open > img { display: none; }
 .play-desk {
   display: grid; grid-template: minmax(min-content, 1fr) / minmax(0, 1fr); aspect-ratio: 680 / 490; padding: clamp(.45rem, 1.1vw, .8rem);
   background: #efe1bf; border: 1.5px solid #252029; box-shadow: var(--print-shadow, 5px 5px 0 #252029);
@@ -92,6 +95,9 @@
 .play-desk .play-status:empty { display: none; }
 
 /* Code puzzle */
+.play-reply { display: grid; }
+.play-reply > * { grid-area: 1 / 1; }
+.play-reply > [aria-hidden] { visibility: hidden; }
 .play-code { border: 1.5px solid #252029; border-radius: 3px; background: #1a1b2b; }
 .play-line {
   display: flex; align-items: center; gap: .7rem; width: 100%; min-height: 44px; padding: .4rem .7rem;
@@ -107,7 +113,7 @@
 .play-line:is(.is-right, .is-wrong) .play-line-number { color: inherit; }
 
 /* ---------- StageWrite chord demo: follows the page theme ---------- */
-[data-chord-demo] { container-type: inline-size; }
+[data-chord-demo] { container-type: inline-size; margin-top: clamp(1.6rem, 3.2vw, 3rem); }
 .play-demo {
   padding: clamp(1.1rem, 3cqi, 2.2rem); background: var(--tone-fffefa, #fffefa); color: var(--studio-ink, #202d27);
   border: 1px solid var(--studio-ink, #202d27); border-top-width: 3px;

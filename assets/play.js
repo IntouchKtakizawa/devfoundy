@@ -9,6 +9,7 @@
   const copy = {
     en: {
       press: 'Press the screen',
+      pressLabel: 'Press the screen to open a tiny desktop',
       desktop: 'Tiny desktop',
       close: 'Close',
       back: 'Back',
@@ -37,6 +38,7 @@
     },
     ja: {
       press: '画面を押してみる',
+      pressLabel: '画面を押してみる：小さなデスクトップを開きます',
       desktop: '小さなデスクトップ',
       close: '閉じる',
       back: '戻る',
@@ -315,6 +317,7 @@
     layer.innerHTML = faceSvg;
     const trigger = el('button', 'play-screen', layer);
     text(el('span', 'play-sticker', trigger), 'press');
+    label(trigger, 'pressLabel');
     trigger.setAttribute('aria-expanded', 'false');
 
     /* Open: the desktop takes the poster's place, so it can grow on narrow screens. */
@@ -396,6 +399,7 @@
         launchers.chord.focus({ preventScroll: true });
       } else {
         trigger.focus({ preventScroll: true });
+        if (reduced.matches) return;
         // A small thank-you from the computer when you come back.
         layer.classList.add('is-winking');
         winkTimer = setTimeout(() => layer.classList.remove('is-winking'), 1100);
@@ -414,9 +418,8 @@
     const hero = figure.closest('.studio-lead') || figure;
     let restTimer;
     const look = event => {
-      if (layer.hidden) return;
+      if (layer.hidden || reduced.matches) return;
       layer.classList.add('is-awake');
-      if (reduced.matches) return;
       const box = layer.getBoundingClientRect();
       const dx = (event.clientX - (box.left + box.width * 0.444)) / box.width;
       const dy = (event.clientY - (box.top + box.height * 0.4)) / box.height;
@@ -432,7 +435,7 @@
       layer.style.removeProperty('--look-y');
     }
     hero.addEventListener('pointermove', event => {
-      if (event.pointerType === 'mouse' && !reduced.matches) look(event);
+      if (event.pointerType === 'mouse') look(event);
     });
     hero.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') rest(); });
     hero.addEventListener('pointerdown', event => {
@@ -497,7 +500,14 @@
     const code = el('div', 'play-code', panel);
     code.setAttribute('role', 'group');
     label(code, 'puzzleLines');
-    const live = el('p', 'play-status', panel);
+    // Every possible reply is laid out invisibly, so answering never moves the lines under the pointer.
+    const reply = el('div', 'play-reply', panel);
+    [1, 2, 3].forEach(number => {
+      const sizer = el('p', 'play-status', reply);
+      sizer.setAttribute('aria-hidden', 'true');
+      text(sizer, `puzzle${number}`);
+    });
+    const live = el('p', 'play-status', reply);
     live.setAttribute('role', 'status');
     let answer = 0;
     const say = () => { live.textContent = answer ? t(`puzzle${answer}`) : ''; };
