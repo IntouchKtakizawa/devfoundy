@@ -12,8 +12,7 @@ const PRINT_SIZE = { 'stagewrite-score-poster.svg': [1440, 810], 'sleeve.svg': [
 const day = iso => `<time datetime="${iso}" data-day data-no-i18n>${date(iso)}</time>`;
 
 /* A real screen when there is one, otherwise the product's print illustration. */
-function art(product, root, options) {
-  const [shot] = shots(product.slug);
+function art(product, root, { shot = shots(product.slug)[0], ...options }) {
   if (shot) return picture(shot, root, options);
   const [width, height] = PRINT_SIZE[product.print] || [1440, 600];
   return `<img src="${root}assets/prints/${product.print}" width="${width}" height="${height}" alt=""${options.eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
@@ -61,13 +60,13 @@ function wheel() {
 export function homeDial(page) {
   const r = rootOf(page);
   const names = core.map((p, i) => `<li><a href="${r}products/${p.slug}.html" data-dial-name${i ? '' : ' class="is-on"'} lang="en" data-no-i18n>${esc(p.short)}</a></li>`).join('\n      ');
-  const panels = core.map((p, i) => `<article class="dial-panel${i ? '' : ' is-on'}" id="dial-${p.slug}">
+  const panels = core.map((p, i) => `<div class="dial-panel${i ? '' : ' is-on'}" id="dial-${p.slug}">
       <figure class="dial-shot tint-${p.tint}">${art(p, r, { sizes: DIAL_SIZES, eager: !i })}</figure>
       <div class="dial-copy">
         <div><h3 lang="en">${esc(p.name)}</h3><p>${esc(p.tagline)}</p></div>
         <div class="dial-do"><a class="btn btn-ink" href="${p.links.live}"${p.links.warn ? ` data-project-warning="${p.links.warn}"` : ''}>${p.links.liveLabel} ${out}</a><a class="link" href="${r}products/${p.slug}.html">Product page</a><span class="dial-state"><span class="status status-${p.status}">${STATUS[p.status].name}</span>${p.version ? `<span data-no-i18n>v${p.version}</span>` : ''}</span></div>
       </div>
-    </article>`).join('\n    ');
+    </div>`).join('\n    ');
   return `<div class="dial" data-dial>
   ${wheel()}
   <div class="dial-side">
@@ -89,8 +88,10 @@ ${rows.map(x => `  <li><a href="${r}products/${x.slug}.html">${day(x.date)}<span
 </ol>`;
 }
 
+/* The code lab, which backs up the sentence beside it and differs from the screen on the dial. */
 export function homeAcademy(page) {
-  return `<a class="school-shot" href="https://devfoundyacadamy.is-cool.dev/" tabindex="-1" aria-hidden="true">${art(bySlug.academy, rootOf(page), { sizes: '(max-width: 899px) calc(100vw - 2.5rem), 56vw', alt: '' })}</a>`;
+  const shot = shots('academy').find(s => /run code/i.test(s.caption));
+  return `<a class="school-shot" href="https://devfoundyacadamy.is-cool.dev/" tabindex="-1" aria-hidden="true">${art(bySlug.academy, rootOf(page), { shot, sizes: '(max-width: 899px) calc(100vw - 2.5rem), 56vw', alt: '' })}</a>`;
 }
 
 /* Titles and dates come from the posts, Japanese titles from the journal's own dictionary. */

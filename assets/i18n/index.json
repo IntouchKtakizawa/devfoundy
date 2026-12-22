@@ -136,5 +136,12 @@
  "I’d like to hear what worked, what broke and what you expected instead.": "よかったところ、うまく動かなかったところ、期待と違ったところを聞かせてください。",
  "Tell me how it went": "感想を送る",
  "Write to me": "メッセージを送る",
- "Help keep DevFoundy open.": "DevFoundyを、これからも開かれた場所に。"
+ "Help keep DevFoundy open.": "DevFoundyを、これからも開かれた場所に。",
+ "StageWrite's Write screen showing a generated verse in C Lydian with four chord cards: Cadd9, Em9, Am9 and Fmaj7, above a play bar at 104 BPM.": "StageWriteの作曲画面。CリディアンのAメロに、Cadd9、Em9、Am9、Fmaj7の4枚のコードカードが並び、下に104 BPMの再生バーがある。",
+ "A Python for Beginners lesson with a broken program in the code editor, a Run and check button, and the course outline alongside.": "Python入門のレッスン画面。コードエディターに修正が必要なプログラムがあり、実行して確認するボタンと講座の目次が並ぶ。",
+ "FoundyCanvas with the sample project open as a mind map: New feature branches into Problem, Scope and Delivery, with dated task cards.": "FoundyCanvasでサンプルプロジェクトをマインドマップ表示した画面。「New feature」から「Problem」「Scope」「Delivery」へ枝分かれし、日付付きのタスクカードが並ぶ。",
+ "FoundyChess analysing an Italian Game after six moves, with Stockfish's best lines, the move list and a written note on the last move.": "FoundyChessでイタリアンゲームの6手目までを解析している画面。Stockfishの最善手順、棋譜、最後の手への解説が表示されている。",
+ "A Foundy Flashcards multiple choice question from the starter deck with four numbered answers.": "Foundy Flashcardsのスターターデッキから出題された選択問題。番号付きの答えが4つ並ぶ。",
+ "Sleeve's Insights page in light theme: 8 records rated, an 8.3 average, 5 genres and bars for the highest-rated genres.": "Sleeveのインサイト画面（ライトテーマ）。評価したレコード8枚、平均8.3、5ジャンルと、評価の高いジャンルの棒グラフが表示されている。",
+ "A KineticForm workout in progress: two goblet squat sets ticked off in green, a third ready, and a rest timer at 1:28.": "KineticFormでトレーニング中の画面。ゴブレットスクワットの2セットが緑で完了済みになり、3セット目が待機中、休憩タイマーは1:28。"
 }

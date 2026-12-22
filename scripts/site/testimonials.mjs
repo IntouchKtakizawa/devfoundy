@@ -9,6 +9,7 @@
  *
  *   { quote: '', name: '', about: 'what they used', date: 'YYYY-MM-DD', permission: 'where the permission is kept' }
  *
- * While the list is empty the homepage asks for feedback instead.
+ * While the list is empty the homepage asks for feedback instead. With the first
+ * quote, add Japanese for "What people have said" to assets/i18n/index.json.
  */
 export const TESTIMONIALS = [];

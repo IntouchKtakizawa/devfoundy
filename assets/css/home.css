@@ -18,7 +18,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
  * The dial. --at is where the chosen spoke points: 3 o'clock beside the screen, 6 o'clock above it.
  * A spoke is .375 of the wheel's width from the middle, so its tip lands exactly on the edge it points to.
  */
-.stage{max-width:1720px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
+.stage{max-width:1600px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
 .dial{--at:0deg;--wheel:clamp(760px,73vw,1200px);position:relative;display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);overflow:hidden;border-radius:var(--r-3)}
 .dial-wheel{position:absolute;top:50%;left:calc(41% - var(--wheel)*.375);width:var(--wheel);height:var(--wheel);margin:calc(var(--wheel)/-2) 0 0 calc(var(--wheel)/-2)}
 .dial-wheel svg{width:100%;height:100%;fill:#201f22;rotate:calc(var(--at) + var(--turn,0)*-45deg);transition:rotate 720ms cubic-bezier(.6,-.05,.2,1.14)}
@@ -182,7 +182,7 @@ html:lang(ja) :is(.hero h1,.contact-field h2){line-height:1.15;letter-spacing:-.
 .quotes figcaption{margin-top:.6rem;color:var(--ink-2)}
 
 /* Contact */
-.contact{max-width:1720px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
+.contact{max-width:1600px;margin-inline:auto;padding-inline:clamp(.5rem,1.4vw,1.25rem)}
 .contact-field{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:end;padding:clamp(2.5rem,7vw,7rem) clamp(1.25rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem);border-radius:var(--r-3)}
 .contact-field h2{font-size:clamp(2.6rem,6.6vw,6.25rem);font-stretch:112%;letter-spacing:-.05em;line-height:.96}
 .contact-field h2 span{display:block}
