@@ -12,11 +12,10 @@ Run `python3 -m http.server 8000` in the repository root and open `http://localh
 
 `404.html` is the page for addresses that do not exist. It uses paths that start with `/`, so it works at any depth.
 
-Cloudflare only serves it when the Worker's static assets setting `not_found_handling` is `"404-page"`. Without that setting, a wrong address shows a blank page. This repository has no Wrangler configuration, so the setting has to be made where the Worker is configured. In a `wrangler.toml` file it looks like this:
+Cloudflare only serves it when the Worker's static assets setting `not_found_handling` is `"404-page"`. Without that setting, a wrong address shows a blank page. This repository has no Wrangler configuration, so the setting has to be made where the Worker is configured. If you use a `wrangler.toml` file, add this line to its existing `[assets]` section:
 
 ```toml
 [assets]
-directory = "."
 not_found_handling = "404-page"
 ```
 

@@ -265,6 +265,7 @@ body .nav-cta, body .btn, body .story-links a, [data-theme="dark"] body .nav-cta
   box-shadow: none; font-size: .91rem;
 }
 [data-theme="dark"] body .story-links a:not(:last-child) { background: var(--studio-ink); color: var(--studio-paper); border-color: var(--studio-ink); }
+[data-theme="dark"] body .story-links a:not(:last-child):hover { background: var(--studio-blue); border-color: var(--studio-blue); }
 body .btn.light, body .btn.secondary { background: transparent; color: var(--studio-ink); }
 body .btn:hover, body .nav-cta:hover, [data-theme="dark"] body .btn:hover, [data-theme="dark"] body .nav-cta:hover {
   background: var(--studio-blue); color: var(--studio-paper); border-color: var(--studio-blue);
