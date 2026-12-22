@@ -217,7 +217,7 @@ function changelog() {
     main: `<header class="page log-hero">
   <h1>Changelog</h1>
   <p class="lede">${t('A release is listed here only when the product’s own changelog or repository records it.', 'ここに載せるのは、プロダクト自身の更新履歴やリポジトリに記録があるリリースだけです。')}</p>
-  <div class="log-filter" data-log-filter hidden><label for="log-product">${t('Show', '表示')}</label><select class="field" id="log-product"><option value="">${t('Everything', 'すべて')}</option>${options.map(([slug, name]) => `<option value="${slug}">${esc(name)}</option>`).join('')}</select><p class="sr" role="status" data-log-status data-no-i18n></p></div>
+  <div class="log-filter" data-log-filter><label for="log-product">${t('Show', '表示')}</label><select class="field" id="log-product"><option value="">${t('Everything', 'すべて')}</option>${options.map(([slug, name]) => `<option value="${slug}">${esc(name)}</option>`).join('')}</select><p class="sr" role="status" data-log-status data-no-i18n></p></div>
 </header>
 <div class="page log" data-log>
     ${months.map(m => block(`m-${m}`, monthName(m), all.filter(r => r.date.startsWith(m)).map(entry).join('\n      '))).join('\n    ')}

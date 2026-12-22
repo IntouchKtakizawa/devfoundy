@@ -13,6 +13,8 @@
 
 /* Finder */
 .finder{display:grid;gap:1rem;align-items:center;padding-bottom:1.5rem}
+/* Shown from the first paint, so the list below does not move when the script arrives. */
+html:not(.js) .finder{display:none}
 .finder-kinds{display:flex;gap:0 1.4rem;margin:0;padding:0;border:0;min-width:0;overflow-x:auto;scrollbar-width:none}
 .finder-kinds label{position:relative;flex:none;cursor:pointer}
 .finder-kinds input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
