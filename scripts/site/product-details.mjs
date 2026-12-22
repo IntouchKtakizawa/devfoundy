@@ -109,7 +109,6 @@ export const DETAILS = {
     title: t('FoundyChess: see where your games were decided — DevFoundy', 'FoundyChess：対局の分かれ目がわかる — DevFoundy'),
     description: t('Import a chess game, review every move with Stockfish on your own device, then practise what went wrong. Puzzles, openings and endgames included.', 'チェスの対局を読み込み、端末上のStockfishですべての指し手を振り返り、間違えたところを練習できます。パズル、オープニング、終盤の練習も備えています。'),
     lead: t('Import a game, see the moves that decided it, and practise exactly those. The engine runs on your own device.', '対局を読み込み、勝敗を分けた指し手を見つけて、そこを集中して練習できます。エンジンはお使いの端末上で動きます。'),
-    version: '0.1', // "FoundyChess 0.1.0" in the live app's settings, and CHANGELOG.md
     points: [
       [t('Review a game', '対局を振り返る'), t('Every move is classified and explained, with an accuracy from 0 to 100 worked out by a method you can read.', 'すべての指し手を分類して解説します。0から100までの精度も出し、その計算方法は公開しています。')],
       [t('Analyse any position', 'どんな局面も分析'), t('Stockfish 19 shows several lines at once. Add variations and comments, set up a position, and work with FEN and PGN.', 'Stockfish 19が複数の読み筋を同時に示します。変化手順やコメントを加えたり、局面を自由に設定したりでき、FENとPGNに対応しています。')],
@@ -145,7 +144,7 @@ export const DETAILS = {
       [t('Study six ways', '6つの学び方'), t('Classic cards, spaced repetition, written answers, multiple choice, a matching game and exams with a time limit.', '基本のカード、間隔反復、記述式、選択式、マッチングゲーム、制限時間付きの試験があります。')],
       [t('Review at the right time', 'ちょうどよい時に復習'), t('Spaced repetition uses FSRS and shows the next interval before you choose how well you knew a card.', '間隔反復にはFSRSを使っています。どのくらい覚えていたかを選ぶ前に、次に出るまでの間隔が表示されます。')],
       [t('Write proper cards', 'しっかりしたカードを作る'), t('Markdown, maths, images, hints, explanations and alternative answers.', 'Markdown、数式、画像、ヒント、解説、別解に対応しています。')],
-      [t('Share a deck', 'デッキを共有する'), t('With an account you can share a deck by link or publish it for others to find. People get their own copy and can never edit yours.', 'アカウントがあれば、デッキをリンクで共有したり、ほかの人が探せるように公開したりできます。相手が使うのは自分用のコピーなので、元のデッキを編集されることはありません。')],
+      [t('Share a deck', 'デッキを共有する'), t('With an account you can share a deck by link. People get their own copy and can never edit yours.', 'アカウントがあれば、デッキをリンクで共有できます。受け取った人には自分用のコピーができ、元のデッキが書き換えられることはありません。')],
       [t('See your progress', '進み具合を見る'), t('Accuracy, streaks, difficult cards and upcoming reviews, all from your own study history.', '正答率、連続記録、苦手なカード、これからの復習量を確認できます。すべて自分の学習履歴に基づいています。')]
     ],
     facts: [
@@ -155,6 +154,7 @@ export const DETAILS = {
       ['Privacy', t('No analytics or trackers.', '解析ツールやトラッカーは使っていません。')]
     ],
     limits: [
+      t('Explore is where published decks will appear. Nobody has published one yet.', '公開されたデッキはExploreに並びますが、今のところ公開されたものはありません。'),
       t('Scanned PDFs can’t be read, because they contain pictures of text.', 'スキャンしたPDFは、文字が画像になっているため読み込めません。'),
       t('Written answers are compared as text, so you can always overrule the marking.', '記述式の答えは文字として比べるため、採点結果はいつでも自分で直せます。')
     ],
@@ -177,7 +177,7 @@ export const DETAILS = {
     undated: { title: t('Accounts, sync and shared decks', 'アカウント、同期、デッキの共有'), why: 'Not yet in a numbered version', notes: [
       t('Optional Google sign-in with sync between devices.', '任意のGoogleログインと、端末間の同期。'),
       t('Private, unlisted and public deck links.', '非公開、限定公開、公開から選べるデッキのリンク。'),
-      t('Explore: search and preview decks other people have published.', 'Explore：ほかの人が公開したデッキを検索してプレビューできます。')
+      t('Explore: a place to search and preview published decks.', 'Explore：公開されたデッキを検索してプレビューする場所。')
     ] }
   },
 
@@ -347,7 +347,7 @@ export const DETAILS = {
       [t('Fair by time', '時間で見る公平さ'), t('Places are ranked by travel time for the group, instead of straight-line distance.', '直線距離ではなく、グループ全体の移動時間で順位を付けます。')]
     ],
     facts: [
-      ['Works on', t('The website is live. The repository also has an Expo app for iOS and Android with the same features.', 'ウェブサイトを公開しています。リポジトリには、同じ機能を持つiOSとAndroid向けのExpoアプリもあります。')],
+      ['Works on', t('The website is a beta. The repository also has an Expo app for iOS and Android with the same features.', 'ウェブサイトはベータ版です。リポジトリには、同じ機能を持つiOSとAndroid向けのExpoアプリもあります。')],
       ['What you need', t('An internet connection. Searches go to a small server that looks up places and routes.', 'インターネット接続が必要です。検索は、場所と経路を調べる小さなサーバーで行います。')]
     ],
     limits: [

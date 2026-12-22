@@ -4,17 +4,25 @@
 <meta name="description" content="Meet Kenta, the student behind DevFoundy. A personal story about programming, independent projects, music, fitness, and building useful things.">
 <title>My story — Kenta | DevFoundy</title>
 <link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="My story — Kenta | DevFoundy">
+<meta property="og:description" content="Meet Kenta, the student behind DevFoundy. A personal story about programming, independent projects, music, fitness, and building useful things.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/my-story">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"My story","url":"https://devfoundy.devfoundy.workers.dev/my-story","inLanguage":["en","ja"],"mainEntity":{"@type":"Person","@id":"https://devfoundy.devfoundy.workers.dev/my-story#kenta","name":"Kenta Takizawa","alternateName":"Kenta","url":"https://devfoundy.devfoundy.workers.dev/my-story","description":"Student, programmer, and the person behind DevFoundy.","sameAs":["https://github.com/IntouchKtakizawa"]},"about":{"@type":"Organization","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/","email":"devfoundy@gmail.com","founder":{"@id":"https://devfoundy.devfoundy.workers.dev/my-story#kenta"},"address":{"@type":"PostalAddress","addressLocality":"Bangkok","addressCountry":"TH"},"sameAs":["https://github.com/DevFoundy","https://www.youtube.com/@Devfoundy","https://www.instagram.com/devfoundy/"]}}</script>
 <!-- df:head css="story" -->
 <script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const D=window.DF={root:new URL('./',l.href).href,page:'my-story'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>Object.assign({},...a));if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="assets/prints/mark.svg">
 <link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/base.css?v=4ddfe901">
-<link rel="stylesheet" href="assets/css/story.css?v=b1319c07">
-<link rel="stylesheet" href="assets/music-player.css?v=c9d803f6">
+<link rel="stylesheet" href="assets/css/base.css?v=3b0901b9">
+<link rel="stylesheet" href="assets/css/story.css?v=91e9fc87">
+<link rel="stylesheet" href="assets/music-player.css?v=ca782026">
 <script src="assets/music/tracks.js?v=be8f290f" defer></script>
-<script src="assets/music-player.js?v=b6f20d50" defer></script>
-<script src="assets/js/i18n.js?v=24e19e33" defer></script>
+<script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="assets/js/i18n.js?v=db638478" defer></script>
 <script src="assets/js/shell.js?v=128285b8" defer></script>
 <!-- /df:head -->
 </head><body><!-- df:header -->
@@ -30,26 +38,94 @@
       <a href="my-story.html" aria-current="page">About</a>
     </nav>
     <div class="top-tools">
-      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=a79f1ddb" data-css="assets/css/palette.css?v=e3982a3e" data-index="assets/search.json" aria-haspopup="dialog" aria-label="Search the site" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd>⌘K</kbd></button>
-      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" aria-label="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=b01b6454" data-css="assets/css/palette.css?v=bebac48f" data-index="assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
       <a class="btn btn-ink top-cta" href="contact.html">Contact</a>
       <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
     </div>
   </div>
 </header>
-<!-- /df:header --><main id="main"><article><header class="article-head"><div class="eyebrow">My story / The person behind DevFoundy</div><h1>I’m Kenta.<br>A student with a passion for building.</h1><p class="dek">Student, programmer, and the person behind DevFoundy. Here’s a little more about me and the things I put my energy into.</p><div class="meta"><span>Student</span><span aria-hidden="true">·</span><span>Independent builder</span><span aria-hidden="true">·</span><span>Tutoring co-founder</span></div></header><div class="article-body">
-<h2>A student, and always learning</h2><p>I’m a student with a passion for programming. Studying is one part of my life; building projects is another. DevFoundy is where I bring that creative side together and share what I’m working on.</p><p>I’m still learning and figuring things out. My projects give me a practical way to explore ideas, work through problems, and create something I can actually use.</p>
-<h2>Why programming matters to me</h2><p>What draws me to programming is the ability to turn an idea into something real. A thought can become an interface, a tool, or a whole project. I like having a way to explore a problem by building a possible answer.</p><p>That interest runs through my work. JARVIS explores what a personal assistant can be. StageWrite Studio brings together songwriting and software. KineticForm focuses on planning and tracking workouts. Midpoint tackles the everyday problem of finding a fair place for people to meet.</p><p>They’re different projects, but each gives me a reason to learn something and put it into practice.</p>
-<h2>The interests behind the projects</h2><p>My projects also reflect interests beyond code. Music and fitness both have a place in what I’m making, and I enjoy exploring how software can support those parts of life.</p><div class="story-interests"><section class="interest"><h3>Music & creativity</h3><p>StageWrite Studio is the clearest connection between my interest in music and my programming work: a space to explore chords, arrangements, and songwriting ideas.</p></section><section class="interest"><h3>Fitness & progress</h3><p>KineticForm brings fitness into my project work, with tools for planning workouts, recording training, and looking back at progress.</p></section></div><p>Programming itself is a creative interest for me, too. Working on my own projects gives me room to experiment and decide what I want to make next.</p>
-<h2>Building independently, and with others</h2><p>Alongside my personal projects, I build custom websites. It’s a way to take someone’s idea, business, or work and give it a place online.</p><p>I also co-founded a tutoring website. That venture connects the education side of my life with my interest in creating things and working with others.</p><p>DevFoundy brings those different threads together: student life, personal projects, custom website work, and an interest in making useful developer resources.</p>
-</div><section class="experience" id="experience" aria-labelledby="experience-title"><div class="section-head"><div><div class="eyebrow">Experience</div><h2 id="experience-title">Built through<br>real projects.</h2></div><p>Practical experience across software, websites, product iteration, and responsible AI experimentation.</p></div><div class="experience-layout">
-<aside class="experience-intro"><div class="eyebrow">How I work</div><h3>From an idea to something people can actually use.</h3><p>I design, build, test, revise, and publish my own products and web projects. The work here is grounded in live software and public source material—not invented numbers or borrowed credentials.</p><div class="chips" aria-label="Technical experience"><span class="chip">Responsive UI</span><span class="chip">UI/UX</span><span class="chip">Git &amp; GitHub</span><span class="chip">Deployment</span><span class="chip">Product testing</span><span class="chip">AI &amp; automation</span></div><div class="experience-links"><a class="text-link" href="https://github.com/IntouchKtakizawa" target="_blank" rel="noopener noreferrer">Personal GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">DevFoundy GitHub <span aria-hidden="true">↗</span></a></div></aside><div class="experience-list">
-<article class="experience-item"><div><div class="eyebrow">Product contribution</div><h3>Beta AI development &amp; testing</h3><p>Contributed to the development and hands-on testing of a beta AI product for a company, providing technical feedback and helping refine the product during its beta stage.</p><span class="private-note">Company kept private</span></div></article>
-<article class="experience-item"><div><div class="eyebrow">Software product</div><h3>StageWrite Studio</h3><p>Built and maintained a local-first browser songwriting workspace with interactive music tools, responsive interfaces, local project storage, and MIDI, MusicXML, and chord-chart export. The product has progressed through multiple documented releases.</p><div class="experience-links"><a class="text-link" href="https://stagewrite.is-local.org/" target="_blank" rel="noopener noreferrer">Open the live app <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/IntouchKtakizawa/stagewrite-ai" target="_blank" rel="noopener noreferrer">View the source <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="experience-item"><div><div class="eyebrow">Web development</div><h3>DevFoundy &amp; deployed web projects</h3><p>Builds responsive websites from structure and visual design through accessibility checks, version control, deployment, and ongoing updates. DevFoundy also includes a complete beginner web-development course with public files, checkpoints, documentation, and practical GitHub Pages guidance.</p><div class="experience-links"><a class="text-link" href="https://github.com/DevFoundy/devfoundry-first-website" target="_blank" rel="noopener noreferrer">View the course repository <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="experience-item"><div><div class="eyebrow">Ongoing practice</div><h3>AI, automation &amp; interface experimentation</h3><p>Explores AI-assisted workflows, local automation, tool-connected assistants, and interface prototypes through self-directed projects. The focus is practical: test the workflow, identify weak points, and improve how the product communicates and behaves.</p></div></article></div></div></section>
-<div class="article-body"><h2>What comes next</h2><p>I want to keep improving my projects, exploring new ideas, and sharing what I learn along the way. The DevFoundy journal is where I’ll write about that process, including the decisions, mistakes, and small discoveries behind the work.</p><div class="closing"><p><strong>I’m still at the beginning of my story.</strong></p><p>For now, I’m learning, building, and seeing where the next idea takes me.</p></div><div class="story-links" style="margin-top:28px"><a href="journal.html">Read the journal ↗</a><a href="projects.html">Explore my projects ↗</a></div></div><nav class="article-footer" aria-label="After my story"><a href="index.html">← Back to DevFoundy</a><a href="index.html#contact">Get in touch ↗</a></nav></article></main><!-- df:footer -->
+<!-- /df:header --><main id="main">
+<article>
+<header class="page story-top">
+<h1><span class="story-name">I’m Kenta.</span> <span class="story-what">A student with a passion for building.</span></h1>
+<div class="story-intro">
+<p class="lede">Student, programmer, and the person behind DevFoundy. Here’s a little more about me and the things I put my energy into.</p>
+<ul class="story-roles"><li>Student</li><li>Independent builder</li><li>Tutoring co-founder</li></ul>
+</div>
+<figure class="story-portrait"><img src="assets/prints/desktop.svg" width="680" height="490" alt="Cream desktop computer with a smiling blue screen, a keyboard and a mouse" fetchpriority="high"><figcaption>The person behind DevFoundy</figcaption></figure>
+</header>
+<div class="page story-body">
+<nav class="chapters" aria-label="Chapters"><ol><li><a href="#student">A student, and always learning</a></li><li><a href="#programming">Why programming matters to me</a></li><li><a href="#interests">The interests behind the projects</a></li><li><a href="#together">Building independently, and with others</a></li><li><a href="#experience">Experience</a></li><li><a href="#studio">The studio in short</a></li><li><a href="#next">What comes next</a></li></ol></nav>
+<div class="story-text">
+<section class="chapter chapter-art" id="student" aria-labelledby="student-title">
+<div class="chapter-words"><h2 id="student-title">A student, and always learning</h2>
+<p class="story-lead">I’m a student with a passion for programming. Studying is one part of my life; building projects is another. DevFoundy is where I bring that creative side together and share what I’m working on.</p>
+<p>I’m still learning and figuring things out. My projects give me a practical way to explore ideas, work through problems, and create something I can actually use.</p></div>
+<img src="assets/prints/notebook.svg" width="450" height="230" alt="" loading="lazy">
+</section>
+<section class="chapter" id="programming" aria-labelledby="programming-title">
+<div class="chapter-words"><h2 id="programming-title">Why programming matters to me</h2>
+<p class="story-lead">What draws me to programming is the ability to turn an idea into something real. A thought can become an interface, a tool, or a whole project. I like having a way to explore a problem by building a possible answer.</p>
+<p>That interest runs through my work. JARVIS explores what a personal assistant can be. StageWrite Studio brings together songwriting and software. KineticForm focuses on planning and tracking workouts. Midpoint tackles the everyday problem of finding a fair place for people to meet.</p></div>
+<ul class="story-products" aria-label="The projects mentioned here">
+<li><a href="products/jarvis.html"><strong>JARVIS</strong><span>A personal assistant with chat, voice, notes, memory, and interactive tools.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+<li><a href="products/stagewrite.html"><strong>StageWrite Studio</strong><span>Turn a musical idea into chord progressions and arrangements.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+<li><a href="products/kineticform.html"><strong>KineticForm</strong><span>Plan your workouts, log each set, and follow your progress.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+<li><a href="products/midpoint.html"><strong>Midpoint</strong><span>Find a meeting place that makes the journey fairer for everyone.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+</ul>
+<div class="chapter-words"><p>They’re different projects, but each gives me a reason to learn something and put it into practice.</p></div>
+</section>
+<section class="chapter" id="interests" aria-labelledby="interests-title">
+<div class="chapter-words"><h2 id="interests-title">The interests behind the projects</h2>
+<p class="story-lead">My projects also reflect interests beyond code. Music and fitness both have a place in what I’m making, and I enjoy exploring how software can support those parts of life.</p></div>
+<div class="interests">
+<section class="interest"><img src="assets/prints/stagewrite.svg" width="550" height="286" alt="" loading="lazy"><h3>Music &amp; creativity</h3><p>StageWrite Studio is the clearest connection between my interest in music and my programming work: a space to explore chords, arrangements, and songwriting ideas.</p><a class="link" href="products/stagewrite.html">See StageWrite Studio <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></section>
+<section class="interest"><img src="assets/prints/kinetic.svg" width="550" height="286" alt="" loading="lazy"><h3>Fitness &amp; progress</h3><p>KineticForm brings fitness into my project work, with tools for planning workouts, recording training, and looking back at progress.</p><a class="link" href="products/kineticform.html">See KineticForm <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></section>
+</div>
+<div class="chapter-words"><p>Programming itself is a creative interest for me, too. Working on my own projects gives me room to experiment and decide what I want to make next.</p></div>
+</section>
+<section class="chapter chapter-art" id="together" aria-labelledby="together-title">
+<div class="chapter-words"><h2 id="together-title">Building independently, and with others</h2>
+<p class="story-lead">Alongside my personal projects, I build custom websites. It’s a way to take someone’s idea, business, or work and give it a place online.</p>
+<p>I also co-founded a tutoring website. That venture connects the education side of my life with my interest in creating things and working with others.</p>
+<p>DevFoundy brings those different threads together: student life, personal projects, custom website work, and an interest in making useful developer resources.</p>
+<p class="story-links"><a class="link" href="index.html#services">Website services <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a><a class="link" href="resources.html">Free resources <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></p></div>
+<img src="assets/prints/folders.svg" width="450" height="230" alt="" loading="lazy">
+</section>
+<section class="chapter experience" id="experience" aria-labelledby="experience-title">
+<div class="chapter-words"><h2 id="experience-title">Built through<br>real projects.</h2><p class="story-lead">Practical experience across software, websites, product iteration, and responsible AI experimentation.</p></div>
+<div class="jobs">
+<article class="job"><p class="job-kind">How I work</p><div><h3>From an idea to something people can actually use.</h3><p>I design, build, test, revise, and publish my own products and web projects. The work here is grounded in live software and public source material—not invented numbers or borrowed credentials.</p><ul class="skills" aria-label="Technical experience"><li>Responsive UI</li><li>UI/UX</li><li>Git &amp; GitHub</li><li>Deployment</li><li>Product testing</li><li>AI &amp; automation</li></ul><p class="story-links"><a class="link" href="https://github.com/IntouchKtakizawa" target="_blank" rel="noopener noreferrer">Personal GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">DevFoundy GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></p></div></article>
+<article class="job"><p class="job-kind">Product contribution</p><div><h3>Beta AI development &amp; testing</h3><p>Contributed to the development and hands-on testing of a beta AI product for a company, providing technical feedback and helping refine the product during its beta stage.</p><p class="job-note">Company kept private</p></div></article>
+<article class="job"><p class="job-kind">Software product</p><div><h3>StageWrite Studio</h3><p>Built and maintained a local-first browser songwriting workspace with interactive music tools, responsive interfaces, local project storage, and MIDI, MusicXML, and chord-chart export. The product has progressed through multiple documented releases.</p><p class="story-links"><a class="link" href="https://stagewrite.is-local.org/" target="_blank" rel="noopener noreferrer">Open the live app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/IntouchKtakizawa/stagewrite-ai" target="_blank" rel="noopener noreferrer">View the source <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></p></div></article>
+<article class="job"><p class="job-kind">Web development</p><div><h3>DevFoundy &amp; deployed web projects</h3><p>Builds responsive websites from structure and visual design through accessibility checks, version control, deployment, and ongoing updates. DevFoundy also includes a complete beginner web-development course with public files, checkpoints, documentation, and practical GitHub Pages guidance.</p><p class="story-links"><a class="link language-en" href="https://github.com/DevFoundy/devfoundry-first-website" target="_blank" rel="noopener noreferrer">View the course repository <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link language-ja" href="https://github.com/DevFoundy/devfoundry-first-website/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">View the course repository <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></p></div></article>
+<article class="job"><p class="job-kind">Ongoing practice</p><div><h3>AI, automation &amp; interface experimentation</h3><p>Explores AI-assisted workflows, local automation, tool-connected assistants, and interface prototypes through self-directed projects. The focus is practical: test the workflow, identify weak points, and improve how the product communicates and behaves.</p></div></article>
+</div>
+</section>
+<section class="chapter studio" id="studio" aria-labelledby="studio-title">
+<h2 id="studio-title">The studio in short</h2>
+<dl>
+<div><dt>Who</dt><dd>One person, Kenta Takizawa. When this site says “I”, it means me.</dd></div>
+<div><dt>Where</dt><dd>Bangkok.</dd></div>
+<div><dt>What kind</dt><dd>An independent software studio.</dd></div>
+<div><dt>What I make</dt><dd>Software for learning, music, productivity, fitness and play, free courses, and custom websites. <span class="story-links"><a class="link" href="projects.html">See all products</a><a class="link" href="https://devfoundyacadamy.is-cool.dev/">DevFoundy Academy</a></span></dd></div>
+<div><dt>Get in touch</dt><dd><span class="story-links"><a class="link" href="contact.html">Contact page</a><a class="link" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a></span></dd></div>
+</dl>
+</section>
+</div>
+</div>
+<section class="story-end" id="next" aria-labelledby="next-title">
+<div class="page">
+<div class="story-next"><h2 id="next-title">What comes next</h2><p>I want to keep improving my projects, exploring new ideas, and sharing what I learn along the way. The DevFoundy journal is where I’ll write about that process, including the decisions, mistakes, and small discoveries behind the work.</p></div>
+<p class="story-close">I’m still at the beginning of my story.</p>
+<p class="story-now">For now, I’m learning, building, and seeing where the next idea takes me.</p>
+<div class="story-actions"><a class="btn btn-ink" href="journal.html">Read the journal <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a><a class="btn btn-line" href="projects.html">Explore my projects <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a><a class="btn btn-line" href="contact.html">Get in touch <svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+</div>
+</section>
+</article>
+</main><!-- df:footer -->
 <footer class="foot">
   <div class="page">
     <div class="foot-top">

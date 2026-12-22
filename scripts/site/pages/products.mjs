@@ -9,6 +9,7 @@ import { RELEASES, STATUS } from '../products.mjs';
 import { COURSES, PATHWAYS, SITE_RELEASES } from '../product-details.mjs';
 import { picture, shots } from '../shots.mjs';
 import { decode, dictionary, postTitle, t } from './parts/ja.mjs';
+import './parts/shot-text.mjs';
 import { category, extra, ld, links, media, names, product, products, status } from './parts/media.mjs';
 
 const root = '../';
@@ -69,6 +70,7 @@ function hero(p) {
   <div class="hero-side">
     <p class="lede">${esc(p.tagline)}</p>
     ${buttons.length ? `<div class="actions">${buttons.join('')}</div>` : ''}
+    ${p.caveat ? `<p class="no-link">${esc(p.caveat)}</p>` : ''}
     ${p.d.noLink ? `<p class="no-link">${esc(p.d.noLink)}</p>` : ''}
   </div>
 </header>`;
@@ -111,6 +113,7 @@ function trailer(p) {
   </div>
 </section>`;
 }
+t('Finding a midpoint depends on a small server that can be slow to wake and sometimes fails.', '集合場所の検索には小さなサーバーを使っています。起動に時間がかかったり、検索に失敗したりすることがあります。');
 t('StageWrite Studio trailer', 'StageWrite Studioのトレーラー');
 t('A one-minute film made in code with Remotion.', 'Remotionでコードから制作した1分間の映像です。');
 t('Download MP4', 'MP4をダウンロード');

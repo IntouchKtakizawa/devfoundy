@@ -20,18 +20,18 @@
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/base.css?v=4ddfe901">
+<link rel="stylesheet" href="../assets/css/base.css?v=3b0901b9">
 <link rel="stylesheet" href="../assets/css/product.css?v=02616fac">
-<link rel="stylesheet" href="../assets/music-player.css?v=c9d803f6">
+<link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
-<script src="../assets/music-player.js?v=b6f20d50" defer></script>
-<script src="../assets/js/i18n.js?v=24e19e33" defer></script>
+<script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
 <script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
 <link rel="stylesheet" href="../assets/trailer.css?v=6652aac6">
 <script src="../assets/trailer.js?v=db36696e" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"MultimediaApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/stagewrite#product","name":"StageWrite Studio","description":"A songwriting studio for phone and desktop. Generate chord progressions, edit and lock chords, add a backing band, and export MIDI. No account needed.","url":"https://stagewrite.is-local.org/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/stagewrite","softwareVersion":"2.0","license":"https://spdx.org/licenses/MIT.html","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"StageWrite Studio","item":"https://devfoundy.devfoundy.workers.dev/products/stagewrite"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"MultimediaApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/stagewrite#product","name":"StageWrite Studio","description":"A songwriting studio for phone and desktop. Generate chord progressions, edit and lock chords, add a backing band, and export MIDI. No account needed.","url":"https://stagewrite.is-local.org/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/stagewrite","softwareVersion":"2.0","license":"https://spdx.org/licenses/MIT.html","screenshot":"https://devfoundy.devfoundy.workers.dev/assets/shots/stagewrite-1.webp","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"StageWrite Studio","item":"https://devfoundy.devfoundy.workers.dev/products/stagewrite"}]}]}</script>
 </head>
 <body id="top">
 <!-- df:header -->
@@ -47,8 +47,8 @@
       <a href="../my-story.html">About</a>
     </nav>
     <div class="top-tools">
-      <button class="tool tool-search" type="button" data-palette data-src="../assets/js/palette.js?v=a79f1ddb" data-css="../assets/css/palette.css?v=e3982a3e" data-index="../assets/search.json" aria-haspopup="dialog" aria-label="Search the site" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd>⌘K</kbd></button>
-      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" aria-label="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-search" type="button" data-palette data-src="../assets/js/palette.js?v=b01b6454" data-css="../assets/css/palette.css?v=bebac48f" data-index="../assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
       <a class="btn btn-ink top-cta" href="../contact.html">Contact</a>
       <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
@@ -64,9 +64,10 @@
     <p class="lede">Turn a musical idea into chord progressions and arrangements.</p>
     <div class="actions"><a class="btn" href="https://stagewrite.is-local.org/" target="_blank" rel="noopener noreferrer">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/IntouchKtakizawa/stagewrite-ai" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
     
+    
   </div>
 </header>
-<div class="page stage"><span class="media media-print" style="--field:var(--lavender);--vt:product-stagewrite"><img src="../assets/prints/stagewrite-score-poster.svg" width="1440" height="810" alt="Illustration of a music score, metronome and piano keys" fetchpriority="high" decoding="async"></span></div>
+<div class="page stage"><a class="zoom" href="../assets/shots/stagewrite-1.webp" data-zoom data-caption="Four generated chords, ready to play"><span class="media media-shot" style="--field:var(--lavender);--vt:product-stagewrite"><img src="../assets/shots/stagewrite-1-720.webp" srcset="../assets/shots/stagewrite-1-720.webp 720w, ../assets/shots/stagewrite-1.webp 1440w" sizes="(min-width: 1360px) 1240px, 92vw" width="1440" height="900" alt="StageWrite's Write screen showing a generated verse in C Lydian with four chord cards: Cadd9, Em9, Am9 and Fmaj7, above a play bar at 104 BPM." fetchpriority="high" decoding="async"></span></a></div>
 <section class="page overview">
   <p class="lead">Pick a genre and a mood, generate a progression, and keep the chords you like. Then build a band around them, on your phone or your desktop.</p>
   <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-live">Live</span><span class="about">Ready to use today.</span></dd></div><div><dt>Version</dt><dd>2.0</dd></div><div><dt>Licence</dt><dd>MIT</dd></div><div><dt>Category</dt><dd>Music & stage</dd></div><div><dt>Built with</dt><dd><ul><li>React</li><li>TypeScript</li><li>Web Audio</li></ul></dd></div></dl>
@@ -84,6 +85,11 @@
   </figure>
   </div>
 </section>
+<section class="page gallery" aria-labelledby="screens">
+  <h2 id="screens">Screens</h2>
+  <div class="wide" data-count="2"><figure><a class="zoom shot" href="../assets/shots/stagewrite-2.webp" data-zoom data-caption="Tap steps to build a beat"><img src="../assets/shots/stagewrite-2-720.webp" srcset="../assets/shots/stagewrite-2-720.webp 720w, ../assets/shots/stagewrite-2.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="StageWrite's Band screen with a drum grid where orange squares mark the kick, snare and hat steps of a pop beat." loading="lazy" decoding="async"></a><figcaption>Tap steps to build a beat</figcaption></figure><figure><a class="zoom shot" href="../assets/shots/stagewrite-3.webp" data-zoom data-caption="See why the progression works"><img src="../assets/shots/stagewrite-3-720.webp" srcset="../assets/shots/stagewrite-3-720.webp 720w, ../assets/shots/stagewrite-3.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="StageWrite's Learn screen explaining a C Lydian progression, with a tension curve rising from Cadd9 to Fmaj7." loading="lazy" decoding="async"></a><figcaption>See why the progression works</figcaption></figure></div>
+  <div class="tall"><figure><a class="zoom shot" href="../assets/shots/stagewrite-m.webp" data-zoom data-caption="Writing chords on a phone"><img src="../assets/shots/stagewrite-m-390.webp" srcset="../assets/shots/stagewrite-m-390.webp 390w, ../assets/shots/stagewrite-m.webp 780w" sizes="(min-width: 760px) 300px, 60vw" width="780" height="1688" alt="StageWrite on a phone showing four chord cards, C, F, Am and G, above the play bar." loading="lazy" decoding="async"></a><figcaption>Writing chords on a phone</figcaption></figure></div>
+</section>
 <section class="page part know" aria-labelledby="know">
   <h2 id="know">Good to know</h2>
   <div class="part-body"><dl class="rows"><div><dt>Your data</dt><dd>Songs are saved in your browser. You can back them up and restore them as JSON.</dd></div><div><dt>Accounts</dt><dd>None needed.</dd></div><div><dt>Offline</dt><dd>Works offline after the first visit, and can be installed like an app.</dd></div><div><dt>How it works</dt><dd>Ideas come from music-theory rules running on your device. No AI service is involved.</dd></div><div><dt>Licence</dt><dd>The code is MIT. The instrument samples have their own terms, listed in the repository.</dd></div></dl></div>
@@ -97,7 +103,7 @@
   <h2 id="journal">From the journal</h2>
   <div class="part-body"><ul><li><a href="../blog/making-space-for-musical-ideas.html"><strong>Making Space for Musical Ideas</strong><time datetime="2026-11-02">2 Nov 2026</time></a></li></ul></div>
 </section>
-<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="human-ai-attraction.html"><span class="media media-print" style="--field:var(--pink);--vt:product-human-ai-attraction"><img src="../assets/prints/human-ai-attraction-study.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>Human–AI Romantic Attraction</strong></a><a class="turn" rel="next" href="academy.html"><span class="media media-print" style="--field:var(--indigo);--vt:product-academy"><img src="../assets/prints/first-website-launch.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>DevFoundy Academy</strong></a></nav>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="human-ai-attraction.html"><span class="media media-print" style="--field:var(--pink);--vt:product-human-ai-attraction"><img src="../assets/prints/human-ai-attraction-study.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>Human–AI Romantic Attraction</strong></a><a class="turn" rel="next" href="academy.html"><span class="media media-shot" style="--field:var(--indigo);--vt:product-academy"><img src="../assets/shots/academy-1-720.webp" srcset="../assets/shots/academy-1-720.webp 720w, ../assets/shots/academy-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>DevFoundy Academy</strong></a></nav>
 </main>
 <!-- df:footer -->
 <footer class="foot">

@@ -59,7 +59,7 @@ export const PRODUCTS = [
   },
   {
     slug: 'foundychess', anchor: 'foundychess', name: 'FoundyChess', short: 'Chess',
-    kind: 'Chess analysis', category: 'games', core: true, status: 'live',
+    kind: 'Chess analysis', category: 'games', core: true, status: 'live', version: '0.1',
     tagline: 'Study your games, practise tactics, and get deeper chess analysis.',
     links: { live: 'https://foundychess.is-local.org/', liveLabel: 'Open app', source: gh('FoundyChess') },
     licence: 'GPL-3.0', stack: ['TypeScript', 'Stockfish'], print: 'chess-knight-board.svg', tint: 'cream'
@@ -80,7 +80,7 @@ export const PRODUCTS = [
   },
   {
     slug: 'kineticform', anchor: 'kineticform', name: 'KineticForm', short: 'KineticForm',
-    kind: 'Workout planner', category: 'fitness', core: true, status: 'live',
+    kind: 'Workout planner', category: 'fitness', core: true, status: 'live', version: '1.3',
     tagline: 'Plan your workouts, log each set, and follow your progress.',
     links: { live: 'https://kineticform.is-cool.dev/', liveLabel: 'Open app', source: gh('KineticForm') },
     licence: 'MIT', stack: ['React Native', 'Expo', 'TypeScript'], print: 'kinetic.svg', tint: 'lime'
@@ -115,7 +115,9 @@ export const PRODUCTS = [
   },
   {
     slug: 'midpoint', anchor: 'midpoint', name: 'Midpoint', short: 'Midpoint',
-    kind: 'Meeting planner', category: 'productivity', status: 'live',
+    kind: 'Meeting planner', category: 'productivity', status: 'beta',
+    /* 22 Dec 2026: /api/meetup answered 500 in two runs. Set back to live once it is reliable. */
+    caveat: 'Finding a midpoint depends on a small server that can be slow to wake and sometimes fails.',
     tagline: 'Find a meeting place that makes the journey fairer for everyone.',
     links: { live: 'https://intouchktakizawa.github.io/Midpoint/', liveLabel: 'Open app', source: gh('Midpoint') },
     stack: ['React', 'Expo', 'Node.js', 'OpenStreetMap'], print: 'midpoint-meeting-map.svg', tint: 'cream'

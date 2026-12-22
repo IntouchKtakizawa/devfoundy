@@ -20,16 +20,16 @@
 <meta name="theme-color" content="#f5f5f3">
 <link rel="icon" href="../assets/prints/mark.svg">
 <link rel="preload" href="../assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/base.css?v=4ddfe901">
+<link rel="stylesheet" href="../assets/css/base.css?v=3b0901b9">
 <link rel="stylesheet" href="../assets/css/product.css?v=02616fac">
-<link rel="stylesheet" href="../assets/music-player.css?v=c9d803f6">
+<link rel="stylesheet" href="../assets/music-player.css?v=ca782026">
 <script src="../assets/music/tracks.js?v=be8f290f" defer></script>
-<script src="../assets/music-player.js?v=b6f20d50" defer></script>
-<script src="../assets/js/i18n.js?v=24e19e33" defer></script>
+<script src="../assets/music-player.js?v=25fd1788" data-full="../assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="../assets/js/i18n.js?v=db638478" defer></script>
 <script src="../assets/js/shell.js?v=128285b8" defer></script>
 <script src="../assets/js/product.js?v=d5d642b0" defer></script>
 <!-- /df:head -->
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"GameApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/foundychess#product","name":"FoundyChess","description":"Import a chess game, review every move with Stockfish on your own device, then practise what went wrong. Puzzles, openings and endgames included.","url":"https://foundychess.is-local.org/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/foundychess","softwareVersion":"0.1","license":"https://spdx.org/licenses/GPL-3.0-or-later.html","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"FoundyChess","item":"https://devfoundy.devfoundy.workers.dev/products/foundychess"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","applicationCategory":"GameApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/foundychess#product","name":"FoundyChess","description":"Import a chess game, review every move with Stockfish on your own device, then practise what went wrong. Puzzles, openings and endgames included.","url":"https://foundychess.is-local.org/","mainEntityOfPage":"https://devfoundy.devfoundy.workers.dev/products/foundychess","softwareVersion":"0.1","license":"https://spdx.org/licenses/GPL-3.0-or-later.html","screenshot":"https://devfoundy.devfoundy.workers.dev/assets/shots/foundychess-1.webp","publisher":{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://devfoundy.devfoundy.workers.dev/projects"},{"@type":"ListItem","position":3,"name":"FoundyChess","item":"https://devfoundy.devfoundy.workers.dev/products/foundychess"}]}]}</script>
 </head>
 <body id="top">
 <!-- df:header -->
@@ -45,8 +45,8 @@
       <a href="../my-story.html">About</a>
     </nav>
     <div class="top-tools">
-      <button class="tool tool-search" type="button" data-palette data-src="../assets/js/palette.js?v=a79f1ddb" data-css="../assets/css/palette.css?v=e3982a3e" data-index="../assets/search.json" aria-haspopup="dialog" aria-label="Search the site" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd>⌘K</kbd></button>
-      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" aria-label="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-search" type="button" data-palette data-src="../assets/js/palette.js?v=b01b6454" data-css="../assets/css/palette.css?v=bebac48f" data-index="../assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
       <a class="btn btn-ink top-cta" href="../contact.html">Contact</a>
       <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
@@ -62,9 +62,10 @@
     <p class="lede">Study your games, practise tactics, and get deeper chess analysis.</p>
     <div class="actions"><a class="btn" href="https://foundychess.is-local.org/" target="_blank" rel="noopener noreferrer">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="https://github.com/IntouchKtakizawa/FoundyChess" target="_blank" rel="noopener noreferrer">Source code <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></div>
     
+    
   </div>
 </header>
-<div class="page stage"><span class="media media-print" style="--field:var(--cream);--vt:product-foundychess"><img src="../assets/prints/chess-knight-board.svg" width="1440" height="600" alt="Illustration of a green chess knight and two pawns on a chessboard" fetchpriority="high" decoding="async"></span></div>
+<div class="page stage"><a class="zoom" href="../assets/shots/foundychess-1.webp" data-zoom data-caption="Every move explained by Stockfish"><span class="media media-shot" style="--field:var(--cream);--vt:product-foundychess"><img src="../assets/shots/foundychess-1-720.webp" srcset="../assets/shots/foundychess-1-720.webp 720w, ../assets/shots/foundychess-1.webp 1440w" sizes="(min-width: 1360px) 1240px, 92vw" width="1440" height="900" alt="FoundyChess analysing an Italian Game after six moves, with Stockfish's best lines, the move list and a written note on the last move." fetchpriority="high" decoding="async"></span></a></div>
 <section class="page overview">
   <p class="lead">Import a game, see the moves that decided it, and practise exactly those. The engine runs on your own device.</p>
   <dl class="sheet"><div><dt>Status</dt><dd><span class="status status-live">Live</span><span class="about">Ready to use today.</span></dd></div><div><dt>Version</dt><dd>0.1</dd></div><div><dt>Licence</dt><dd>GPL-3.0</dd></div><div><dt>Category</dt><dd>Games & worlds</dd></div><div><dt>Built with</dt><dd><ul><li>TypeScript</li><li>Stockfish</li></ul></dd></div></dl>
@@ -72,6 +73,11 @@
 <section class="page part points" aria-labelledby="what">
   <h2 id="what">What it does</h2>
   <div class="part-body"><ul><li><h3>Review a game</h3><p>Every move is classified and explained, with an accuracy from 0 to 100 worked out by a method you can read.</p></li><li><h3>Analyse any position</h3><p>Stockfish 19 shows several lines at once. Add variations and comments, set up a position, and work with FEN and PGN.</p></li><li><h3>Practise your mistakes</h3><p>Turn mistakes from your own games into exercises, alongside calculation practice, opening drills and 21 endgame lessons.</p></li><li><h3>Solve puzzles</h3><p>9,441 puzzles in ten themes, with a daily puzzle, hints and explanations.</p></li><li><h3>Learn openings</h3><p>Search 3,865 named lines by name or ECO code and build a repertoire to practise.</p></li><li><h3>Play</h3><p>Play a friend on the same device or the computer at seven levels.</p></li></ul></div>
+</section>
+<section class="page gallery" aria-labelledby="screens">
+  <h2 id="screens">Screens</h2>
+  <div class="wide" data-count="2"><figure><a class="zoom shot" href="../assets/shots/foundychess-2.webp" data-zoom data-caption="Explore openings by name and result"><img src="../assets/shots/foundychess-2-720.webp" srcset="../assets/shots/foundychess-2-720.webp 720w, ../assets/shots/foundychess-2.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="The FoundyChess opening explorer on the Sicilian Defense, listing named continuations and results by move." loading="lazy" decoding="async"></a><figcaption>Explore openings by name and result</figcaption></figure><figure><a class="zoom shot" href="../assets/shots/foundychess-3.webp" data-zoom data-caption="A new puzzle every day"><img src="../assets/shots/foundychess-3-720.webp" srcset="../assets/shots/foundychess-3-720.webp 720w, ../assets/shots/foundychess-3.webp 1440w" sizes="(min-width: 760px) 46vw, 92vw" width="1440" height="900" alt="A FoundyChess daily puzzle with White to move, a hint button and the current puzzle level." loading="lazy" decoding="async"></a><figcaption>A new puzzle every day</figcaption></figure></div>
+  <div class="tall"><figure><a class="zoom shot" href="../assets/shots/foundychess-m.webp" data-zoom data-caption="Analysis on a phone"><img src="../assets/shots/foundychess-m-390.webp" srcset="../assets/shots/foundychess-m-390.webp 390w, ../assets/shots/foundychess-m.webp 780w" sizes="(min-width: 760px) 300px, 60vw" width="780" height="1688" alt="FoundyChess analysis on a phone, with the board above Stockfish's suggested lines." loading="lazy" decoding="async"></a><figcaption>Analysis on a phone</figcaption></figure></div>
 </section>
 <section class="page part know" aria-labelledby="know">
   <h2 id="know">Good to know</h2>
@@ -86,7 +92,7 @@
   <h2 id="journal">From the journal</h2>
   <div class="part-body"><ul><li><a href="../blog/chess-video-games-and-the-art-of-thinking-ahead.html"><strong>Chess, Video Games, and the Art of Thinking Ahead</strong><time datetime="2026-11-06">6 Nov 2026</time></a></li></ul></div>
 </section>
-<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="foundycanvas.html"><span class="media media-print" style="--field:var(--night-2);--vt:product-foundycanvas"><img src="../assets/prints/canvas-mind-map.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>FoundyCanvas</strong></a><a class="turn" rel="next" href="foundy-flashcards.html"><span class="media media-print" style="--field:var(--wash);--vt:product-foundy-flashcards"><img src="../assets/prints/flashcard-stack.svg" width="1440" height="600" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>Foundy Flashcards</strong></a></nav>
+<nav class="page turns" aria-label="More products"><a class="turn" rel="prev" href="foundycanvas.html"><span class="media media-shot" style="--field:var(--night-2);--vt:product-foundycanvas"><img src="../assets/shots/foundycanvas-1-720.webp" srcset="../assets/shots/foundycanvas-1-720.webp 720w, ../assets/shots/foundycanvas-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Previous</span><strong>FoundyCanvas</strong></a><a class="turn" rel="next" href="foundy-flashcards.html"><span class="media media-shot" style="--field:var(--wash);--vt:product-foundy-flashcards"><img src="../assets/shots/foundy-flashcards-1-720.webp" srcset="../assets/shots/foundy-flashcards-1-720.webp 720w, ../assets/shots/foundy-flashcards-1.webp 1440w" sizes="(min-width: 760px) 44vw, 92vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></span><span class="turn-label">Next</span><strong>Foundy Flashcards</strong></a></nav>
 </main>
 <!-- df:footer -->
 <footer class="foot">

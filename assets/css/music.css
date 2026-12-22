@@ -1,1 +1,49 @@
-/* music */
+/* Music page. The dock and the now-playing view are styled in music-player.css. */
+
+/* Words and controls on the left, the cover as large as the window allows on the right.
+   Both sections share one grid, so the cover can stand beside the page title. */
+.release{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(46vw,calc(100svh - var(--bar) - 7rem)));grid-template-rows:auto 1fr;gap:2.5rem clamp(2rem,6vw,6rem);padding-block:clamp(2rem,4vw,3.5rem) var(--section)}
+.release-intro{display:grid;gap:1.1rem;align-content:start}
+.release-intro .muted{max-width:29rem}
+.release-track{display:contents}
+.release-art{grid-column:2;grid-row:1/3;width:100%;aspect-ratio:1;border-radius:var(--r-3)}
+.release-body{display:grid;gap:1rem;align-content:end;min-width:0}
+.release-meta{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:var(--t-small);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.release-wave,.track-wave{color:var(--orange);--wave-idle:var(--line-2)}
+.release .release-wave{height:84px}
+.release-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem}
+.release-play{min-width:8.5rem}
+.release-play span{align-items:center;gap:.5rem}
+.release-play:not(.is-playing) .mp-when-paused,.release-play.is-playing .mp-when-playing{display:inline-flex}
+.release-play svg,.track-play svg{width:20px;height:20px;fill:currentColor}
+
+.release-list>h2,.release-credits>h2{margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+.track{display:grid;grid-template-columns:48px 112px minmax(0,1.1fr) minmax(0,1.6fr) 3.2rem;align-items:center;gap:clamp(1rem,2.2vw,2rem);padding-block:1rem;border-top:1px solid var(--line)}
+.track:last-child{border-bottom:1px solid var(--line)}
+.track-play{display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--line-2);border-radius:50%;background:transparent;transition:background var(--fast),border-color var(--fast),color var(--fast)}
+.track-play:hover{border-color:var(--ink)}
+.track-play.is-playing{border-color:var(--orange);background:var(--orange);color:var(--on-orange)}
+.track-art{width:100%;aspect-ratio:1;border-radius:var(--r-1)}
+.track-name{min-width:0}
+.track-name h3{transition:color var(--fast)}
+.track-name p{margin-top:.3rem;font-size:var(--t-small);color:var(--ink-2)}
+.track.is-current h3{color:var(--orange-text)}
+.track-time{font-size:var(--t-small);color:var(--ink-2);font-variant-numeric:tabular-nums;text-align:right}
+/* Nothing can play or draw without the script. */
+html:not(.js) :is(.release-wave,.track-wave,.release-actions,.track-play){display:none}
+html:not(.js) .track{grid-template-columns:112px minmax(0,1fr) 3.2rem}
+
+.release-credits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1rem 2rem;padding-block:var(--section)}
+.release-notes{display:grid;gap:.75rem;align-content:start;max-width:38rem}
+.release-credit{font-size:var(--t-lede);font-weight:600;line-height:1.4}
+
+@media(max-width:899px){
+  .release{grid-template:none/minmax(0,1fr);gap:2rem}
+  .release-art{grid-area:auto}
+  .track{grid-template:"art name play" auto "wave wave time" 40px/80px minmax(0,1fr) 48px;gap:.75rem 1rem;padding-block:1.25rem}
+  .track-play{grid-area:play}.track-art{grid-area:art}.track-name{grid-area:name}.track-time{grid-area:time}
+  .track .track-wave{grid-area:wave;height:40px}
+  html:not(.js) .track{grid-template:none/80px minmax(0,1fr) 3.2rem}
+  html:not(.js) .track>*{grid-area:auto}
+  .release-credits{grid-template-columns:minmax(0,1fr)}
+}
