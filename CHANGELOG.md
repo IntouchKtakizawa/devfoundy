@@ -16,6 +16,7 @@
 - Links between pages go straight to the served address instead of through a redirect.
 
 ### Removed
+- The small playable computer in the old homepage hero, with its code puzzle, chord pads and "Surprise me" shortcut. The StageWrite chord demo stays.
 - The styles, scripts and translation files of the previous design. Addresses and links to sections still work.
 
 ## 2.2 (2026-12-22)
