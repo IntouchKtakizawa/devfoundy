@@ -1,0 +1,169 @@
+/* The playable hero computer and the StageWrite chord demo. Pairs with play.js. */
+:is(.play-layer, .play-desk, .play-demo) [hidden], :is(.play-layer, .play-desk)[hidden] { display: none !important; }
+
+/* ---------- Closed: the glass is a button ---------- */
+/* Percentages below are positions in the 680 x 490 illustration. */
+.play-layer {
+  position: absolute; inset: 0 0 auto; aspect-ratio: 680 / 490; container-type: inline-size; pointer-events: none;
+  transform: translate(var(--tilt-x, 0), var(--tilt-y, 0));
+  transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+}
+.play-face { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; }
+.play-layer:is(.is-awake, .is-winking) .play-face,
+.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-face { visibility: visible; }
+.play-eyes { transform: translate(var(--look-x, 0), var(--look-y, 0)); }
+.play-mouth { transform: translate(calc(var(--look-x, 0px) * .4), calc(var(--look-y, 0px) * .4)); }
+.play-eye-wink, .play-grin, .is-winking .play-eye-open { visibility: hidden; }
+.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-smile { visibility: hidden; }
+.play-layer:has(.play-screen:is(:hover, :focus-visible)) .play-grin,
+.is-winking .play-eye-wink { visibility: inherit; }
+
+.play-screen {
+  position: absolute; left: 29.6%; top: 25.8%; width: 29.2%; height: 31.8%;
+  padding: 0; border: 0; border-radius: 9% / 11%; background: transparent; cursor: pointer; pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+.play-layer .play-screen:focus-visible { outline: 3px solid #fff3d8; outline-offset: 2px; box-shadow: 0 0 0 8px #252029; }
+.play-sticker {
+  position: absolute; right: 82%; bottom: 104%; width: max-content; padding: .5rem .62rem;
+  background: #fff3d8; color: #252029; border: 1.5px solid #252029; border-radius: 3px; box-shadow: 3px 3px 0 #252029;
+  font: 600 .72rem/1.2 var(--studio-mono, monospace); letter-spacing: .02em; transform: rotate(-4deg);
+  transition: transform .18s, box-shadow .18s;
+}
+.play-screen:is(:hover, :focus-visible) .play-sticker { transform: rotate(-4deg) translate(-2px, -2px); box-shadow: 5px 5px 0 #252029; }
+
+/* ---------- Open: the desktop, in the illustration's own print colours ---------- */
+.play-open > img { display: none; }
+.play-desk {
+  display: grid; grid-template: minmax(min-content, 1fr) / minmax(0, 1fr); aspect-ratio: 680 / 490; padding: clamp(.45rem, 1.1vw, .8rem);
+  background: #efe1bf; border: 1.5px solid #252029; box-shadow: var(--print-shadow, 5px 5px 0 #252029);
+  color: #fff3d8; transform-origin: 44% 41%;
+}
+[data-theme="dark"] .play-desk { box-shadow: 5px 5px 0 #000; }
+.play-glass {
+  display: flex; flex-direction: column; min-width: 0; overflow: clip;
+  border: clamp(4px, .7vw, 8px) solid #393642; border-radius: 14px;
+  background: repeating-linear-gradient(#263cb3 0 4px, #2236a4 4px 5px);
+}
+.play-bar {
+  display: flex; align-items: center; gap: .6rem; padding: .25rem .35rem .25rem .8rem;
+  background: #fff3d8; color: #252029; border-bottom: 2px solid #252029;
+}
+.play-desk .play-bar-title { flex: 1; min-width: 0; margin: 0; color: inherit; font: 700 .9rem/1.3 var(--studio-display, sans-serif); letter-spacing: -.01em; }
+.play-desk .play-bar-title:focus { outline: none; }
+.play-bar-button {
+  display: inline-flex; align-items: center; gap: .4rem; min-width: 44px; min-height: 44px; padding: .3rem .6rem;
+  border: 0; background: transparent; color: inherit; font: 600 .8rem/1 var(--studio-mono, monospace); cursor: pointer;
+}
+.play-bar-button:first-child { margin-left: -.6rem; }
+.play-bar-button:hover { background: #252029; color: #fff3d8; }
+.play-desk :focus-visible { outline: 3px solid #fff3d8; outline-offset: 2px; }
+.play-desk .play-bar-button:focus-visible { outline-color: #263cb3; outline-offset: -4px; }
+
+.play-view { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: clamp(.6rem, 1.3vw, 1rem); padding: clamp(.8rem, 2vw, 1.4rem); }
+.play-desk :is(.play-help, .play-note, .play-status) { margin: 0; color: #fff3d8; font-size: .92rem; line-height: 1.45; }
+.play-desk .play-note { text-align: center; font-size: .82rem; }
+.play-icons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-block: auto; }
+.play-icon {
+  display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: .7rem .2rem;
+  border: 1.5px solid transparent; border-radius: 3px; background: transparent; color: #fff3d8;
+  font: 600 .88rem/1.25 var(--studio-display, sans-serif); text-align: center; cursor: pointer;
+}
+.play-icon svg { width: clamp(46px, 5.4vw, 74px); height: auto; overflow: visible; filter: drop-shadow(3px 3px 0 #141d5c); }
+.play-icon:hover { background: #fff3d8; color: #252029; border-color: #252029; }
+
+.play-link { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; font-size: .92rem; text-decoration: underline; text-underline-offset: .28em; text-decoration-thickness: 1px; white-space: pre-wrap; }
+.play-link:hover { text-decoration-thickness: 2px; }
+
+/* Play a chord */
+.play-keyboard svg { display: block; width: 100%; height: clamp(58px, 8vw, 104px); }
+.play-keyboard rect { fill: #fff3d8; stroke: #252029; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.play-keyboard rect.is-sharp { fill: #252029; }
+.play-keyboard rect.is-lit { fill: #fb633e; }
+.play-pads { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+.play-pad {
+  display: flex; flex-direction: column; align-items: center; gap: .15rem; min-height: 52px; padding: .45rem .2rem;
+  background: #fff3d8; color: #252029; border: 1.5px solid #252029; border-radius: 3px; cursor: pointer;
+}
+.play-pad strong { font: 700 1.1rem/1.1 var(--studio-display, sans-serif); }
+.play-pad span { font: 600 .75rem/1.2 var(--studio-mono, monospace); }
+.play-pad:hover { background: #cbdf7f; }
+.play-pad.is-current { background: #fb633e; }
+.play-desk .play-status:empty { display: none; }
+
+/* Code puzzle */
+.play-code { border: 1.5px solid #252029; border-radius: 3px; background: #1a1b2b; }
+.play-line {
+  display: flex; align-items: center; gap: .7rem; width: 100%; min-height: 44px; padding: .4rem .7rem;
+  border: 0; background: transparent; color: #fff3d8; text-align: left; cursor: pointer;
+}
+.play-line + .play-line { border-top: 1px solid #ffffff24; }
+.play-line code { padding: 0; background: none; color: inherit; font: 500 clamp(.75rem, 1.05vw, .9rem)/1.4 var(--studio-mono, monospace); overflow-wrap: anywhere; }
+.play-line-number { color: #b9bde6; font: 500 .75rem/1.4 var(--studio-mono, monospace); }
+.play-line:hover { background: #2e3050; }
+.play-desk .play-line:focus-visible { outline-offset: -3px; }
+.play-line.is-right { background: #cbdf7f; color: #252029; }
+.play-line.is-wrong { background: #f898ac; color: #252029; }
+.play-line:is(.is-right, .is-wrong) .play-line-number { color: inherit; }
+
+/* ---------- StageWrite chord demo: follows the page theme ---------- */
+[data-chord-demo] { container-type: inline-size; }
+.play-demo {
+  padding: clamp(1.1rem, 3cqi, 2.2rem); background: var(--tone-fffefa, #fffefa); color: var(--studio-ink, #202d27);
+  border: 1px solid var(--studio-ink, #202d27); border-top-width: 3px;
+}
+.play-demo .play-demo-title { margin: 0 0 1.1rem; font: 700 clamp(1.45rem, 3.4cqi, 2.3rem)/1.1 var(--studio-display, sans-serif); letter-spacing: -.045em; }
+[data-language="ja"] .play-demo .play-demo-title { letter-spacing: -.01em; line-height: 1.3; }
+.play-moods { display: flex; flex-wrap: wrap; gap: .4rem; }
+.play-mood { position: relative; }
+.play-mood input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.play-mood span {
+  display: inline-flex; align-items: center; min-height: 44px; padding: .4rem .95rem;
+  border: 1px solid var(--studio-rule, #dcded4); border-radius: 3px; font-size: .92rem; font-weight: 600;
+  transition: background .18s, border-color .18s, color .18s;
+}
+.play-mood:hover span { border-color: currentColor; }
+.play-mood input:checked + span { background: var(--studio-ink, #202d27); border-color: var(--studio-ink, #202d27); color: var(--studio-paper, #f6f4ee); }
+.play-mood input:focus-visible + span { outline: 3px solid var(--studio-blue, #294a38); outline-offset: 3px; }
+.play-demo .play-key { margin: 1.2rem 0 .5rem; color: var(--tone-657068, #657068); font-size: .92rem; line-height: 1.4; }
+.play-chords { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border: 1px solid var(--studio-ink, #202d27); }
+.play-chord { display: flex; flex-direction: column; gap: .5rem; min-width: 0; padding: clamp(.7rem, 2cqi, 1.2rem); transition: background .12s, color .12s; }
+.play-chord + .play-chord { border-left: 1px solid var(--studio-ink, #202d27); }
+.play-chord strong { font: 700 clamp(1.5rem, 5.4cqi, 3.4rem)/1 var(--studio-display, sans-serif); letter-spacing: -.05em; }
+.play-roman, .play-notes { color: var(--tone-657068, #657068); font: 600 .8rem/1.3 var(--studio-mono, monospace); }
+.play-chord.is-current { background: #fb633e; color: #252029; }
+.play-chord.is-current :is(.play-roman, .play-notes) { color: inherit; }
+.play-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.6rem; margin-top: 1.2rem; }
+.play-actions .play-link { align-self: center; }
+.play-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: .7rem; min-width: 7.6rem; min-height: 47px; padding: .7rem 1.1rem;
+  background: var(--studio-ink, #202d27); color: var(--studio-paper, #f6f4ee); border: 1px solid var(--studio-ink, #202d27); border-radius: 3px;
+  font: 650 .94rem/1.2 var(--studio-display, sans-serif); cursor: pointer; transition: transform .18s, box-shadow .18s;
+}
+.play-toggle:hover { transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--studio-orange, #fb633e); }
+.play-toggle-icon { width: .8rem; height: .85rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.play-toggle.is-playing .play-toggle-icon { clip-path: none; height: .8rem; }
+.play-demo .play-status { min-height: 1.45em; margin: .8rem 0 0; color: var(--tone-657068, #657068); font-size: .9rem; line-height: 1.45; }
+
+/* On a small poster the sticker would run off the left edge, so it starts from there instead. */
+@container (max-width: 500px) {
+  .play-sticker { right: auto; left: -88%; }
+}
+@container (max-width: 520px) {
+  .play-chords { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .play-chord:nth-child(3) { border-left: 0; }
+  .play-chord:nth-child(n + 3) { border-top: 1px solid var(--studio-ink, #202d27); }
+  .play-chord strong { font-size: 1.9rem; }
+}
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .play-desk { animation: play-power-on .28s cubic-bezier(.22, 1, .36, 1); }
+  .play-eyes, .play-mouth { transition: transform .12s steps(3); }
+  .play-icon:hover svg { transform: translateY(-3px); }
+}
+@keyframes play-power-on { from { opacity: 0; transform: scale(.4); } }
+@media (prefers-reduced-motion: reduce) {
+  .play-layer, .play-sticker, .play-mood span, .play-chord, .play-toggle { transition: none; }
+  .play-toggle:hover, .play-screen:is(:hover, :focus-visible) .play-sticker { transform: none; }
+}
