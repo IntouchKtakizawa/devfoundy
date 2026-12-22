@@ -1,6 +1,16 @@
 /* English and Japanese copy for the DevFoundy homepage. */
 (() => {
   const translations = {
+    "Music": "ミュージック",
+    "DevFoundy Music": "DevFoundy ミュージック",
+    "Where technology meets creativity.": "テクノロジーと創造性が出会う場所。",
+    "Original tracks from the same studio that builds the apps and courses.": "アプリや講座をつくる同じスタジオから生まれたオリジナル楽曲。",
+    "Creative Direction — Kenta Takizawa": "クリエイティブディレクション — Kenta Takizawa",
+    "Open DevFoundy Music": "DevFoundy ミュージックを開く",
+    "These tracks were created using AI-assisted music production.": "これらの楽曲は、AIを活用した音楽制作で作られています。",
+    "Gothic metalcore": "ゴシック・メタルコア",
+    "Dark gothic metal": "ダーク・ゴシックメタル",
+    "Dark symphonic metal": "ダーク・シンフォニックメタル",
     "Close": "閉じる",
     "Open app": "アプリを開く",
     "Open beta": "ベータ版を開く",
@@ -52,7 +62,6 @@
 "Frequently asked questions": "よくある質問",
 "01 / About me": "01 / 私について",
 "A little more about me.": "もう少し、私について。",
-"Music": "音楽",
 "Drums, guitar & the songs I keep coming back to.": "ドラム、ギター、何度も聴きたくなる曲。",
 "Music is a big part of my everyday life. I play drums and guitar, and I enjoy both performing and exploring my own musical ideas. I’m especially drawn to alternative rock and bands such as Radiohead, Muse, and Linkin Park, though I also listen to artists like Laufey and Daniel Caesar. A melody, bass line, or drum part can be enough to make a song stick with me. That interest also feeds into StageWrite Studio, my music-writing project.": "音楽は日常の大きな一部です。ドラムとギターを演奏し、パフォーマンスも自分の音楽的なアイデアを試すことも楽しんでいます。特にRadiohead、Muse、Linkin Parkなどのオルタナティブロックが好きですが、LaufeyやDaniel Caesarも聴きます。メロディー、ベースライン、ドラムの一節が心に残ることもあります。この興味は作曲プロジェクトのStageWrite Studioにもつながっています。",
 "Studies": "勉強",

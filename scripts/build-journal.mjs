@@ -299,7 +299,8 @@ posts.forEach(post => {
   let html = setCanonical(post.html, post.path);
 
   const usesTranslations = html.includes('assets/site-language.js');
-  const head = '<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">'
+  const player = '<link rel="stylesheet" href="../assets/music-player.css?v=1"><script src="../assets/music/tracks.js?v=1" defer></script><script src="../assets/music-player.js?v=1" defer></script>';
+  const head = player + '<link rel="alternate" type="application/rss+xml" title="The DevFoundy journal" href="../feed.xml">'
     + `<link rel="stylesheet" href="../assets/journal.css?v=${VERSION.css}">`
     + (usesTranslations ? `<script src="../assets/journal-translations.js?v=${VERSION.translations}" defer></script>` : '');
   html = insertBefore(html, usesTranslations ? '<link rel="stylesheet" href="../assets/site-language.css' : '</head>', block('head', head), post.path);
