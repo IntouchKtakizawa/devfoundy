@@ -1,28 +1,84 @@
 <!DOCTYPE html>
-<html lang="en"><head><script>try{document.documentElement.dataset.language=localStorage.getItem("devfoundy-language")==="ja"?"ja":"en"}catch{document.documentElement.dataset.language="en"}</script><meta charset="utf-8"><script>(()=>{let theme='light';try{const saved=localStorage.getItem('devfoundy-theme');if(saved==='light'||saved==='dark')theme=saved;else if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}catch{if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}document.documentElement.dataset.theme=theme;})();</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><meta name="robots" content="noindex"><meta name="description" content="The address you opened does not match a page on DevFoundy."><title>Page not found — DevFoundy</title><link rel="icon" href="/assets/prints/mark.svg">
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="The address you opened does not match a page on DevFoundy.">
+<title>Page not found — DevFoundy</title>
 <!-- Served for any missing address, at any depth, so every path here starts with a slash. -->
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--tone-f6f4ee);color:var(--tone-202d27);line-height:1.6}a{color:inherit;text-decoration:none}main{flex:1}
-.lost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding:clamp(2rem,5vw,4.5rem) 0}
-.eyebrow{font-weight:700;text-transform:uppercase;color:var(--tone-657068);margin:0}
-h1{margin:.3em 0;font-size:clamp(3.2rem,6.6vw,6.6rem);line-height:.97;letter-spacing:-.075em;font-weight:700}h1 em{font:italic 500 1.08em/.92 var(--studio-serif);letter-spacing:-.07em;color:var(--studio-blue)}html[lang="ja"] h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.15}html[lang="ja"] h1 em{display:inline-block;font-style:normal}
-.lost p:not(.eyebrow){max-width:30rem;margin:0 0 1.8rem;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.55;color:var(--tone-657068)}
-.btn{display:inline-flex;padding:12px 18px;font-weight:600}.lost img{display:block;width:100%;height:auto;border:1.5px solid #252128}
-.next{margin:0 0 clamp(3rem,6vw,5rem);padding:0;list-style:none;border-bottom:1px solid var(--studio-ink)}.next a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;align-items:baseline;gap:4px 24px;padding:20px 0;border-top:1px solid var(--studio-ink)}.next strong{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.05em}.next span{color:var(--tone-657068)}.next a:hover strong{color:var(--studio-blue);text-decoration:underline;text-underline-offset:.16em}
-.next-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-footer{border-top:1px solid;padding:24px 0;font-size:.88rem;color:var(--tone-657068)}
-@media(max-width:760px){.lost{grid-template-columns:1fr}.next a{grid-template-columns:minmax(0,1fr) auto}.next a span:nth-child(2){grid-column:1;grid-row:2}}
-</style><link rel="stylesheet" href="/assets/theme.css?v=2"><script src="/assets/theme.js?v=2" defer></script><link rel="stylesheet" href="/assets/site-language.css?v=3">
-<script>window.devfoundyJournalTranslations={"Page not found — DevFoundy": "ページが見つかりません — DevFoundy", "The address you opened does not match a page on DevFoundy.": "お探しのアドレスに一致するページは、DevFoundyにはありません。", "Skip to content": "本文へ移動", "DevFoundy home": "DevFoundyのホーム", "Menu ☰": "メニュー ☰", "Main navigation": "メインナビゲーション", "Products": "プロダクト", "Projects": "プロジェクト", "Journal": "ジャーナル", "About": "自己紹介", "404 · Page not found": "404 · ページが見つかりません", "Nothing lives at": "ここには", "this address.": "何もありません。", "The link may have a typo, or the page may have moved. The rest of the studio is still open.": "リンクに誤りがあるか、ページが移動した可能性があります。ほかのページは、いつでもご覧いただけます。", "Go to the homepage": "ホームへ戻る", "Where to go next": "次に見るページ", "Cream desktop computer with a smiling blue screen, a keyboard and a mouse": "青い画面に笑顔を映したクリーム色のデスクトップパソコンと、キーボード、マウスのイラスト", "Apps, music tools and experiments you can open or read about.": "実際に試せるアプリや音楽ツール、実験的な作品の紹介。", "Notes on code, music, games and making things.": "コード、音楽、ゲーム、ものづくりについての記録。", "Free courses in programming, AI and computer science.": "プログラミング、AI、コンピューターサイエンスの無料講座。", "DevFoundy · Created by Kenta": "DevFoundy · Kenta制作"};</script><script src="/assets/site-language.js?v=7" defer></script><link rel="stylesheet" href="/assets/music-player.css?v=1"><script src="/assets/music/tracks.js?v=2" defer></script><script src="/assets/music-player.js?v=2" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header><div class="wrap nav"><a class="brand" href="/" aria-label="DevFoundy home">DevFoundy<span>.</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button><nav id="navigation" aria-label="Main navigation">
-  <a href="/#ecosystem">Products</a>
-  <a href="/projects.html">Projects</a>
-  <a href="/music.html">Music</a>
-  <a href="/journal.html">Journal</a>
-  <a href="/#about">About</a>
-  <a href="https://devfoundyacadamy.is-cool.dev/">Academy</a>
-  <a class="nav-cta" href="/#contact">Get in touch</a>
-</nav><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div></header>
-<main id="main" class="wrap"><section class="lost" aria-labelledby="lost-title"><div><p class="eyebrow">404 · Page not found</p><h1 id="lost-title">Nothing lives at <em>this address.</em></h1><p>The link may have a typo, or the page may have moved. The rest of the studio is still open.</p><a class="btn" href="/">Go to the homepage</a></div><img src="/assets/prints/desktop.svg" width="680" height="490" alt="Cream desktop computer with a smiling blue screen, a keyboard and a mouse"></section>
-<h2 class="next-title" id="next-title">Where to go next</h2><ul class="next" aria-labelledby="next-title"><li><a href="/projects.html"><strong>Projects</strong><span>Apps, music tools and experiments you can open or read about.</span><span aria-hidden="true">→</span></a></li><li><a href="/journal.html"><strong>Journal</strong><span>Notes on code, music, games and making things.</span><span aria-hidden="true">→</span></a></li><li><a href="https://devfoundyacadamy.is-cool.dev/"><strong>Academy</strong><span>Free courses in programming, AI and computer science.</span><span aria-hidden="true">↗</span></a></li></ul></main>
-<footer><div class="wrap">DevFoundy · Created by Kenta</div></footer><script>const menu=document.querySelector('.menu'),nav=document.getElementById('navigation');const setMenu=open=>{menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)};menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',event=>{if(event.target.closest('a'))setMenu(false)});document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});</script></body></html>
+<!-- df:head css="pages" -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('/',l.href).href,page:'404'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>{D.bad=1;return{}}))).then(a=>{if(D.bad)D.bad=D.dict=0;return Object.assign({},...a)});if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<link rel="icon" href="/assets/prints/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=20dfdbb7">
+<link rel="stylesheet" href="/assets/css/pages.css?v=fbcc8208">
+<link rel="stylesheet" href="/assets/music-player.css?v=b72ac8f1">
+<script src="/assets/music/tracks.js?v=be8f290f" defer></script>
+<script src="/assets/music-player.js?v=25fd1788" data-full="/assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="/assets/js/i18n.js?v=cffa3f8b" defer></script>
+<script src="/assets/js/shell.js?v=0715ac66" defer></script>
+<!-- /df:head -->
+</head>
+<body><!-- df:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-top>
+  <div class="page top-in">
+    <a class="brand" href="/" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+    <nav class="top-nav" id="navigation" aria-label="Main navigation">
+      <a href="/projects">Products</a>
+      <a href="https://devfoundyacadamy.is-cool.dev/">Academy <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a>
+      <a href="/journal">Journal</a>
+      <a href="/music">Music</a>
+      <a href="/my-story">About</a>
+      <a class="nav-contact" href="/contact">Contact</a>
+    </nav>
+    <div class="top-tools">
+      <button class="tool tool-search" type="button" data-palette data-src="/assets/js/palette.js?v=bc3d32af" data-css="/assets/css/palette.css?v=855d4a7d" data-index="/assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
+      <a class="btn btn-ink top-cta" href="/contact">Contact</a>
+      <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /df:header -->
+<main id="main" class="page">
+<section class="lost" aria-labelledby="lost-title">
+<div class="lost-words"><h1 id="lost-title">Nothing lives at this address.</h1>
+<p class="lede">The link may have a typo, or the page may have moved. The rest of the studio is still open.</p>
+<div class="lost-actions"><button class="btn needs-js" type="button" id="lost-search">Search the site</button><a class="btn btn-line" href="/">Go to the homepage</a></div></div>
+<svg class="spoke-art" viewBox="6 4 62 40" aria-hidden="true"><g transform="translate(26 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/><path d="M-3-18h6v18h-6z" transform="rotate(225)"/></g><path class="fallen" d="M-3-9h6v18h-6z"/><path class="ground" d="M6 42.25h62"/></svg>
+</section>
+<nav class="lost-next" aria-labelledby="next-title"><h2 class="sr" id="next-title">Where to go next</h2>
+<ul>
+<li><a href="/projects"><strong>Products</strong><span>Apps, music tools and experiments you can open or read about.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+<li><a href="https://devfoundyacadamy.is-cool.dev/"><strong>Academy</strong><span>Free courses in programming, AI and computer science.</span><svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li>
+<li><a href="/journal"><strong>Journal</strong><span>Notes on code, music, games and making things.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+<li><a href="/contact"><strong>Contact</strong><span>Tell me about a page that should be here, or ask me anything else.</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+</ul></nav>
+<script>document.getElementById('lost-search').addEventListener('click',()=>document.querySelector('[data-palette]').click())</script>
+</main>
+<!-- df:footer -->
+<footer class="foot">
+  <div class="page">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+        <p>An independent software studio in Bangkok, run by Kenta Takizawa. Built out of curiosity.</p>
+        <a class="foot-mail" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>
+      </div>
+      <nav aria-labelledby="foot-products"><h2 id="foot-products">Products</h2><ul><li><a href="/products/stagewrite">StageWrite Studio</a></li><li><a href="/products/academy">DevFoundy Academy</a></li><li><a href="/products/foundycanvas">FoundyCanvas</a></li><li><a href="/products/foundychess">FoundyChess</a></li><li><a href="/products/foundy-flashcards">Foundy Flashcards</a></li><li><a href="/products/sleeve">Sleeve</a></li><li><a href="/products/kineticform">KineticForm</a></li><li><a href="/products/foundyfit">FoundyFit</a></li><li><a href="/projects">See all products</a></li></ul></nav>
+      <nav aria-labelledby="foot-studio"><h2 id="foot-studio">The studio</h2><ul><li><a href="/my-story">My story</a></li><li><a href="/journal">Journal</a></li><li><a href="/music">Music</a></li><li><a href="/changelog">Changelog</a></li><li><a href="/resources">Resources</a></li><li><a href="/#services">Website services</a></li><li><a href="/#support">Support DevFoundy</a></li></ul></nav>
+      <nav aria-labelledby="foot-connect"><h2 id="foot-connect">Connect</h2><ul><li><a href="/contact">Contact</a></li><li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer">Discord <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="/feed.xml">RSS feed</a></li></ul></nav>
+    </div>
+    <div class="foot-end">
+      <p>© 2026 DevFoundy. Created by Kenta.</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </div>
+</footer>
+<!-- /df:footer --></body></html>

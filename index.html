@@ -1,577 +1,400 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<script>
-(() => {
-  const oldProjectPath = /^\/DevFoundy(?:\/|$)/i;
-  if (location.hostname !== 'devfoundy.github.io' || !oldProjectPath.test(location.pathname)) return;
-
-  const destination = new URL('https://devfoundy.devfoundy.workers.dev/');
-  destination.pathname = location.pathname.replace(oldProjectPath, '/');
-  destination.search = location.search;
-  destination.hash = location.hash;
-  location.replace(destination.href);
-})();
-</script><script>(()=>{try{if(localStorage.getItem("devfoundy-language")==="ja")document.documentElement.dataset.language="ja";}catch{}})();</script><script>(()=>{let theme='light';try{const saved=localStorage.getItem('devfoundy-theme');if(saved==='light'||saved==='dark')theme=saved;else if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}catch{if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}document.documentElement.dataset.theme=theme;})();</script><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="DevFoundy by Kenta — independent projects, custom websites, and a story that includes co-founding a tutoring website. Discover the person behind the work.">
-<meta name="theme-color" content="#faf8f1"><meta property="og:title" content="DevFoundy — Built with purpose."><meta property="og:description" content="Custom websites, independent projects, and a curiosity for building what comes next."><meta property="og:type" content="website">
-<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An independent software studio in Bangkok, run by Kenta Takizawa. Music tools, free courses, and apps for chess, planning, study and fitness.">
+<!-- df:home-jsonld -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/","logo":"https://devfoundy.devfoundy.workers.dev/assets/icon-180.png","email":"devfoundy@gmail.com","description":"An independent software studio in Bangkok, run by Kenta Takizawa.","founder":{"@type":"Person","@id":"https://devfoundy.devfoundy.workers.dev/my-story#kenta","name":"Kenta Takizawa","url":"https://devfoundy.devfoundy.workers.dev/my-story"},"sameAs":["https://www.youtube.com/@Devfoundy","https://www.instagram.com/devfoundy/","https://github.com/DevFoundy"]},{"@type":"WebSite","@id":"https://devfoundy.devfoundy.workers.dev/#website","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"},"inLanguage":["en","ja"]},{"@type":"ItemList","name":"DevFoundy products","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","applicationCategory":"MultimediaApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/stagewrite#product","name":"StageWrite Studio","description":"A songwriting studio for phone and desktop. Generate chord progressions, edit and lock chords, add a backing band, and export MIDI. No account needed.","url":"https://devfoundy.devfoundy.workers.dev/products/stagewrite","sameAs":"https://stagewrite.is-local.org/","softwareVersion":"2.0","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"@id":"https://devfoundy.devfoundy.workers.dev/products/academy#product","name":"DevFoundy Academy","description":"Free courses in AI, programming, computer science and creative technology, with code exercises, explained answers and a capstone project in every course.","url":"https://devfoundy.devfoundy.workers.dev/products/academy","sameAs":"https://devfoundyacadamy.is-cool.dev/","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"@id":"https://devfoundy.devfoundy.workers.dev/products/foundycanvas#product","name":"FoundyCanvas","description":"Brainstorm on an infinite canvas, turn ideas into tasks, and plan on a board or list. Free, open source and usable without an account.","url":"https://devfoundy.devfoundy.workers.dev/products/foundycanvas","sameAs":"https://foundycanvas.is-a-fullstack.dev/app/","softwareVersion":"0.1","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","applicationCategory":"GameApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/foundychess#product","name":"FoundyChess","description":"Import a chess game, review every move with Stockfish on your own device, then practise what went wrong. Puzzles, openings and endgames included.","url":"https://devfoundy.devfoundy.workers.dev/products/foundychess","sameAs":"https://foundychess.is-local.org/","softwareVersion":"0.1","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"@id":"https://devfoundy.devfoundy.workers.dev/products/foundy-flashcards#product","name":"Foundy Flashcards","description":"A free flashcard app with spaced repetition and six study modes. Import notes from Word, PDF or CSV and study offline, with or without an account.","url":"https://devfoundy.devfoundy.workers.dev/products/foundy-flashcards","sameAs":"https://foundyflashcards.is-local.org/","softwareVersion":"1.1","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","applicationCategory":"MultimediaApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/sleeve#product","name":"Sleeve","description":"Rate songs and albums from 0 to 10, keep notes, and look back on what you listened to. Sleeve needs no account and keeps your ratings in your browser.","url":"https://devfoundy.devfoundy.workers.dev/products/sleeve","sameAs":"https://sleeve.is-local.org/","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","applicationCategory":"HealthApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"@id":"https://devfoundy.devfoundy.workers.dev/products/kineticform#product","name":"KineticForm","description":"A workout planner that logs sets, reps and weight, runs your rest timer and keeps your history on your device. Open source, with no account or subscription.","url":"https://devfoundy.devfoundy.workers.dev/products/kineticform","sameAs":"https://kineticform.is-cool.dev/","softwareVersion":"1.3","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}},{"@type":"ListItem","position":8,"item":{"@type":"SoftwareApplication","applicationCategory":"HealthApplication","operatingSystem":"Web browser","@id":"https://devfoundy.devfoundy.workers.dev/products/foundyfit#product","name":"FoundyFit","description":"Track workouts and activities, plan your week and keep a private wellness journal, in English, Japanese or Thai. Everything stays on your device.","url":"https://devfoundy.devfoundy.workers.dev/products/foundyfit","sameAs":"https://intouchktakizawa.github.io/FoundyFit/","softwareVersion":"1.1","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"}}}]}]}</script>
+<!-- /df:home-jsonld -->
+<title>DevFoundy — An independent software studio in Bangkok</title>
+<!-- df:social -->
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="DevFoundy">
-<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og-devfoundy.jpg">
+<meta property="og:title" content="DevFoundy — An independent software studio in Bangkok">
+<meta property="og:description" content="An independent software studio in Bangkok, run by Kenta Takizawa. Music tools, free courses, and apps for chess, planning, study and fitness.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DevFoundy — Built out of curiosity.">
+<meta property="og:image:alt" content="DevFoundy, an independent software studio in Bangkok, beside the orange asterisk mark">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devfoundy.devfoundy.workers.dev/#org","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/","logo":"https://devfoundy.devfoundy.workers.dev/assets/prints/mark.svg","email":"devfoundy@gmail.com","founder":{"@type":"Person","name":"Kenta Takizawa"},"sameAs":["https://www.youtube.com/@Devfoundy","https://www.instagram.com/devfoundy/","https://github.com/DevFoundy"]},{"@type":"WebSite","name":"DevFoundy","url":"https://devfoundy.devfoundy.workers.dev/","publisher":{"@id":"https://devfoundy.devfoundy.workers.dev/#org"},"inLanguage":["en","ja"]},{"@type":"ItemList","name":"DevFoundy products","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy Academy","url":"https://devfoundyacadamy.is-cool.dev/"},{"@type":"ListItem","position":2,"name":"StageWrite Studio","url":"https://stagewrite.is-local.org/"},{"@type":"ListItem","position":3,"name":"FoundyCanvas","url":"https://foundycanvas.is-a-fullstack.dev/"},{"@type":"ListItem","position":4,"name":"Foundy Flashcards","url":"https://foundyflashcards.is-local.org/"},{"@type":"ListItem","position":5,"name":"FoundyFit"},{"@type":"ListItem","position":6,"name":"Sleeve","url":"https://sleeve.is-local.org/"},{"@type":"ListItem","position":7,"name":"KineticForm","url":"https://kineticform.is-cool.dev/"},{"@type":"ListItem","position":8,"name":"FoundyChess","url":"https://foundychess.is-local.org/"}]}]}</script>
-<title>DevFoundy — Kenta’s story, projects & custom websites</title>
-<link rel="icon" href="assets/prints/mark.svg">
-<style>
-:root{--paper:var(--tone-f6f4ee);--ink:var(--tone-202d27);--muted:var(--tone-657068);--line:var(--tone-dcded4);--green:var(--tone-294a38);--lime:var(--tone-d9edac);--white:var(--tone-fffefa);--radius:20px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tone-719a43);outline-offset:5px}::selection{background:var(--lime)}.wrap{max-width:1200px;margin:auto;padding:0 40px}header{position:sticky;top:0;z-index:50;background:var(--tone-f6f4eef2);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{height:90px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Manrope,sans-serif;font-size:28px;letter-spacing:-1.8px;font-weight:800}.brand span{color:var(--tone-779855)}nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}.nav-cta,.btn{display:inline-flex;justify-content:center;align-items:center;gap:20px;border:1px solid var(--green);background:var(--green);color:var(--white);border-radius:7px;padding:13px 22px;font-size:13px;font-weight:600;transition:transform .2s,background .2s}.btn:hover,.nav-cta:hover{background:var(--tone-3d604b);transform:translateY(-2px)}.btn.light{color:var(--ink);background:transparent;border-color:var(--tone-b8c1b4)}.btn.light:hover{background:var(--tone-e9ecdf)}.arrow{font-size:20px;line-height:1}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.hero{padding:80px 0 70px;display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:center}.available{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--tone-d7ddcd);border-radius:30px;padding:7px 13px;font-size:11px}.dot{width:7px;height:7px;display:inline-block;background:var(--tone-72944d);border-radius:100%;box-shadow:0 0 0 4px var(--tone-e9eddf)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(48px,5.7vw,76px);letter-spacing:-4px;line-height:1.07;font-weight:650;margin:24px 0}h1 em{font-style:normal;color:var(--tone-668052)}h1 .wave{font-size:33px;vertical-align:middle;letter-spacing:0}.hero-copy>p{color:var(--muted);max-width:435px;font-size:15px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.hero-note{display:flex;gap:14px;align-items:center;margin-top:32px;font-size:11px;color:var(--muted)}.tiny-line{width:30px;height:1px;background:#a5b19a}.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;padding:22px 0;font-size:11px;letter-spacing:1px;font-weight:600}.strip span{display:flex;align-items:center;gap:10px}.strip i{font-style:normal;color:var(--tone-91a577)}.section{padding:90px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:36px}h2{font-size:clamp(32px,3.6vw,46px);line-height:1.18;letter-spacing:-1.8px;font-weight:600;margin:13px 0 0}.section-head>p{max-width:330px;margin:0;color:var(--muted);font-size:13px}.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px}.about-intro{font-size:23px;line-height:1.65;letter-spacing:-.5px}.about-text p{font-size:14px;color:var(--muted);line-height:1.9}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.chip{font-size:10px;border:1px solid var(--tone-cdd5c5);border-radius:20px;padding:5px 12px}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.project{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}.project-art{height:240px;padding:30px 40px 0;overflow:hidden;position:relative}.project-art.tutor{background:var(--tone-e2e9d8)}.mini-browser{height:240px;background:var(--tone-fffefa);border-radius:9px;box-shadow:0 12px 30px #384a3020;transform:rotate(-4deg);padding:15px 21px}.mini-nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--tone-e7e9e1);padding-bottom:12px;font-size:9px}.mini-nav b{font-size:13px}.mini-content{padding:24px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:15px}.mini-content strong{font-family:Georgia,serif;font-size:27px;line-height:1.1;font-weight:400}.mini-content small{display:block;font-size:8px;color:var(--tone-7b8771);margin-top:10px}.mini-button{display:inline-block;background:var(--green);color:white;padding:6px 12px;border-radius:4px;font-size:7px;margin-top:12px}.book{display:flex;align-items:center;justify-content:center;background:var(--tone-e7eddc);border-radius:50% 50% 10% 10%;font-size:53px}.art-label{position:absolute;bottom:12px;right:16px;font-size:9px;background:var(--tone-fffefaec);padding:3px 8px;border-radius:10px;color:var(--tone-687460)}.project-art.lab{background:var(--tone-e6e2da);display:flex;justify-content:center;align-items:center;padding:20px}.terminal{width:80%;background:#293b32;transform:rotate(4deg);border-radius:10px;box-shadow:0 12px 30px #384a3020;padding:17px;color:#dae5d2;font:11px/2 monospace}.terminal .dots{letter-spacing:3px;color:#adbd9a;margin-bottom:18px}.terminal .dim{color:#a2b392}.terminal .lime{color:#d5eea4}.project-body{padding:26px 28px}.project-tag{font-size:9px;letter-spacing:1.6px;text-transform:uppercase;color:var(--tone-768365)}.project h3{font-size:24px;letter-spacing:-.8px;margin:9px 0}.project p{font-size:13px;color:var(--muted);margin-bottom:20px}.text-link{font-size:12px;font-weight:600;display:inline-flex;gap:16px;align-items:center;border-bottom:1px solid var(--tone-adb99f);padding-bottom:4px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{padding:27px 0;border-top:1px solid var(--tone-bfc9b6)}.service-num{font-size:11px;color:var(--tone-7d8b71)}.service h3{font-size:21px;letter-spacing:-.6px;margin:25px 0 12px}.service p{font-size:13px;color:var(--muted);line-height:1.8}.service ul{padding:0;list-style:none;font-size:11px;line-height:2.4;color:var(--tone-53624f)}.service li:before{content:'↗';margin-right:9px;color:var(--tone-78915f)}.process{display:flex;gap:20px;align-items:center;font-size:11px;color:var(--muted);border-top:1px dashed var(--tone-ccd3c3);padding-top:24px;margin-top:18px}.process b{color:var(--ink);font-weight:500}.shop{background:var(--tone-e9eddf);border:1px solid var(--tone-d9dfce);border-radius:var(--radius);padding:40px;display:grid;grid-template-columns:1fr 1.25fr;gap:60px}.shop h3{font-size:30px;font-weight:600;letter-spacing:-1px;line-height:1.25;margin:16px 0}.shop p{font-size:13px;color:var(--muted)}.shop-item{padding:20px 0;border-bottom:1px solid var(--tone-cbd4bd);display:flex;align-items:center;gap:20px}.shop-item:first-child{padding-top:0}.shop-item:last-child{border-bottom:0;padding-bottom:0}.product-icon{background:var(--white);border:1px solid var(--tone-dbe1ce);border-radius:10px;width:58px;height:65px;flex-shrink:0;display:grid;place-items:center;font-family:Georgia,serif;font-size:27px;color:var(--green)}.shop-item h4{margin:0 0 4px;font-size:14px}.shop-item p{font-size:11px;margin:0}.shop-item a{font-size:20px;margin-left:auto;padding:10px}.status{display:inline-block;font-size:9px;letter-spacing:.4px;border:1px solid var(--tone-c3cdb5);padding:3px 8px;border-radius:20px;margin-bottom:8px}.faq{max-width:800px;margin:auto}details{border-bottom:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:20px}summary:after{content:'+';color:var(--tone-70875a);font-size:20px}details[open] summary:after{content:'−'}details p{font-size:13px;color:var(--muted);margin:15px 0 0;max-width:650px}.contact{padding:85px 0}.contact-panel{background:var(--green);color:var(--white);border-radius:24px;padding:54px;display:grid;grid-template-columns:1fr 1.1fr;gap:60px}.contact-panel h2{font-size:46px;margin:18px 0;line-height:1.12}.contact-panel h2 em{font-style:normal;color:var(--lime)}.contact-panel p{font-size:13px;color:#c5d2c6}.contact-list{display:grid;gap:12px;align-content:center}.contact-link{border:1px solid var(--tone-708773);border-radius:9px;padding:17px;display:flex;align-items:center;gap:14px;transition:background .2s}.contact-link:hover{background:#ffffff0e}.contact-link svg{width:25px;height:25px;flex-shrink:0}.contact-link small{display:block;font-size:9px;color:#bdcdbd;margin-bottom:3px}.contact-link strong{font-size:12px;font-weight:500;overflow-wrap:anywhere}.contact-link .arrow{margin-left:auto}footer{padding:26px 0;border-top:1px solid var(--line)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-inner p{font-size:10px;color:var(--muted);margin:0}.footer-inner>a:last-child{font-size:10px}.menu{display:none}nav a:hover{color:var(--tone-718653)}nav .nav-cta:hover{color:white}
-@media(min-width:1500px){.hero{padding-top:100px;padding-bottom:100px}}@media(max-width:900px){.wrap{padding:0 26px}.hero{gap:30px}.studio{min-height:400px}.monogram{width:170px;height:170px;font-size:150px}.float.one{right:10px}.float.two{left:10px}.orbit{width:280px;height:280px}h1{letter-spacing:-2.8px}.about-grid{gap:40px}.shop{gap:30px}.contact-panel{gap:30px;padding:35px}.contact-panel h2{font-size:37px}nav{gap:19px}.project-art{padding-left:25px;padding-right:25px}}@media(max-width:680px){html{scroll-padding-top:80px}.wrap{padding:0 22px}.nav{height:74px}.brand{font-size:25px}.menu{display:block;border:1px solid var(--tone-bac5b1);border-radius:6px;background:transparent;padding:7px 12px;font-size:12px}nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);padding:22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}nav.open{display:flex}.hero{grid-template-columns:1fr;padding:45px 0;gap:40px}h1{font-size:56px;margin:22px 0;letter-spacing:-3px}.hero-copy>p{font-size:14px}.studio{min-height:360px}.float.one{top:75px;right:24px}.float.two{bottom:100px;left:24px}.float.three{bottom:52px;right:24px}.strip{display:grid;grid-template-columns:1fr 1fr;font-size:9px;gap:15px}.section{padding:58px 0}.section-head{display:block;margin-bottom:28px}.section-head>p{margin-top:20px}.about-grid,.work-grid,.shop,.contact-panel{grid-template-columns:1fr;gap:26px}.about-intro{font-size:21px;margin-bottom:0}.services{grid-template-columns:1fr;gap:8px}.service{padding:20px 0}.service h3{margin:12px 0}.service ul{display:flex;gap:5px 18px;flex-wrap:wrap}.process{flex-wrap:wrap;gap:10px 15px}.shop{padding:25px}.shop h3{font-size:27px}.contact{padding:58px 0}.contact-panel{padding:28px 23px}.contact-panel h2{font-size:38px}.contact-panel p{margin-bottom:0}.contact-link{padding:14px 12px;gap:10px}.contact-link strong{font-size:11px}.footer-inner{flex-wrap:wrap}.footer-inner p{order:3;flex-basis:100%}.project-art{height:220px}.project-body{padding:24px}.contact-panel .eyebrow{font-size:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.biography-hero{grid-template-columns:1.2fr 1fr;align-items:start;gap:70px}.biography-hero h1{font-size:clamp(50px,5.4vw,72px)}.biography-hero .hero-copy>p{max-width:520px;font-size:14px}.biography-hero .hero-copy>.hero-introduction{font-size:16px;color:var(--ink);line-height:1.8}.bio-profile{padding:34px 0 10px 34px;border-left:1px solid var(--tone-cbd3c1);margin-top:10px}.bio-profile h2{font-size:38px;line-height:1.2;margin:22px 0;letter-spacing:-1.6px}.bio-profile>p{font-size:14px;line-height:1.85;color:var(--muted)}.profile-facts{margin:25px 0 29px}.profile-facts>div{padding:15px 0;border-top:1px solid var(--line)}.profile-facts dt{font-size:12px;font-weight:700;margin-bottom:5px}.profile-facts dd{margin:0;color:var(--muted);font-size:12px;line-height:1.8}.biography-note{margin-top:32px;border-left:2px solid var(--tone-91a577);padding:4px 0 4px 20px;max-width:340px}.biography-note p{font-size:13px;line-height:1.85;color:var(--muted);margin:12px 0 0}.story-chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:48px;padding-top:30px;border-top:1px solid var(--line)}.story-chapters h3{font-size:20px;font-weight:600;letter-spacing:-.5px;margin:14px 0 10px}.story-chapters p{font-size:13px;line-height:1.85;color:var(--muted);margin:0}.brand{letter-spacing:-1.3px;font-size:26px}@media(max-width:900px){.biography-hero{gap:35px}.bio-profile{padding-left:25px}.bio-profile h2{font-size:31px}.brand{font-size:23px}nav{gap:16px}}@media(max-width:680px){.biography-hero{grid-template-columns:1fr;gap:35px}.biography-hero h1{font-size:clamp(43px,12vw,60px);letter-spacing:-2.6px}.bio-profile{margin:0;padding:28px 0 0;border-left:0;border-top:1px solid var(--tone-cbd3c1)}.bio-profile h2{font-size:34px}.story-chapters{grid-template-columns:1fr;gap:28px;margin-top:32px}.biography-note{max-width:none}.brand{font-size:24px}.biography-hero .hero-copy>.hero-introduction{font-size:15px}}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.blog-post{display:flex;flex-direction:column;border-top:2px solid var(--tone-a3b493);padding:23px 0 0}.blog-meta{display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--tone-71815f)}.blog-meta span:last-child{font-size:9px;border:1px solid var(--tone-d1dac7);padding:2px 8px;border-radius:20px}.blog-post h3{font-size:24px;font-weight:600;line-height:1.3;letter-spacing:-.7px;margin:25px 0 15px}.blog-post p{font-size:13px;line-height:1.85;color:var(--muted);margin-bottom:24px}.blog-post .text-link{align-self:start;margin-top:auto}.blog-note{font-size:11px;color:var(--muted);margin-top:30px}nav{gap:24px}@media(max-width:900px){nav{gap:13px}.blog-grid{gap:20px}.blog-post h3{font-size:21px}}@media(max-width:680px){.blog-grid{grid-template-columns:1fr;gap:34px}.blog-post h3{font-size:24px;margin-top:19px}nav{gap:18px}}
-.published-post h3 a:hover{color:var(--tone-668052)}.published-post .blog-meta span:last-child{border:0;padding:0;font-size:10px}
-.journal-nav{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--tone-9cab8a);background:var(--tone-e4edda);padding:9px 14px;border-radius:7px;color:var(--tone-294a38);font-weight:700}.journal-nav:hover{background:var(--tone-d9e6c8);color:var(--tone-294a38)}.journal-hero{background:var(--tone-e4edda);border-color:var(--tone-a9bb98);color:var(--tone-294a38)}.journal-hero:hover{background:var(--tone-d9e6c8);color:var(--tone-294a38)}.hero .actions{gap:10px}.hero .actions .btn{padding:12px 17px}nav{gap:18px}@media(max-width:900px){nav{gap:10px}.journal-nav{padding:8px 10px}}@media(max-width:680px){nav{gap:18px}.journal-nav{justify-content:center;padding:12px}.hero .actions .btn{flex:1 1 auto}.footer-inner .text-link{font-size:11px}}
-
-/* A short curtain between the portfolio and the personal story. */
-.story-curtain{position:fixed;inset:0;z-index:200;background:var(--tone-294a38);color:var(--tone-f6f4ee);display:grid;place-items:center;pointer-events:none;visibility:hidden;clip-path:inset(100% 0 0 0)}.story-curtain span{font-family:'Manrope',sans-serif;font-size:clamp(28px,5vw,54px);font-weight:500;letter-spacing:-1.5px;opacity:0;transform:translateY(12px)}.story-departure .story-curtain{visibility:visible;pointer-events:auto;animation:story-cover 420ms cubic-bezier(.76,0,.24,1) forwards}.story-departure .story-curtain span{animation:story-title 230ms ease 150ms forwards}.story-arrival .story-curtain{visibility:visible;clip-path:inset(0);animation:story-uncover 480ms cubic-bezier(.76,0,.24,1) 70ms both}.story-arrival .story-curtain span{opacity:1;transform:none;animation:story-title-out 180ms ease both}.story-arrival main{animation:story-content 650ms cubic-bezier(.2,.7,.2,1) 140ms both}@keyframes story-cover{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}@keyframes story-uncover{from{clip-path:inset(0)}to{clip-path:inset(0 0 100% 0)}}@keyframes story-title{to{opacity:1;transform:translateY(0)}}@keyframes story-title-out{to{opacity:0;transform:translateY(-8px)}}@keyframes story-content{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.story-curtain{display:none!important}.story-arrival main{animation:none!important}}
-
-.contact-link>span:not(.arrow){min-width:0}
-.language-picker{position:relative;flex:0 0 auto}.language-toggle{display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--tone-b8c1b4);border-radius:9px;background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}.language-toggle:hover,.language-toggle[aria-expanded="true"]{background:var(--tone-e9ecdf);border-color:var(--green)}.language-toggle svg{width:20px;height:20px}.language-menu{position:absolute;z-index:90;top:calc(100% + 10px);right:0;width:190px;padding:7px;border:1px solid var(--tone-cdd5c5);border-radius:13px;background:var(--paper);box-shadow:0 14px 36px #203a2b22}.language-menu[hidden]{display:none}.language-menu-title{padding:8px 11px 6px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.08em}.language-option{display:flex;align-items:center;gap:10px;width:100%;padding:10px 11px;border:0;border-radius:8px;background:transparent;color:var(--ink);text-align:left;font-size:13px;cursor:pointer}.language-option:hover,.language-option[aria-current="true"]{background:var(--tone-e9ecdf)}.language-option .language-check{margin-left:auto;color:var(--green);visibility:hidden}.language-option[aria-current="true"] .language-check{visibility:visible}html[lang="ja"] body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}html[lang="ja"] .eyebrow{text-transform:none;letter-spacing:.08em}@media(max-width:900px){.nav{gap:10px}html[lang="ja"] .nav nav{gap:9px}}@media(max-width:680px){.language-picker{margin-left:auto}.nav{gap:9px}}
-.sakura-fall{position:fixed;inset:0;z-index:160;pointer-events:none;overflow:hidden}.sakura-blossom{position:absolute;top:0;left:var(--x);width:var(--size);height:var(--size);opacity:0;animation:sakura-fall var(--duration) linear var(--delay) both}.sakura-blossom svg{display:block;width:100%;height:100%;filter:drop-shadow(0 2px 2px #6d3c4a35)}@keyframes sakura-fall{0%{opacity:0;transform:translate3d(0,-50px,0) rotate(0)}8%{opacity:.95}85%{opacity:.95}100%{opacity:0;transform:translate3d(var(--drift),calc(100vh + 60px),0) rotate(var(--spin))}}@media(prefers-reduced-motion:reduce){.sakura-fall{display:none}}
-.about-personal-intro{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-bottom:40px}.about-personal-intro>p:last-child,.about-interest p{font-size:14px;line-height:1.9;color:var(--muted)}.about-interests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.about-interest{padding:30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}.about-interest h3{font-size:23px;line-height:1.4;letter-spacing:-.6px;margin:16px 0}.about-interest p{margin-bottom:0}@media(max-width:680px){.about-personal-intro,.about-interests{grid-template-columns:1fr;gap:20px}.about-interest{padding:24px}.about-personal-intro{margin-bottom:28px}}
-
-/* Community support */
-.community-support { padding-block: clamp(2.5rem,5vw,5rem); scroll-margin-top: 6rem; }
-.community-support-panel { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:clamp(1.5rem,4vw,4rem); border:1px solid var(--studio-ink); padding:clamp(1.5rem,4vw,3.5rem); background:var(--studio-paper); border-top:5px solid var(--studio-orange); }
-.community-support h2 { font:700 clamp(2rem,4.4vw,4.3rem)/1.04 var(--studio-display); letter-spacing:-.06em; color:var(--studio-ink); margin:.5rem 0 1.1rem; }
-.community-support h2 em { font-family:var(--studio-serif); font-weight:500; color:var(--studio-blue); }
-.community-support-copy p { max-width:58ch; font-size:1rem; line-height:1.65; color:var(--muted); margin:0 0 1rem; }
-.community-support-copy .community-signature { font-weight:650; color:var(--studio-ink); margin-bottom:0; }
-.community-support-options { display:grid; align-content:center; gap:1rem; min-width:0; }
-.community-support-options h3 { font:650 1.3rem/1.2 var(--studio-display); letter-spacing:-.025em; margin:0; color:var(--studio-ink); }
-.community-support-options a { display:flex; justify-content:space-between; gap:1rem; align-items:center; border:1px solid var(--line); padding:1rem; color:var(--studio-ink); transition:border-color .15s; }
-.community-support-options a:hover { border-color:var(--studio-blue); }
-.community-support-options a strong,.community-support-options a small { display:block; }
-.community-support-options a small { font-size:.84rem; color:var(--muted); font-weight:400; margin-top:.25rem; }
-.community-support-options a > span:last-child { color:var(--studio-blue); flex:none; }
-@media(max-width:760px){.community-support-panel { grid-template-columns:minmax(0,1fr); }}
-@media(prefers-reduced-motion:reduce){.community-support-options a{transition:none;}}
-</style>
-<link rel="stylesheet" href="assets/interactions.css?v=5">
-<script src="assets/interactions.js?v=5" defer></script>
-<script src="assets/language.js?v=11" defer></script>
-<link rel="stylesheet" href="assets/theme.css?v=2"><script src="assets/theme.js?v=2" defer></script><script>(()=>{const go=()=>{if(location.hash==='#blog')location.replace('journal.html');};go();window.addEventListener('hashchange',go);})();</script><link rel="stylesheet" href="assets/studio-home.css?v=4"><link rel="stylesheet" href="assets/trailer.css?v=2">
-<link rel="stylesheet" href="assets/studio-2.css?v=3">
-<link rel="stylesheet" href="assets/play.css?v=1">
-<script>document.documentElement.classList.add("reveal-ready");setTimeout(()=>{if(!window.__df2)document.documentElement.classList.remove("reveal-ready")},2500);</script><script src="assets/trailer.js?v=1" defer></script>
-<script src="assets/studio-2.js?v=3" defer></script>
-<script src="assets/studio-home.js?v=2" defer></script>
-<script src="assets/play.js?v=1" defer></script>
-<link rel="stylesheet" href="assets/project-warning.css?v=1"><script src="assets/project-warning.js?v=1" defer></script><link rel="stylesheet" href="assets/music-home.css?v=1"><link rel="stylesheet" href="assets/music-player.css?v=1"><script src="assets/music/tracks.js?v=2" defer></script><script src="assets/music-player.js?v=2" defer></script></head>
-<body class="studio-home" id="top">
-<a href="#main" style="position:fixed;top:-100px;left:20px;z-index:100;background:#fff;padding:10px" onfocus="this.style.top='10px'" onblur="this.style.top='-100px'">Skip to content</a>
-<header><div class="wrap nav"><a class="brand" href="#top" aria-label="DevFoundy home">DevFoundy<span>.</span></a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu ☰</button><nav id="navigation" aria-label="Main navigation">
-  <a href="#ecosystem">Products</a>
-  <a href="projects.html">Projects</a>
-  <a href="music.html">Music</a>
-  <a href="journal.html">Journal</a>
-  <a href="#about">About</a>
-  <a href="https://devfoundyacadamy.is-cool.dev/">Academy</a>
-  <a class="nav-cta" href="#contact">Get in touch</a>
-</nav><div class="language-picker"><button class="language-toggle" type="button" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" aria-controls="language-menu" title="Choose language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg></button><div class="language-menu" id="language-menu" hidden><div class="language-menu-title">Language</div><button class="language-option" type="button" data-language-option="en" lang="en"><span>English</span><span class="language-check" aria-hidden="true">✓</span></button><button class="language-option" type="button" data-language-option="ja" lang="ja"><span>日本語</span><span class="language-check" aria-hidden="true">✓</span></button></div></div><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div></header>
-<main id="main">
-<div class="wrap studio-wrap">
-<section class="studio-lead" aria-labelledby="hero-title">
-  <canvas class="lead-field" aria-hidden="true"></canvas>
-  <div class="lead-type">
-    <div class="studio-label"><span aria-hidden="true" class="tiny-star"></span>Independent developer portfolio</div>
-    <h1 id="hero-title">Built out of<br><em>curiosity.</em></h1>
-    <p>I’m Kenta Takizawa, a developer in Bangkok. I make music tools, build websites, and write about the things I learn along the way.</p>
-    <div class="lead-links">
-      <a class="ink-button" href="projects.html"><span class="grid-symbol" aria-hidden="true"></span>Explore projects</a>
-      <a class="editorial-link" href="journal.html">Read the journal</a>
+<!-- /df:social -->
+<!-- df:head css="home" js="home" -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('./',l.href).href,page:'index'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>{D.bad=1;return{}}))).then(a=>{if(D.bad)D.bad=D.dict=0;return Object.assign({},...a)});if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<link rel="icon" href="assets/prints/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css?v=20dfdbb7">
+<link rel="stylesheet" href="assets/css/home.css?v=ed954d27">
+<link rel="stylesheet" href="assets/music-player.css?v=b72ac8f1">
+<script src="assets/music/tracks.js?v=be8f290f" defer></script>
+<script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="assets/js/i18n.js?v=cffa3f8b" defer></script>
+<script src="assets/js/shell.js?v=0715ac66" defer></script>
+<script src="assets/js/home.js?v=592c8fbd" defer></script>
+<!-- /df:head -->
+<!-- df:home-head -->
+<link rel="preload" as="image" href="assets/shots/stagewrite-1-720.webp" imagesrcset="assets/shots/stagewrite-1-720.webp 720w, assets/shots/stagewrite-1.webp 1440w" imagesizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" fetchpriority="high">
+<link rel="stylesheet" href="assets/trailer.css?v=c6135e7c">
+<link rel="stylesheet" href="assets/play.css?v=1e593f65">
+<link rel="stylesheet" href="assets/project-warning.css?v=1ce33a20">
+<script src="assets/trailer.js?v=db36696e" defer></script>
+<script src="assets/play.js?v=53411a36" defer></script>
+<script src="assets/project-warning.js?v=af2229e7" defer></script>
+<!-- /df:home-head -->
+<!-- Sections that used to be on this page, and where old links to them go now. -->
+<script>(()=>{const moved={blog:'journal',projects:'projects','selected-work':'projects',sleeve:'projects#sleeve','human-ai-attraction':'projects#human-ai-attraction',experience:'my-story#experience','free-courses':'resources#free-courses','free-shop':'resources#free-shop'};const go=()=>{const id=location.hash.slice(1);if(Object.hasOwn(moved,id))location.replace(moved[id])};go();addEventListener('hashchange',go)})()</script>
+</head>
+<body id="top">
+<!-- df:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-top>
+  <div class="page top-in">
+    <a class="brand" href="./" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+    <nav class="top-nav" id="navigation" aria-label="Main navigation">
+      <a href="projects">Products</a>
+      <a href="https://devfoundyacadamy.is-cool.dev/">Academy <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a>
+      <a href="journal">Journal</a>
+      <a href="music">Music</a>
+      <a href="my-story">About</a>
+      <a class="nav-contact" href="contact">Contact</a>
+    </nav>
+    <div class="top-tools">
+      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=bc3d32af" data-css="assets/css/palette.css?v=855d4a7d" data-index="assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
+      <a class="btn btn-ink top-cta" href="contact">Contact</a>
+      <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
     </div>
-    <p class="lead-social"><span class="lead-social-label">Follow the studio</span><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></p>
   </div>
-  <figure class="desktop-print">
-    <img src="assets/prints/desktop.svg" width="680" height="490" fetchpriority="high" alt="An illustrated cream desktop computer with a smiling blue screen, keyboard, and mouse.">
-    <figcaption><span>Studio desktop</span><span>DevFoundy · 2026</span></figcaption>
-  </figure>
+</header>
+<!-- /df:header -->
+<main id="main">
+<section class="hero page" aria-labelledby="hero-title">
+  <h1 id="hero-title">Built out of curiosity.</h1>
+  <div class="hero-side">
+    <p class="lede">I’m Kenta Takizawa, and DevFoundy is my independent software studio in Bangkok: music tools, free courses, and apps for chess, planning, study and fitness.</p>
+    <p class="actions"><a class="btn" href="projects">Explore products</a><a class="link" href="journal">Read the journal</a></p>
+  </div>
 </section>
+
+<section class="stage" id="ecosystem" aria-labelledby="ecosystem-title">
+  <h2 class="sr" id="ecosystem-title">Eight products from the studio</h2>
+<!-- df:home-dial -->
+<div class="dial" data-dial>
+  <div class="dial-wheel" aria-hidden="true"><svg viewBox="-24 -24 48 48"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/><g class="dial-spoke-names"><text x="17.2" dy=".35em">StageWrite</text><text x="17.2" dy=".35em" transform="rotate(45)">Academy</text><text x="17.2" dy=".35em" transform="rotate(90)">Canvas</text><text x="17.2" dy=".35em" transform="rotate(135)">Chess</text><text x="17.2" dy=".35em" transform="rotate(180)">Flashcards</text><text x="17.2" dy=".35em" transform="rotate(225)">Sleeve</text><text x="17.2" dy=".35em" transform="rotate(270)">KineticForm</text><text x="17.2" dy=".35em" transform="rotate(315)">FoundyFit</text></g></svg></div>
+  <div class="dial-side">
+    <ul class="dial-names" aria-label="Choose a product">
+      <li><a href="products/stagewrite" data-dial-name class="is-on" lang="en" data-no-i18n>StageWrite</a></li>
+      <li><a href="products/academy" data-dial-name lang="en" data-no-i18n>Academy</a></li>
+      <li><a href="products/foundycanvas" data-dial-name lang="en" data-no-i18n>Canvas</a></li>
+      <li><a href="products/foundychess" data-dial-name lang="en" data-no-i18n>Chess</a></li>
+      <li><a href="products/foundy-flashcards" data-dial-name lang="en" data-no-i18n>Flashcards</a></li>
+      <li><a href="products/sleeve" data-dial-name lang="en" data-no-i18n>Sleeve</a></li>
+      <li><a href="products/kineticform" data-dial-name lang="en" data-no-i18n>KineticForm</a></li>
+      <li><a href="products/foundyfit" data-dial-name lang="en" data-no-i18n>FoundyFit</a></li>
+    </ul>
+    <div class="dial-panels">
+    <div class="dial-panel is-on" id="dial-stagewrite">
+      <figure class="dial-shot tint-lavender"><img src="assets/shots/stagewrite-1-720.webp" srcset="assets/shots/stagewrite-1-720.webp 720w, assets/shots/stagewrite-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="StageWrite's Write screen showing a generated verse in C Lydian with four chord cards: Cadd9, Em9, Am9 and Fmaj7, above a play bar at 104 BPM." fetchpriority="high" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">StageWrite Studio</h3><p>Turn a musical idea into chord progressions and arrangements.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://stagewrite.is-local.org/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/stagewrite">Product page</a><span class="dial-state"><span class="status status-live">Live</span><span data-no-i18n>v2.0</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-academy">
+      <figure class="dial-shot tint-indigo"><img src="assets/shots/academy-1-720.webp" srcset="assets/shots/academy-1-720.webp 720w, assets/shots/academy-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="A Python for Beginners lesson with a broken program in the code editor, a Run and check button, and the course outline alongside." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">DevFoundy Academy</h3><p>Free, practical courses in AI, software development, computer science and creative technology.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://devfoundyacadamy.is-cool.dev/">Start learning <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/academy">Product page</a><span class="dial-state"><span class="status status-live">Live</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-foundycanvas">
+      <figure class="dial-shot tint-ink"><img src="assets/shots/foundycanvas-1-720.webp" srcset="assets/shots/foundycanvas-1-720.webp 720w, assets/shots/foundycanvas-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="FoundyCanvas with the sample project open as a mind map: New feature branches into Problem, Scope and Delivery, with dated task cards." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">FoundyCanvas</h3><p>A free, open-source visual workspace for ideas, mind maps and project plans.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://foundycanvas.is-a-fullstack.dev/app/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/foundycanvas">Product page</a><span class="dial-state"><span class="status status-live">Live</span><span data-no-i18n>v0.1</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-foundychess">
+      <figure class="dial-shot tint-cream"><img src="assets/shots/foundychess-1-720.webp" srcset="assets/shots/foundychess-1-720.webp 720w, assets/shots/foundychess-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="FoundyChess analysing an Italian Game after six moves, with Stockfish's best lines, the move list and a written note on the last move." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">FoundyChess</h3><p>Study your games, practise tactics, and get deeper chess analysis.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://foundychess.is-local.org/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/foundychess">Product page</a><span class="dial-state"><span class="status status-live">Live</span><span data-no-i18n>v0.1</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-foundy-flashcards">
+      <figure class="dial-shot tint-wash"><img src="assets/shots/foundy-flashcards-1-720.webp" srcset="assets/shots/foundy-flashcards-1-720.webp 720w, assets/shots/foundy-flashcards-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="A Foundy Flashcards multiple choice question from the starter deck with four numbered answers." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">Foundy Flashcards</h3><p>Learn smarter with flashcards, active recall, and spaced repetition.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://foundyflashcards.is-local.org/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/foundy-flashcards">Product page</a><span class="dial-state"><span class="status status-live">Live</span><span data-no-i18n>v1.1</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-sleeve">
+      <figure class="dial-shot tint-pink"><img src="assets/shots/sleeve-1-720.webp" srcset="assets/shots/sleeve-1-720.webp 720w, assets/shots/sleeve-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="Sleeve's Insights page in light theme: 8 records rated, an 8.3 average, 5 genres and bars for the highest-rated genres." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">Sleeve</h3><p>Discover music, rate songs and albums, and keep a listening journal.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://sleeve.is-local.org/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/sleeve">Product page</a><span class="dial-state"><span class="status status-live">Live</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-kineticform">
+      <figure class="dial-shot tint-lime"><img src="assets/shots/kineticform-1-720.webp" srcset="assets/shots/kineticform-1-720.webp 720w, assets/shots/kineticform-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="A KineticForm workout in progress: two goblet squat sets ticked off in green, a third ready, and a rest timer at 1:28." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">KineticForm</h3><p>Plan your workouts, log each set, and follow your progress.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://kineticform.is-cool.dev/">Open app <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/kineticform">Product page</a><span class="dial-state"><span class="status status-live">Live</span><span data-no-i18n>v1.3</span></span></div>
+      </div>
+    </div>
+    <div class="dial-panel" id="dial-foundyfit">
+      <figure class="dial-shot tint-orange"><img src="assets/shots/foundyfit-1-720.webp" srcset="assets/shots/foundyfit-1-720.webp 720w, assets/shots/foundyfit-1.webp 1440w" sizes="(max-width: 999px) calc(100vw - 2.5rem), (max-width: 1700px) 54vw, 900px" width="1440" height="900" alt="FoundyFit's overview with a level 2 badge, a completed daily check-in, 45 active minutes this week and the orange mascot." loading="lazy" decoding="async"></figure>
+      <div class="dial-copy">
+        <div><h3 lang="en">FoundyFit</h3><p>A playful, privacy-first fitness and activity companion.</p></div>
+        <div class="dial-do"><a class="btn btn-ink" href="https://intouchktakizawa.github.io/FoundyFit/" data-project-warning="FoundyFit">Open beta <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><a class="link" href="products/foundyfit">Product page</a><span class="dial-state"><span class="status status-beta">Beta</span><span data-no-i18n>v1.1</span></span></div>
+      </div>
+    </div>
+    </div>
+  </div>
 </div>
-<div class="studio-band" aria-label="Areas of focus"><div class="band-inner">
-  <span>Software</span><i aria-hidden="true">✳</i><span>Web design</span><i aria-hidden="true">✳</i><span>Music tools</span><i aria-hidden="true">✳</i><span>Education</span><i aria-hidden="true">✳</i><span>Field notes</span>
-</div></div>
-<div class="wrap studio-wrap">
-<section class="start-here" id="start" aria-labelledby="start-title">
+<!-- /df:home-dial -->
+</section>
+
+<section class="section page routes" id="start" aria-labelledby="start-title">
   <h2 id="start-title">What brings you here?</h2>
   <ul class="route-list">
-    <li class="route route-lavender">
+    <li>
       <h3>I want to learn.</h3>
       <p>Begin with a free course from DevFoundy Academy.</p>
-      <div class="route-links">
-        <a href="https://devfoundyacadamy.is-cool.dev/#/course/python-for-beginners">Python for Beginners <span aria-hidden="true">↗</span></a>
-        <a href="#academy">More places to start <span aria-hidden="true">↓</span></a>
-      </div>
+      <p class="route-links"><a class="link" href="https://devfoundyacadamy.is-cool.dev/#/course/python-for-beginners">Python for Beginners</a><a class="link" href="#academy">More places to start</a></p>
     </li>
-    <li class="route route-pink">
+    <li>
       <h3>I make music.</h3>
       <p>Write a chord progression, or keep notes on what you hear.</p>
-      <div class="route-links">
-        <a href="https://stagewrite.is-local.org/"><span lang="en">StageWrite Studio</span> <span aria-hidden="true">↗</span></a>
-        <a href="https://sleeve.is-local.org/"><span lang="en">Sleeve</span> <span aria-hidden="true">↗</span></a>
-      </div>
+      <p class="route-links" lang="en"><a class="link" href="https://stagewrite.is-local.org/">StageWrite Studio</a><a class="link" href="https://sleeve.is-local.org/">Sleeve</a></p>
     </li>
-    <li class="route route-cream">
+    <li>
       <h3>I want to see your work.</h3>
       <p>Three projects: one for music, one for chess, one for training.</p>
-      <div class="route-links">
-        <a href="projects.html#stagewrite-ai"><span lang="en">StageWrite Studio</span> <span aria-hidden="true">→</span></a>
-        <a href="projects.html#foundychess"><span lang="en">FoundyChess</span> <span aria-hidden="true">→</span></a>
-        <a href="projects.html#kineticform"><span lang="en">KineticForm</span> <span aria-hidden="true">→</span></a>
-      </div>
+      <p class="route-links" lang="en"><a class="link" href="products/stagewrite">StageWrite Studio</a><a class="link" href="products/foundychess">FoundyChess</a><a class="link" href="products/kineticform">KineticForm</a></p>
     </li>
-    <li class="route route-lime">
+    <li>
       <h3>I need a website.</h3>
       <p>See what I offer, then tell me about your idea.</p>
-      <div class="route-links">
-        <a href="#services">Website services <span aria-hidden="true">↓</span></a>
-        <a href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer">Project form <span aria-hidden="true">↗</span></a>
-      </div>
+      <p class="route-links"><a class="link" href="#services">Website services</a><a class="link" href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer">Project form</a></p>
     </li>
   </ul>
 </section>
-<section class="flagship" id="flagship" aria-labelledby="flagship-title">
-  <div class="work-head"><h2 id="flagship-title">Flagship project<span aria-hidden="true">.</span></h2><div class="studio-label"><span aria-hidden="true" class="tiny-star"></span>StageWrite Studio · Product showcase</div></div>
-  <div class="flagship-intro">
-    <div class="flagship-name">
-      <p class="flagship-kicker">Flagship product</p>
-      <p class="flagship-product" lang="en">StageWrite <em>Studio</em></p>
-    </div>
-    <div class="flagship-copy">
-      <p class="flagship-lede">Our most ambitious project yet.</p>
-      <p>StageWrite Studio represents the best of what DevFoundy builds — bringing music, software engineering and intelligent creative tools together in one experience.</p>
-      <a class="ink-button flagship-cta" href="projects.html#stagewrite-ai">Explore StageWrite Studio <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-  <figure class="trailer flagship-film" data-trailer data-poster="assets/trailer/stagewrite-showcase-1920.jpg" data-webm="assets/trailer/stagewrite-trailer-1080p.webm" data-mp4="assets/trailer/stagewrite-trailer-1080p.mp4" data-mp4-small="assets/trailer/stagewrite-trailer-720p.mp4" data-label="StageWrite Studio trailer" data-label-ja="StageWrite Studio トレーラー">
-    <div class="trailer-frame"><img src="assets/trailer/stagewrite-showcase-1280.jpg" srcset="assets/trailer/stagewrite-showcase-768.jpg 768w, assets/trailer/stagewrite-showcase-1280.jpg 1280w, assets/trailer/stagewrite-showcase-1920.jpg 1920w" sizes="(max-width: 1440px) 92vw, 1300px" alt="" width="1920" height="1080" loading="lazy" decoding="async"><button class="trailer-play" type="button" aria-label="Play the StageWrite Studio trailer (1 minute, with sound)"><span class="trailer-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="trailer-label">Trailer · 1:00 · Sound on</span></button></div>
-    <figcaption><span>Official trailer · a one-minute film made in code with Remotion.</span><span>DevFoundy · 2026</span></figcaption>
-  </figure>
-  <div data-chord-demo></div>
-</section>
-</div>
-<div class="wrap studio-wrap">
-<section class="ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
-  <div class="work-head" data-reveal><h2 id="ecosystem-title">The ecosystem<span aria-hidden="true">.</span></h2><div class="studio-label"><span aria-hidden="true" class="tiny-star"></span>Products from the studio</div></div>
-  <div class="eco-intro" data-reveal>
-    <p class="eco-lede">One studio, a growing set of tools. Learning, music, planning, study and training — each built, tested and shipped by DevFoundy.</p>
-  </div>
-  <div class="eco-layout">
-    <ol class="eco-list">
-      <li class="eco-row" data-product="academy" data-status="live">
-        <span class="eco-num" aria-hidden="true">01</span>
-        <div class="eco-main">
-          <p class="eco-kind">Education</p>
-          <h3><a class="eco-trigger" href="https://devfoundyacadamy.is-cool.dev/" aria-haspopup="dialog">DevFoundy Academy</a></h3>
-          <p class="eco-line">Free, practical courses in AI, software development, computer science and creative technology.</p>
-          <figure class="eco-thumb tint-indigo print-card"><img src="assets/prints/first-website-launch.svg" width="1440" height="600" loading="lazy" decoding="async" alt=""></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-      </li>
-      <li class="eco-row" data-product="stagewrite" data-status="live">
-        <span class="eco-num" aria-hidden="true">02</span>
-        <div class="eco-main">
-          <p class="eco-kind">Music tools · Flagship</p>
-          <h3><a class="eco-trigger" href="https://stagewrite.is-local.org/" aria-haspopup="dialog">StageWrite Studio</a></h3>
-          <p class="eco-line">Turn a musical idea into chord progressions and arrangements.</p>
-          <figure class="eco-thumb tint-lavender"><img src="assets/trailer/stagewrite-showcase-768.jpg" width="768" height="432" loading="lazy" decoding="async" alt="StageWrite Studio’s chord workspace."></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-      </li>
-      <li class="eco-row" data-product="foundycanvas" data-status="live">
-        <span class="eco-num" aria-hidden="true">03</span>
-        <div class="eco-main">
-          <p class="eco-kind">Visual workspace · Open source</p>
-          <h3><a class="eco-trigger" href="https://foundycanvas.is-a-fullstack.dev/" aria-haspopup="dialog">FoundyCanvas</a></h3>
-          <p class="eco-line">A free, open-source visual workspace for ideas, mind maps and project plans.</p>
-          <figure class="eco-thumb tint-ink"><img src="assets/products/foundycanvas-720.webp" width="720" height="450" loading="lazy" decoding="async" alt="The FoundyCanvas homepage with a mind map of a launch plan."></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live · v0.1</span>
-      </li>
-      <li class="eco-row" data-product="flashcards" data-status="live">
-        <span class="eco-num" aria-hidden="true">04</span>
-        <div class="eco-main">
-          <p class="eco-kind">Study tool</p>
-          <h3><a class="eco-trigger" href="https://foundyflashcards.is-local.org/" aria-haspopup="dialog">Foundy Flashcards</a></h3>
-          <p class="eco-line">Privacy-first flashcards with spaced repetition. Import your notes and study a few minutes a day.</p>
-          <figure class="eco-thumb tint-wash"><img src="assets/products/flashcards-720.webp" width="720" height="450" loading="lazy" decoding="async" alt="The Foundy Flashcards start screen."></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-      </li>
-      <li class="eco-row" data-product="foundyfit" data-status="beta">
-        <span class="eco-num" aria-hidden="true">05</span>
-        <div class="eco-main">
-          <p class="eco-kind">Fitness &amp; wellness</p>
-          <h3><button type="button" class="eco-trigger" aria-haspopup="dialog">FoundyFit</button></h3>
-          <p class="eco-line">A playful, private tracker. Plan workouts, log any activity and check in on how you feel.</p>
-          <figure class="eco-thumb tint-orange"><img src="assets/products/foundyfit-720.webp" width="720" height="450" loading="lazy" decoding="async" alt="The FoundyFit welcome screen."></figure>
-        </div>
-        <span class="eco-status status-beta"><span class="status-mark" aria-hidden="true"></span>Beta</span>
-      </li>
-      <li class="eco-row" data-product="sleeve" data-status="live">
-        <span class="eco-num" aria-hidden="true">06</span>
-        <div class="eco-main">
-          <p class="eco-kind">Music journal</p>
-          <h3><a class="eco-trigger" href="https://sleeve.is-local.org/" aria-haspopup="dialog">Sleeve</a></h3>
-          <p class="eco-line">Discover music, rate songs and albums, and keep a listening journal.</p>
-          <figure class="eco-thumb tint-pink"><img src="assets/prints/sleeve.svg" width="550" height="286" loading="lazy" decoding="async" alt=""></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live · 1.1</span>
-      </li>
-      <li class="eco-row" data-product="kineticform" data-status="live">
-        <span class="eco-num" aria-hidden="true">07</span>
-        <div class="eco-main">
-          <p class="eco-kind">Fitness</p>
-          <h3><a class="eco-trigger" href="https://kineticform.is-cool.dev/" aria-haspopup="dialog">KineticForm</a></h3>
-          <p class="eco-line">Plan your workouts, log each set, and follow your progress.</p>
-          <figure class="eco-thumb tint-lime"><img src="assets/prints/kinetic.svg" width="550" height="286" loading="lazy" decoding="async" alt=""></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-      </li>
-      <li class="eco-row" data-product="foundychess" data-status="live">
-        <span class="eco-num" aria-hidden="true">08</span>
-        <div class="eco-main">
-          <p class="eco-kind">Chess</p>
-          <h3><a class="eco-trigger" href="https://foundychess.is-local.org/" aria-haspopup="dialog">FoundyChess</a></h3>
-          <p class="eco-line">Study your games, practise tactics, and get deeper chess analysis.</p>
-          <figure class="eco-thumb tint-cream print-card"><img src="assets/prints/chess-knight-board.svg" width="1440" height="600" loading="lazy" decoding="async" alt=""></figure>
-        </div>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-      </li>
-    </ol>
-    <div class="eco-preview" aria-hidden="true">
-      <div class="eco-stage">
-        <figure class="eco-shot is-active tint-indigo shot-film" data-shot="academy"><img src="assets/prints/first-website-launch.svg" width="1440" height="600" decoding="async" alt=""></figure>
-        <figure class="eco-shot tint-lavender shot-film" data-shot="stagewrite"><img src="assets/trailer/stagewrite-showcase-1280.jpg" srcset="assets/trailer/stagewrite-showcase-768.jpg 768w, assets/trailer/stagewrite-showcase-1280.jpg 1280w" sizes="(max-width: 1100px) 50vw, 640px" width="1280" height="720" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-ink" data-shot="foundycanvas"><img src="assets/products/foundycanvas-1280.webp" srcset="assets/products/foundycanvas-720.webp 720w, assets/products/foundycanvas-1280.webp 1280w" sizes="(max-width: 1100px) 50vw, 640px" width="1280" height="800" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-wash" data-shot="flashcards"><img src="assets/products/flashcards-1280.webp" srcset="assets/products/flashcards-720.webp 720w, assets/products/flashcards-1280.webp 1280w" sizes="(max-width: 1100px) 50vw, 640px" width="1280" height="800" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-orange" data-shot="foundyfit"><img src="assets/products/foundyfit-1280.webp" srcset="assets/products/foundyfit-720.webp 720w, assets/products/foundyfit-1280.webp 1280w" sizes="(max-width: 1100px) 50vw, 640px" width="1280" height="800" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-pink shot-print" data-shot="sleeve"><img src="assets/prints/sleeve.svg" width="550" height="286" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-lime shot-print" data-shot="kineticform"><img src="assets/prints/kinetic.svg" width="550" height="286" alt="" loading="lazy" decoding="async"></figure>
-        <figure class="eco-shot tint-cream shot-film" data-shot="foundychess"><img src="assets/prints/chess-knight-board.svg" width="1440" height="600" loading="lazy" decoding="async" alt=""></figure>
-      </div>
-      <div class="eco-caption"><span class="eco-caption-num">01</span><span class="eco-caption-rule"></span><span class="eco-caption-name">DevFoundy Academy</span></div>
-    </div>
-  </div>
-  <dialog class="eco-drawer" id="eco-drawer" aria-labelledby="eco-details-academy">
-    <div class="eco-drawer-inner">
-      <form method="dialog" class="eco-drawer-top">
-        <button class="eco-drawer-close" type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
-      </form>
-      <section class="eco-drawer-product" data-drawer-product="academy" hidden>
-        <p class="eco-kind">Education</p>
-        <h2 id="eco-details-academy">DevFoundy Academy</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-        <figure class="eco-drawer-image tint-indigo"><img src="assets/prints/first-website-launch.svg" width="1440" height="600" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Work through lessons at your own pace, practise with exercises, and apply what you learn in a capstone project.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://devfoundyacadamy.is-cool.dev/">Explore DevFoundy Academy <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="resources.html">Free resources on this site <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="stagewrite" hidden>
-        <p class="eco-kind">Music tools · Flagship</p>
-        <h2 id="eco-details-stagewrite">StageWrite Studio</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-        <figure class="eco-drawer-image tint-lavender"><img src="assets/trailer/stagewrite-showcase-768.jpg" width="768" height="432" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Build chord progressions in a key and style of your choice. Try voicings on guitar or piano, arrange sections, and export your work to MIDI or MusicXML.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://stagewrite.is-local.org/">Open app <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="projects.html#stagewrite-ai">Project details <span aria-hidden="true">→</span></a>
-          <a class="editorial-link" href="https://github.com/IntouchKtakizawa/stagewrite-ai">Source code <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="foundycanvas" hidden>
-        <p class="eco-kind">Visual workspace · Open source</p>
-        <h2 id="eco-details-foundycanvas">FoundyCanvas</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live · v0.1</span>
-        <figure class="eco-drawer-image tint-ink"><img src="assets/products/foundycanvas-720.webp" width="720" height="450" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Put ideas on a canvas, connect related notes, and see how the pieces of a project fit together.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://foundycanvas.is-a-fullstack.dev/">Open app <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="projects.html#foundycanvas">Project details <span aria-hidden="true">→</span></a>
-          <a class="editorial-link" href="https://github.com/IntouchKtakizawa/Foundy-Canvas">Source code <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="flashcards" hidden>
-        <p class="eco-kind">Study tool</p>
-        <h2 id="eco-details-flashcards">Foundy Flashcards</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-        <figure class="eco-drawer-image tint-wash"><img src="assets/products/flashcards-720.webp" width="720" height="450" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Turn your notes into question-and-answer cards, then review them in short sessions using spaced repetition.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://foundyflashcards.is-local.org/">Open app <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="foundyfit" hidden>
-        <p class="eco-kind">Fitness &amp; wellness</p>
-        <h2 id="eco-details-foundyfit">FoundyFit</h2>
-        <span class="eco-status status-beta"><span class="status-mark" aria-hidden="true"></span>Beta</span>
-        <figure class="eco-drawer-image tint-orange"><img src="assets/products/foundyfit-720.webp" width="720" height="450" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Plan a workout, keep a record of your activity, and check in on how you feel along the way. FoundyFit is currently in beta.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" data-project-warning="FoundyFit" href="https://intouchktakizawa.github.io/FoundyFit/">Open beta <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="sleeve" hidden>
-        <p class="eco-kind">Music journal</p>
-        <h2 id="eco-details-sleeve">Sleeve</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live · 1.1</span>
-        <figure class="eco-drawer-image tint-pink"><img src="assets/prints/sleeve.svg" width="550" height="286" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Rate tracks and albums, save favourites, and add notes about what you heard. Your listening journal is stored in your browser and can be exported.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://sleeve.is-local.org/">Open app <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="projects.html#sleeve">Project details <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="kineticform" hidden>
-        <p class="eco-kind">Fitness</p>
-        <h2 id="eco-details-kineticform">KineticForm</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-        <figure class="eco-drawer-image tint-lime"><img src="assets/prints/kinetic.svg" width="550" height="286" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Build reusable routines, log sets and reps, and review your training history to track progress over time.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://kineticform.is-cool.dev/">Open app <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="projects.html#kineticform">Project details <span aria-hidden="true">→</span></a>
-          <a class="editorial-link" href="https://github.com/IntouchKtakizawa/KineticForm">Source code <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="eco-drawer-product" data-drawer-product="foundychess" hidden>
-        <p class="eco-kind">Chess</p>
-        <h2 id="eco-details-foundychess">FoundyChess</h2>
-        <span class="eco-status status-live"><span class="status-mark" aria-hidden="true"></span>Live</span>
-        <figure class="eco-drawer-image tint-cream"><img src="assets/prints/chess-knight-board.svg" width="1440" height="600" loading="lazy" decoding="async" alt=""></figure>
-        <p class="eco-drawer-description">Analyse positions with Stockfish, review moves and accuracy, explore openings, solve themed puzzles, and train common mistakes. Import games from PGN, Lichess and Chess.com.</p>
-        <div class="eco-drawer-links">
-          <a class="ink-button" href="https://foundychess.is-local.org/">Open app <span aria-hidden="true">↗</span></a>
-          <a class="editorial-link" href="projects.html#foundychess">Project details <span aria-hidden="true">→</span></a>
-          <a class="editorial-link" href="https://github.com/IntouchKtakizawa/FoundyChess">Source code <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-    </div>
-  </dialog>
-  <div class="eco-foot" data-reveal><a class="editorial-link" href="projects.html">See every project, including JARVIS, DebateAI and Midpoint</a></div>
-</section>
-</div>
-<div class="wrap">
-<section class="music-home" id="music" aria-labelledby="music-home-title">
-  <div class="mh-intro">
-    <div class="studio-label">DevFoundy Music</div>
-    <h2 id="music-home-title">Where technology meets creativity.</h2>
-    <p class="mh-lede">Original tracks from the same studio that builds the apps and courses.</p>
-    <p class="mh-credit">Creative Direction — Kenta Takizawa</p>
-    <a class="editorial-link" href="music.html">Open DevFoundy Music</a>
-  </div>
-  <div>
-    <ol class="mh-list">
-      <li class="mh-track" data-music-track="shattered-truths">
-        <img src="assets/music/shattered-truths.svg" alt="" width="112" height="112" loading="lazy" decoding="async">
-        <div class="mh-meta"><h3>Shattered Truths</h3><p><span>Gothic metalcore</span> <span aria-hidden="true">·</span> <span data-music-duration="shattered-truths">4:29</span></p></div>
-        <button type="button" class="mh-play" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused" aria-hidden="true">▶</span><span class="mp-when-playing" aria-hidden="true">❚❚</span></button>
-      </li>
-      <li class="mh-track" data-music-track="dark-experiment">
-        <img src="assets/music/dark-experiment.svg" alt="" width="112" height="112" loading="lazy" decoding="async">
-        <div class="mh-meta"><h3>Dark Experiment</h3><p><span>Dark gothic metal</span> <span aria-hidden="true">·</span> <span data-music-duration="dark-experiment">4:57</span></p></div>
-        <button type="button" class="mh-play" data-music-play="dark-experiment" aria-label="Play Dark Experiment"><span class="mp-when-paused" aria-hidden="true">▶</span><span class="mp-when-playing" aria-hidden="true">❚❚</span></button>
-      </li>
-      <li class="mh-track" data-music-track="the-reflection">
-        <img src="assets/music/the-reflection.svg" alt="" width="112" height="112" loading="lazy" decoding="async">
-        <div class="mh-meta"><h3>The Reflection</h3><p><span>Dark symphonic metal</span> <span aria-hidden="true">·</span> <span data-music-duration="the-reflection">5:00</span></p></div>
-        <button type="button" class="mh-play" data-music-play="the-reflection" aria-label="Play The Reflection"><span class="mp-when-paused" aria-hidden="true">▶</span><span class="mp-when-playing" aria-hidden="true">❚❚</span></button>
-      </li>
-    </ol>
-    <p class="mh-note">These tracks were created using AI-assisted music production.</p>
-  </div>
-</section>
-</div>
-<section class="academy-feature" id="academy" aria-labelledby="academy-title">
-  <div class="wrap studio-wrap academy-inner">
-    <div class="academy-copy" data-reveal>
-      <div class="studio-label academy-label"><span aria-hidden="true" class="tiny-star"></span>DevFoundy Academy · Free and open to everyone</div>
-      <h2 id="academy-title">Three good places<br><em>to start.</em></h2>
-      <p>The Academy covers far more than this, but these three beginner courses are a sensible way in. Each one has exercises to practise with and ends in a capstone project.</p>
-      <div class="academy-actions">
-        <a class="academy-button" href="https://devfoundyacadamy.is-cool.dev/">Explore DevFoundy Academy <span aria-hidden="true">↗</span></a>
+
+<section class="night" id="flagship" aria-labelledby="flagship-title">
+  <div class="page section">
+    <div class="night-head">
+      <h2 id="flagship-title" lang="en">StageWrite Studio</h2>
+      <div>
+        <p class="lede">My most ambitious project yet.</p>
+        <p class="muted">Build chord progressions in a key and style of your choice. Try voicings on guitar or piano, arrange sections, and export your work to MIDI or MusicXML.</p>
+        <p class="actions"><a class="btn" href="https://stagewrite.is-local.org/">Open StageWrite Studio</a><a class="link" href="products/stagewrite">Product page</a></p>
       </div>
     </div>
-    <ol class="course-picks" data-reveal>
-      <li>
-        <a class="course-pick" href="https://devfoundyacadamy.is-cool.dev/#/course/python-for-beginners">
-          <span class="course-num" aria-hidden="true">01</span>
-          <span class="course-text"><span class="course-kind">Programming</span><strong>Python for Beginners</strong><span class="course-sub">Write real programs from your first line of code</span></span>
-          <span class="course-go" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="course-pick" href="https://devfoundyacadamy.is-cool.dev/#/course/html-css-foundations">
-          <span class="course-num" aria-hidden="true">02</span>
-          <span class="course-text"><span class="course-kind">Web design</span><strong>HTML and CSS Foundations</strong><span class="course-sub">Build accessible, responsive web pages from first principles</span></span>
-          <span class="course-go" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="course-pick" href="https://devfoundyacadamy.is-cool.dev/#/course/intro-to-ai">
-          <span class="course-num" aria-hidden="true">03</span>
-          <span class="course-text"><span class="course-kind">AI</span><strong>Introduction to Artificial Intelligence</strong><span class="course-sub">How AI systems learn, where they fail, and how to judge them</span></span>
-          <span class="course-go" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ol>
-    <div class="academy-refs" id="shop">
-      <span class="academy-refs-label">Quick references on this site</span>
-      <a class="academy-link" href="resources.html">HTML, CSS and Git cheat sheets</a>
-      <a class="academy-link" href="python-if-cheat-sheet.html">Python if statement cheat sheet</a>
-    </div>
-  </div>
-</section>
-<div class="wrap studio-wrap">
-<section class="latest-note" aria-labelledby="latest-title">
-  <div class="note-spine" aria-hidden="true"><b>DF</b><span></span></div>
-  <div class="note-body">
-    <div class="studio-label">Founder’s journal <span aria-hidden="true">/</span> <time datetime="2026-12-15">15 Dec 2026</time></div>
-    <h2 id="latest-title"><a href="blog/the-future-of-software-engineering-beyond-writing-code.html">The Future of Software Engineering: Beyond Writing Code</a></h2>
-    <a class="editorial-link" href="blog/the-future-of-software-engineering-beyond-writing-code.html">Read the entry</a>
-  </div>
-</section>
-<section class="about-short" id="about" aria-labelledby="about-title">
-  <figure class="about-print">
-    <img src="assets/prints/notebook.svg" width="450" height="230" loading="lazy" decoding="async" alt="An illustrated open notebook with handwriting, a drawn star and a pencil.">
-  </figure>
-  <div class="about-copy">
-    <div class="studio-label"><span aria-hidden="true" class="tiny-star"></span>About me</div>
-    <h2 id="about-title">A little more about me.</h2>
-    <p>I’m Kenta, a student who likes making things, asking questions, and having a few different interests on the go. I play drums and guitar, enjoy chess, spend time gaming with friends, and help out behind the scenes in theatre. DevFoundy is where I share my projects and ideas, but it only shows one part of my life.</p>
-    <a class="editorial-link" href="my-story.html">Read my story</a>
-  </div>
-  <details class="about-more">
-    <summary>More on music, studies, chess, games, theatre and research<span aria-hidden="true" class="chapter-plus"></span></summary>
-    <div class="about-interests"><article class="about-interest"><div class="eyebrow">Music</div><h3>Drums, guitar &amp; the songs I keep coming back to.</h3><p>Music is a big part of my everyday life. I play drums and guitar, and I enjoy both performing and exploring my own musical ideas. I’m especially drawn to alternative rock and bands such as Radiohead, Muse, and Linkin Park, though I also listen to artists like Laufey and Daniel Caesar. A melody, bass line, or drum part can be enough to make a song stick with me. That interest also feeds into StageWrite Studio, my music-writing project.</p></article>
-<article class="about-interest"><div class="eyebrow">Studies</div><h3>Learning through school and making things.</h3><p>I’m working through my studies across subjects including computer science, mathematics, the sciences, psychology, literature, and music. I care about doing well academically, but I’m most engaged when I can understand why something works or use it in a real project. Software development, AI, and the connection between technology and human behaviour are particular interests. Building something myself often gives me a reason to go beyond what I’ve learned in class.</p></article>
-<article class="about-interest"><div class="eyebrow">Chess</div><h3>A game I play, and sometimes compete in.</h3><p>I enjoy playing chess and occasionally compete in tournaments. I currently have a 74% win rate in my FIDE games. Beyond the results, I like the challenge of considering different possibilities, taking my time, and learning from a decision that didn’t work out. There’s always another position to understand or a better move to find, which keeps it interesting.</p></article>
-<article class="about-interest"><div class="eyebrow">Gaming</div><h3>Still making time to play.</h3><p>Even with schoolwork and personal projects, I still enjoy playing games. I mostly go for FPS and competitive games, either on my own or with friends. Sometimes I want the challenge of a close match; other times I just want to switch off and have fun. I also try indie games now and then, partly because I enjoy seeing what someone can create from a simple idea.</p></article>
-<article class="about-interest"><div class="eyebrow">Theatre &amp; creativity</div><h3>Working behind the scenes.</h3><p>Theatre tech is another part of my life. I work with lighting, sound, cues, and production planning, bringing different technical pieces together to support a performance. It gives me a different kind of creative work from building software: working with a team, communicating clearly, and thinking about how an audience experiences the finished result.</p></article>
-<article class="about-interest"><div class="eyebrow">Research &amp; writing</div><h3>Turning questions into something I can investigate.</h3><p>I’m also interested in writing research papers and learning how to investigate a question properly. I’m particularly curious about AI, psychology, and how people form connections with technology. I want to get better at reading existing research, comparing explanations, and separating an interesting opinion from something the evidence actually supports. It’s a direction I’m starting to explore alongside the more personal writing in my journal.</p></article></div>
-  </details>
-</section>
-<section class="help" id="services" aria-labelledby="services-title">
-  <div class="work-head"><h2 id="services-title">Website services<span aria-hidden="true">.</span></h2></div>
-  <div class="help-grid">
-    <div class="service-list">
-      <p class="help-lede">Have something in mind? Let’s turn your idea into a website that feels like yours.</p>
-      <article class="service-row">
-        <h3>Custom websites</h3>
-        <p>A website built around your business, your work, or your next idea, with clear content, responsive layouts, and a design that fits what you do.</p>
-        <ul class="service-tags"><li>Business websites</li><li>Portfolios</li><li>Landing pages</li><li>Custom projects</li></ul>
-        <a class="ink-button" href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer">Start a project <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="service-row">
-        <h3>Website fixes &amp; improvements</h3>
-        <p>Already have a website? I can help fix broken features, improve mobile layouts, and update the design or content.</p>
-        <ul class="service-tags"><li>Bug fixes</li><li>Mobile layouts</li><li>Design updates</li><li>Content updates</li></ul>
-        <div class="service-actions"><a class="ink-button" href="https://forms.gle/M6V17srDZvvgB1tv6" target="_blank" rel="noopener noreferrer">Request fixes &amp; improvements <span aria-hidden="true">↗</span></a><a class="editorial-link" href="mailto:devfoundy@gmail.com?subject=Website%20fixes">Or send it by email</a></div>
-      </article>
-    </div>
-    <section class="faq-open" id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Before we say hello.</h2>
-      <dl>
-        <div><dt>Can you build a website for my idea?</dt><dd>Yes, I build custom websites. Send me a short description of your idea, the pages or features you have in mind, and any examples you like. We can discuss the scope and whether it’s a good fit.</dd></div>
-        <div><dt>How much does a custom website cost?</dt><dd>It depends on the project. Share what you need, your preferred timeline, and your budget range so we can discuss a suitable approach and quote.</dd></div>
-        <div><dt>Where can I find courses and references?</dt><dd>Courses are in <a href="https://devfoundyacadamy.is-cool.dev/">DevFoundy Academy</a>. Cheat sheets for HTML, CSS and Git are on the <a href="resources.html">Resources page</a>, free to read.</dd></div>
-        <div><dt>What’s the best way to contact you?</dt><dd>Email <a href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>, or use the project form if you need a new website.</dd></div>
-      </dl>
-    </section>
+    <figure class="trailer" data-trailer data-poster="assets/trailer/stagewrite-showcase-1920.jpg" data-webm="assets/trailer/stagewrite-trailer-1080p.webm" data-mp4="assets/trailer/stagewrite-trailer-1080p.mp4" data-mp4-small="assets/trailer/stagewrite-trailer-720p.mp4" data-label="StageWrite Studio trailer" data-label-ja="StageWrite Studio トレーラー">
+      <div class="trailer-frame"><img src="assets/trailer/stagewrite-showcase-1280.jpg" srcset="assets/trailer/stagewrite-showcase-768.jpg 768w, assets/trailer/stagewrite-showcase-1280.jpg 1280w, assets/trailer/stagewrite-showcase-1920.jpg 1920w" sizes="(max-width: 1440px) 92vw, 1360px" alt="" width="1920" height="1080" loading="lazy" decoding="async"><button class="trailer-play" type="button" aria-label="Trailer · 1:00 · Sound on: play the StageWrite Studio trailer"><span class="trailer-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="trailer-label">Trailer · 1:00 · Sound on</span></button></div>
+      <figcaption>Official trailer · a one-minute film made in code with Remotion.</figcaption>
+    </figure>
+    <div class="chords" data-chord-demo></div>
   </div>
 </section>
 
-<section id="contact" class="contact" aria-labelledby="contact-title"><div class="contact-panel"><div><div class="eyebrow">Contact</div><h2 id="contact-title">Something in mind?<br><em>Let’s make it happen.</em></h2><p>Tell me about a project, arrange a time to talk, or write with a question, some feedback or a quick hello.</p></div><div class="contact-list">
-<a class="contact-link" href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14v18H5z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><small>NEW WEBSITE</small><strong>Fill in the project form</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
-<!-- The old booking page (calendar.app.google/jzWqqYgPvbkLx56) answered "Dynamic Link Not Found" on 22 Dec 2026. Put the new booking address in this href when there is one. -->
-<a class="contact-link" id="appointment" href="mailto:devfoundy@gmail.com?subject=Arrange%20a%20call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg><span><small>GOOGLE MEET</small><strong>Email a few times to arrange a call</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="contact-link" href="mailto:devfoundy@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg><span><small>EVERYTHING ELSE</small><strong>devfoundy@gmail.com</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
-</div></div></section>
-<section id="support" class="community-support" aria-labelledby="support-title">
-  <div class="community-support-panel">
-    <div class="community-support-copy">
-      <h2 id="support-title">Help keep DevFoundy <em>open.</em></h2>
-      <p>I spend much of my free time building software, open-source projects and free learning resources. I believe useful technology and education should be accessible to everyone.</p>
-      <p>As I keep learning and developing my skills, I want to improve the tools, infrastructure and educational content behind DevFoundy. Your feedback and contributions help me make that work better for everyone.</p>
-      <p class="community-signature">— Kenta, Founder of DevFoundy</p>
+<section class="section page releases" aria-labelledby="releases-title">
+  <div class="releases-head">
+    <h2 id="releases-title">Recently released</h2>
+    <a class="link" href="changelog">Full changelog</a>
+  </div>
+<!-- df:home-releases -->
+<ol class="ships">
+  <li><a href="products/timemachine"><time datetime="2026-12-22" data-day data-no-i18n>22 Dec 2026</time><span class="ships-name" lang="en"><b>Project Timemachine</b> <span data-no-i18n>1.0.0</span></span><span class="ships-title">First release, with every era open</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+  <li><a href="products/jarvis"><time datetime="2026-12-17" data-day data-no-i18n>17 Dec 2026</time><span class="ships-name" lang="en"><b>JARVIS</b> <span data-no-i18n>0.5.0</span></span><span class="ships-title">Everyday overhaul: faster voice and turn detection</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+  <li><a href="products/foundyfit"><time datetime="2026-12-06" data-day data-no-i18n>6 Dec 2026</time><span class="ships-name" lang="en"><b>FoundyFit</b> <span data-no-i18n>1.1.0</span></span><span class="ships-title">Japanese, Thai, calendar reminders and Apple Health import</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+  <li><a href="products/foundyfit"><time datetime="2026-12-06" data-day data-no-i18n>6 Dec 2026</time><span class="ships-name" lang="en"><b>FoundyFit</b> <span data-no-i18n>1.0.0</span></span><span class="ships-title">First public release</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+  <li><a href="products/foundy-flashcards"><time datetime="2026-11-24" data-day data-no-i18n>24 Nov 2026</time><span class="ships-name" lang="en"><b>Foundy Flashcards</b> <span data-no-i18n>1.1.0</span></span><span class="ships-title">Simpler to use, on every screen size</span><svg class="i i-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+</ol>
+<!-- /df:home-releases -->
+</section>
+
+<section class="page school" id="academy" aria-labelledby="academy-title">
+  <div class="school-top">
+<!-- df:home-academy -->
+<a class="school-shot" href="https://devfoundyacadamy.is-cool.dev/" tabindex="-1" aria-hidden="true"><img src="assets/shots/academy-3-720.webp" srcset="assets/shots/academy-3-720.webp 720w, assets/shots/academy-3.webp 1440w" sizes="(max-width: 899px) calc(100vw - 2.5rem), 56vw" width="1440" height="900" alt="" loading="lazy" decoding="async"></a>
+<!-- /df:home-academy -->
+    <div class="school-copy">
+      <h2 id="academy-title" lang="en">DevFoundy Academy</h2>
+      <p class="lede">Free, practical courses in AI, software development, computer science and creative technology.</p>
+      <p class="muted">Read an idea, then use it. The code labs run JavaScript, Python and SQL in your browser, so there is nothing to install.</p>
+      <p class="actions"><a class="btn btn-ink" href="https://devfoundyacadamy.is-cool.dev/">Explore DevFoundy Academy</a><a class="link" href="products/academy">Product page</a></p>
     </div>
-    <div class="community-support-options">
-      <h3>Support the community</h3>
-      <a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer"><span><strong>Explore and star projects</strong><small>Discover the code behind DevFoundy on GitHub.</small></span><span aria-hidden="true">↗</span></a>
-      <a href="https://github.com/DevFoundy/academy/issues" target="_blank" rel="noopener noreferrer"><span><strong>Share feedback and ideas</strong><small>Help us improve our free learning resources.</small></span><span aria-hidden="true">↗</span></a>
-      <a href="https://devfoundyacadamy.is-cool.dev/"><span><strong>Learn and share</strong><small>Explore the Academy and recommend it to others.</small></span><span aria-hidden="true">→</span></a>
+  </div>
+  <div class="school-start">
+    <div>
+      <h3>Three good places to start</h3>
+      <p class="muted">The Academy covers far more than this, but these three beginner courses are a sensible way in. Each one has exercises to practise with and ends in a capstone project.</p>
+    </div>
+    <ul class="courses">
+      <li><a href="https://devfoundyacadamy.is-cool.dev/#/course/python-for-beginners"><strong>Python for Beginners</strong><span>Write real programs from your first line of code</span></a></li>
+      <li><a href="https://devfoundyacadamy.is-cool.dev/#/course/html-css-foundations"><strong>HTML and CSS Foundations</strong><span>Build accessible, responsive web pages from first principles</span></a></li>
+      <li><a href="https://devfoundyacadamy.is-cool.dev/#/course/intro-to-ai"><strong>Introduction to Artificial Intelligence</strong><span>How AI systems learn, where they fail, and how to judge them</span></a></li>
+    </ul>
+  </div>
+  <p class="school-refs" id="shop"><span>Quick references on this site</span><a class="link" href="resources">HTML, CSS and Git cheat sheets</a><a class="link" href="python-if-cheat-sheet">Python if statement cheat sheet</a></p>
+</section>
+
+<section class="section page music" id="music" aria-labelledby="music-home-title">
+  <div class="music-head">
+    <h2 id="music-home-title">DevFoundy Music</h2>
+    <p class="lede">Original tracks from the same studio that builds the apps and courses.</p>
+    <a class="link" href="music">Open DevFoundy Music</a>
+  </div>
+  <ol class="records">
+    <li class="record" data-music-track="shattered-truths">
+      <div class="record-art"><img src="assets/music/shattered-truths.svg" alt="" width="640" height="640" loading="lazy" decoding="async"><button type="button" class="record-play" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="mp-when-playing" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
+      <h3>Shattered Truths</h3><p><span>Gothic metalcore</span> <span data-music-duration="shattered-truths">4:29</span></p>
+    </li>
+    <li class="record" data-music-track="dark-experiment">
+      <div class="record-art"><img src="assets/music/dark-experiment.svg" alt="" width="640" height="640" loading="lazy" decoding="async"><button type="button" class="record-play" data-music-play="dark-experiment" aria-label="Play Dark Experiment"><span class="mp-when-paused" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="mp-when-playing" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
+      <h3>Dark Experiment</h3><p><span>Dark gothic metal</span> <span data-music-duration="dark-experiment">4:57</span></p>
+    </li>
+    <li class="record" data-music-track="the-reflection">
+      <div class="record-art"><img src="assets/music/the-reflection.svg" alt="" width="640" height="640" loading="lazy" decoding="async"><button type="button" class="record-play" data-music-play="the-reflection" aria-label="Play The Reflection"><span class="mp-when-paused" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="mp-when-playing" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
+      <h3>The Reflection</h3><p><span>Dark symphonic metal</span> <span data-music-duration="the-reflection">5:00</span></p>
+    </li>
+  </ol>
+  <p class="music-note"><span>Creative Direction — Kenta Takizawa</span><span>These tracks were created using AI-assisted music production.</span></p>
+</section>
+
+<section class="page journal" aria-labelledby="journal-title">
+  <div class="journal-head"><h2 id="journal-title">From the journal</h2><a class="link" href="journal">Read the journal</a></div>
+<!-- df:home-journal -->
+<ol class="entries">
+  <li><a href="blog/the-future-of-software-engineering-beyond-writing-code"><h3 data-no-i18n data-ja="ソフトウェアエンジニアリングの未来：コードを書くことの先へ">The Future of Software Engineering: Beyond Writing Code</h3><time datetime="2026-12-15" data-day data-no-i18n>15 Dec 2026</time></a></li>
+  <li><a href="blog/three-hours-one-song-practice-makes-perfect"><h3 data-no-i18n data-ja="3時間で1曲：練習を重ねて完成へ">Three Hours, One Song: Practice Makes Perfect</h3><time datetime="2026-12-08" data-day data-no-i18n>8 Dec 2026</time></a></li>
+  <li><a href="blog/the-hidden-cost-of-building-everything"><h3 data-no-i18n data-ja="何でも自分で作ることの、見えないコスト">The Hidden Cost of Building Everything</h3><time datetime="2026-12-06" data-day data-no-i18n>6 Dec 2026</time></a></li>
+</ol>
+<!-- /df:home-journal -->
+  <div class="follow">
+    <p>Follow the studio</p>
+<!-- df:home-social -->
+<ul class="follow-list"><li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer" lang="en">YouTube <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer" lang="en">Instagram <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer" lang="en">GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer" lang="en">Discord <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li></ul>
+<!-- /df:home-social -->
+  </div>
+</section>
+
+<section class="section page about" id="about" aria-labelledby="about-title">
+  <img class="about-art" src="assets/prints/desktop.svg" width="680" height="490" loading="lazy" decoding="async" alt="An illustrated cream desktop computer with a smiling blue screen, keyboard, and mouse.">
+  <div class="about-copy">
+    <h2 id="about-title">A little more about me.</h2>
+    <p>I’m Kenta, a student who likes making things, asking questions, and having a few different interests on the go. I play drums and guitar, enjoy chess, spend time gaming with friends, and help out behind the scenes in theatre. DevFoundy is where I share my projects and ideas, but it only shows one part of my life.</p>
+    <a class="link" href="my-story">Read my story</a>
+  </div>
+  <details class="about-more">
+    <summary>More on music, studies, chess, games, theatre and research</summary>
+    <div class="about-interests">
+      <article><h3>Drums, guitar &amp; the songs I keep coming back to.</h3><p>Music is a big part of my everyday life. I play drums and guitar, and I enjoy both performing and exploring my own musical ideas. I’m especially drawn to alternative rock and bands such as Radiohead, Muse, and Linkin Park, though I also listen to artists like Laufey and Daniel Caesar. A melody, bass line, or drum part can be enough to make a song stick with me. That interest also feeds into StageWrite Studio, my music-writing project.</p></article>
+      <article><h3>Learning through school and making things.</h3><p>I’m working through my studies across subjects including computer science, mathematics, the sciences, psychology, literature, and music. I care about doing well academically, but I’m most engaged when I can understand why something works or use it in a real project. Software development, AI, and the connection between technology and human behaviour are particular interests. Building something myself often gives me a reason to go beyond what I’ve learned in class.</p></article>
+      <article><h3>A game I play, and sometimes compete in.</h3><p>I enjoy playing chess and occasionally compete in tournaments. I currently have a 74% win rate in my FIDE games. Beyond the results, I like the challenge of considering different possibilities, taking my time, and learning from a decision that didn’t work out. There’s always another position to understand or a better move to find, which keeps it interesting.</p></article>
+      <article><h3>Still making time to play.</h3><p>Even with schoolwork and personal projects, I still enjoy playing games. I mostly go for FPS and competitive games, either on my own or with friends. Sometimes I want the challenge of a close match; other times I just want to switch off and have fun. I also try indie games now and then, partly because I enjoy seeing what someone can create from a simple idea.</p></article>
+      <article><h3>Working behind the scenes.</h3><p>Theatre tech is another part of my life. I work with lighting, sound, cues, and production planning, bringing different technical pieces together to support a performance. It gives me a different kind of creative work from building software: working with a team, communicating clearly, and thinking about how an audience experiences the finished result.</p></article>
+      <article><h3>Turning questions into something I can investigate.</h3><p>I’m also interested in writing research papers and learning how to investigate a question properly. I’m particularly curious about AI, psychology, and how people form connections with technology. I want to get better at reading existing research, comparing explanations, and separating an interesting opinion from something the evidence actually supports. It’s a direction I’m starting to explore alongside the more personal writing in my journal.</p></article>
+    </div>
+  </details>
+</section>
+
+<section class="page services" id="services" aria-labelledby="services-title">
+  <div class="services-head">
+    <h2 id="services-title">Website services</h2>
+    <p class="lede">Have something in mind? Let’s turn your idea into a website that feels like yours.</p>
+  </div>
+  <div class="service-pair">
+    <article>
+      <h3>Custom websites</h3>
+      <p>A website built around your business, your work, or your next idea, with clear content, responsive layouts, and a design that fits what you do.</p>
+      <ul class="service-kinds"><li>Business websites</li><li>Portfolios</li><li>Landing pages</li><li>Custom projects</li></ul>
+      <p class="actions"><a class="btn btn-ink" href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer">Start a project</a></p>
+    </article>
+    <article>
+      <h3>Website fixes &amp; improvements</h3>
+      <p>Already have a website? I can help fix broken features, improve mobile layouts, and update the design or content.</p>
+      <ul class="service-kinds"><li>Bug fixes</li><li>Mobile layouts</li><li>Design updates</li><li>Content updates</li></ul>
+      <p class="actions"><a class="btn btn-ink" href="mailto:devfoundy@gmail.com?subject=Website%20fixes">Email me about fixes</a><a class="link" href="https://forms.gle/M6V17srDZvvgB1tv6" target="_blank" rel="noopener noreferrer">Use the form (needs Google sign-in)</a></p>
+    </article>
+  </div>
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Before we say hello.</h2>
+    <dl>
+      <div><dt>Can you build a website for my idea?</dt><dd>Yes, I build custom websites. Send me a short description of your idea, the pages or features you have in mind, and any examples you like. We can discuss the scope and whether it’s a good fit.</dd></div>
+      <div><dt>How much does a custom website cost?</dt><dd>It depends on the project. Share what you need, your preferred timeline, and your budget range so we can discuss a suitable approach and quote.</dd></div>
+      <div><dt>Where can I find courses and references?</dt><dd class="prose">Courses are in <a href="https://devfoundyacadamy.is-cool.dev/">DevFoundy Academy</a>. Cheat sheets for HTML, CSS and Git are on the <a href="resources">Resources page</a>, free to read.</dd></div>
+      <div><dt>What’s the best way to contact you?</dt><dd class="prose">Email <a href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>, or use the project form if you need a new website.</dd></div>
+    </dl>
+  </section>
+</section>
+
+<section class="page feedback" aria-labelledby="feedback-title">
+<!-- df:testimonials -->
+<div class="ask"><h2 id="feedback-title">Used something I built?</h2><p>I’d like to hear what worked, what broke and what you expected instead.</p><a class="link" href="contact?topic=feedback">Tell me how it went</a></div>
+<!-- /df:testimonials -->
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-field">
+    <h2 id="contact-title"><span>Something in mind?</span> <span>Let’s make it happen.</span></h2>
+    <div class="contact-side">
+      <p class="lede">Tell me about a project, arrange a time to talk, or write with a question, some feedback or a quick hello.</p>
+      <p class="actions"><a class="btn btn-ink" href="contact">Write to me</a><a class="link" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a></p>
+      <ul class="contact-more">
+        <li><a class="link" href="https://forms.gle/2ffcEszsG8ZiswTe8" target="_blank" rel="noopener noreferrer">Fill in the project form</a></li>
+        <!-- The old booking page (calendar.app.google/jzWqqYgPvbkLx56) answered "Dynamic Link Not Found" on 22 Dec 2026. Put the new booking address in this href when there is one. -->
+        <li><a class="link" id="appointment" href="mailto:devfoundy@gmail.com?subject=Arrange%20a%20call">Email a few times to arrange a call</a></li>
+      </ul>
     </div>
   </div>
 </section>
-</div></main>
-<footer class="site-footer">
-  <div class="wrap studio-wrap">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand" href="#top" aria-label="DevFoundy home">DevFoundy<span>.</span></a>
+
+<section class="section page support" id="support" aria-labelledby="support-title">
+  <div class="support-copy">
+    <h2 id="support-title">Help keep DevFoundy open.</h2>
+    <p>I spend much of my free time building software, open-source projects and free learning resources. I believe useful technology and education should be accessible to everyone.</p>
+    <p>As I keep learning and developing my skills, I want to improve the tools, infrastructure and educational content behind DevFoundy. Your feedback and contributions help me make that work better for everyone.</p>
+    <p class="support-name">— Kenta, Founder of DevFoundy</p>
+  </div>
+  <div class="support-ways">
+    <h3>Support the community</h3>
+    <ul>
+      <li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer"><strong>Explore and star projects</strong><span>Discover the code behind DevFoundy on GitHub.</span></a></li>
+      <li><a href="https://github.com/DevFoundy/academy/issues" target="_blank" rel="noopener noreferrer"><strong>Share feedback and ideas</strong><span>Help us improve our free learning resources.</span></a></li>
+      <li><a href="https://devfoundyacadamy.is-cool.dev/"><strong>Learn and share</strong><span>Explore the Academy and recommend it to others.</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<!-- df:footer -->
+<footer class="foot">
+  <div class="page">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="./" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
         <p>An independent software studio in Bangkok, run by Kenta Takizawa. Built out of curiosity.</p>
+        <a class="foot-mail" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>
       </div>
-      <nav class="footer-col" aria-labelledby="footer-products">
-        <h2 id="footer-products">Products</h2>
-        <ul>
-          <li><a href="https://devfoundyacadamy.is-cool.dev/">DevFoundy Academy</a></li>
-          <li><a href="https://stagewrite.is-local.org/">StageWrite Studio</a></li>
-          <li><a href="https://foundycanvas.is-a-fullstack.dev/">FoundyCanvas</a></li>
-          <li><a href="https://foundyflashcards.is-local.org/">Foundy Flashcards</a></li>
-          <li>FoundyFit <span class="footer-tag">Beta</span></li>
-          <li><a href="https://sleeve.is-local.org/">Sleeve</a> <span class="footer-tag">Live · 1.1</span></li>
-          <li><a href="https://kineticform.is-cool.dev/">KineticForm</a></li>
-          <li><a href="https://foundychess.is-local.org/">FoundyChess</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-labelledby="footer-studio">
-        <h2 id="footer-studio">The studio</h2>
-        <ul>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="music.html">Music</a></li>
-          <li><a href="journal.html">Journal</a></li>
-          <li><a href="my-story.html">My story</a></li>
-          <li><a href="resources.html">Resources</a></li>
-          <li><a href="#services">Website services</a></li>
-          <li><a href="#faq">Frequently asked questions</a></li>
-          <li><a href="#support">Support DevFoundy</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-labelledby="footer-connect">
-        <h2 id="footer-connect">Connect</h2>
-        <ul>
-          <li><a href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a></li>
-          <li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </nav>
+      <nav aria-labelledby="foot-products"><h2 id="foot-products">Products</h2><ul><li><a href="products/stagewrite">StageWrite Studio</a></li><li><a href="products/academy">DevFoundy Academy</a></li><li><a href="products/foundycanvas">FoundyCanvas</a></li><li><a href="products/foundychess">FoundyChess</a></li><li><a href="products/foundy-flashcards">Foundy Flashcards</a></li><li><a href="products/sleeve">Sleeve</a></li><li><a href="products/kineticform">KineticForm</a></li><li><a href="products/foundyfit">FoundyFit</a></li><li><a href="projects">See all products</a></li></ul></nav>
+      <nav aria-labelledby="foot-studio"><h2 id="foot-studio">The studio</h2><ul><li><a href="my-story">My story</a></li><li><a href="journal">Journal</a></li><li><a href="music">Music</a></li><li><a href="changelog">Changelog</a></li><li><a href="resources">Resources</a></li><li><a href="./#services">Website services</a></li><li><a href="./#support">Support DevFoundy</a></li></ul></nav>
+      <nav aria-labelledby="foot-connect"><h2 id="foot-connect">Connect</h2><ul><li><a href="contact">Contact</a></li><li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer">Discord <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="feed.xml">RSS feed</a></li></ul></nav>
     </div>
-    <div class="footer-bottom">
-      <p>© <span id="year">2026</span> DevFoundy. Created by Kenta.</p>
-      <a href="#top">Back to top ↑</a>
+    <div class="foot-end">
+      <p>© 2026 DevFoundy. Created by Kenta.</p>
+      <a href="#main">Back to top</a>
     </div>
   </div>
 </footer>
+<!-- /df:footer -->
 
-<script>const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
-
-

@@ -1,0 +1,20 @@
+{
+ "I'd Like to Turn Subtitles On Before the Story Starts — The DevFoundy Journal": "ストーリーが始まる前に字幕をオンにするのが好きです - DevFoundy Journal",
+ "Imagine starting a game for the first time.": "初めてゲームを始めるのを想像してみてください。",
+ "A scene begins immediately. Characters are speaking, something important is happening, and you realise you'd like subtitles.": "すぐにシーンが始まります。 キャラクターは話していますが、重要なことは起こっていますし、字幕のように気づくでしょう。",
+ "But you haven't reached the menu where you can turn them on.": "しかし、あなたはそれらをオンにすることができますメニューに達していない。",
+ "It seems like a small ordering problem. The option exists. It just arrives after the moment when you needed it.": "小さな注文の問題みたいです。 オプションが存在します。 必要な瞬間から到着します。",
+ "That's the kind of detail I find interesting about designing an introduction.": "そういうディテールで紹介をデザインするのが面白いです。",
+ "Let People Prepare": "人が準備する",
+ "I think a short setup screen can be useful if it gives people choices that affect the experience they're about to have.": "経験に影響を及ぼす人々の選択を与えると、セットアップ画面が便利です。",
+ "Subtitles would be one of those choices. Text size and contrast could matter too.": "サブタイトルは、これらの選択肢の1つです。 テキストサイズやコントラストも問題ありません。",
+ "I wouldn't want to answer a huge questionnaire before playing. But a few relevant settings would be different from asking someone to customise everything at once.": "遊びの前に巨大なアンケートに答えたくない。 しかし、いくつかの関連する設定は、誰かに一度にすべてをカスタマイズするために尋ねることとは異なるだろう.",
+ "The purpose would be to help them follow what happens next.": "目的は、次のことを実行するのに役立ちます。",
+ "The Words Need to Be Usable": "言葉は使用可能である必要があります",
+ "Having subtitles available is only the beginning.": "字幕をつけるだけでは始まります。",
+ "Can I read them against the background? Is it clear who's speaking? Do they remain on screen long enough for the amount of text?": "背景から読むことはできますか? 誰が話しているの? テキストの量に十分スクリーンに残っているの?",
+ "I'm not an expert in designing subtitles. But those are questions I'd want to ask if I were creating a story that depended on people understanding dialogue.": "私は字幕の設計の専門家ではありません。 しかし、人々は、対話を理解することに依存した話を作成していたかどうかを尋ねたいという疑問があります。",
+ "I also like the idea of letting someone change their choice later without losing their place.": "私はまた、誰かが自分の場所を失うことなく、後で自分の選択を変更できるようにするという考えが好きです。",
+ "The introduction might be something a developer has watched hundreds of times. For the person starting the game, it's the first time.": "導入は、開発者が数百回見てきたものかもしれません。 ゲームを始める方には初めてです。",
+ "I'd want to give them a fair chance to experience it.": "私は彼らに経験する公平なチャンスを与えたいです。"
+}

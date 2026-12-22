@@ -1,0 +1,21 @@
+{
+ "Describe the Bug Before Trying to Fix It — The DevFoundy Journal": "修正しようとする前にバグを記述 — DevFoundy Journal",
+ "When something in a project doesn't work, it's tempting to start changing things immediately.": "プロジェクトで何かがうまくいかない場合、すぐに変更を加えたくなるものです。",
+ "There's a problem on the screen, and the obvious aim is to make it disappear.": "画面に問題が発生しており、当然の目的はそれを消すことである。",
+ "But before choosing a fix, I think there's value in describing the problem properly.": "しかし、解決策を選ぶ前に、問題を適切に説明することが重要だと私は思います。",
+ "What did I do? What did I expect? What actually happened?": "私は何をしたのか？何を期待していたのか？実際に何が起こったのか？",
+ "Those are simple questions, but they can make a vague issue much more concrete.": "これらは単純な質問だが、漠然とした問題をはるかに具体的にすることができる。",
+ "The Difference Matters": "違いが重要だ",
+ "Imagine pressing a save button.": "保存ボタンを押す場面を想像してみてください。",
+ "“Saving is broken” could mean several things. The button might not respond. An error might appear. The page might say the save succeeded, but the result might be missing when you return.": "「保存機能が壊れています」というメッセージは、いくつかの状況を示している可能性があります。ボタンが反応しない場合、エラーメッセージが表示される場合、ページには保存が成功したと表示されていても、後からページに戻ると保存結果が反映されていない場合があります。",
+ "Those experiences look related, but they point towards different questions.": "これらの経験は関連しているように見えるが、それぞれ異なる疑問を提起している。",
+ "I'd want to know which one I'm dealing with before deciding what to change.": "変更内容を決定する前に、自分がどの問題に対処しているのかを知りたい。",
+ "Make It Possible to Repeat": "繰り返し可能にする",
+ "A problem I can reproduce is easier to examine than one I only remember roughly.": "再現可能な問題は、漠然としか覚えていない問題よりも調査しやすい。",
+ "If particular steps lead to it, writing those steps down gives me something to return to after making a change.": "もし特定の手順を踏むことでそれが実現できるのであれば、その手順を書き留めておくことで、変更を加えた後に立ち返るべきものとなる。",
+ "I can check whether the same task now behaves differently, instead of deciding that things seem better because the page opens.": "ページが開いたからといって状況が良くなったと判断するのではなく、同じタスクが以前とは異なる動作をするかどうかを確認することができます。",
+ "That seems useful whether I'm working something out myself or asking for help.": "それは、自分で何かを解決しようとしている場合でも、助けを求めている場合でも、役に立ちそうです。",
+ "I don't think describing a bug guarantees that I'll understand the cause. There may still be plenty of unfamiliar code to work through.": "バグの説明をしたからといって、原因が理解できるとは限りません。まだ理解できないコードがたくさんあるかもしれません。",
+ "But it gives the investigation a clearer beginning.": "しかし、それは捜査のより明確な出発点となる。",
+ "Before I ask how to fix something, I want to be able to explain what “fixed” would actually look like.": "何かを直す方法を尋ねる前に、「直った」状態が実際にどのようなものかを説明できるようにしておきたい。"
+}

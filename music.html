@@ -1,71 +1,172 @@
 <!DOCTYPE html>
-<html lang="en"><head><script>try{document.documentElement.dataset.language=localStorage.getItem("devfoundy-language")==="ja"?"ja":"en"}catch{document.documentElement.dataset.language="en"}</script><meta charset="UTF-8"><script>(()=>{let theme='light';try{const saved=localStorage.getItem('devfoundy-theme');if(saved==='light'||saved==='dark')theme=saved;else if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}catch{if(matchMedia('(prefers-color-scheme: dark)').matches)theme='dark';}document.documentElement.dataset.theme=theme;})();</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><meta name="description" content="Listen to DevFoundy Music: AI-assisted rock and metal tracks with creative direction by Kenta Takizawa, part of the DevFoundy creative ecosystem."><title>DevFoundy Music — DevFoundy</title><link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/music"><link rel="icon" href="assets/prints/mark.svg"><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--studio-paper);color:var(--studio-ink);line-height:1.6}:root{--paper:var(--tone-f6f4ee);--ink:var(--tone-202d27);--muted:var(--tone-657068);--line:var(--tone-dcded4);--green:var(--tone-294a38);--white:var(--tone-fffefa)}body>header a,body>footer a{color:inherit;text-decoration:none}body>header button{font:inherit}body>header a:focus-visible,body>header button:focus-visible,body>footer a:focus-visible{outline:3px solid var(--tone-719a43);outline-offset:5px}.brand{font-size:28px}body>header nav{font-size:13px;font-weight:600}.nav-cta{border:1px solid var(--green);background:var(--green);color:var(--white);border-radius:7px;font-size:13px;transition:transform .2s,background .2s}.nav-cta:hover{background:var(--tone-3d604b);color:var(--white);transform:translateY(-2px)}body>header nav a:not(.nav-cta):hover{color:var(--tone-718653)}.menu{border-radius:6px;font-size:12px}@media(max-width:1000px){body>header nav{position:absolute;top:100%;left:0;right:0;padding:22px;flex-direction:column;gap:18px}body>header nav.open{display:flex}}body>footer{padding:26px 0;border-top:1px solid var(--line)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-inner p{font-size:11px;color:var(--muted);margin:0}.footer-inner>a:last-child{font-size:11px}@media(max-width:680px){.footer-inner{flex-wrap:wrap}.footer-inner p{order:3;flex-basis:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav-cta{transition:none}}
-</style><link rel="stylesheet" href="assets/theme.css?v=2"><script src="assets/theme.js?v=2" defer></script><link rel="stylesheet" href="assets/site-language.css?v=3"><script src="assets/page-translations.js?v=14" defer></script><script src="assets/site-language.js?v=7" defer></script><link rel="stylesheet" href="assets/music-player.css?v=1"><script src="assets/music/tracks.js?v=2" defer></script><script src="assets/music-player.js?v=2" defer></script><link rel="stylesheet" href="assets/music.css?v=1"></head>
-<body id="top"><a class="skip-link" href="#main">Skip to music</a><header><div class="wrap nav"><a class="brand" href="index.html" aria-label="DevFoundy home">DevFoundy<span>.</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button><nav id="navigation" aria-label="Main navigation">
-  <a href="index.html#ecosystem">Products</a>
-  <a href="projects.html">Projects</a>
-  <a href="music.html" aria-current="page">Music</a>
-  <a href="journal.html">Journal</a>
-  <a href="index.html#about">About</a>
-  <a href="https://devfoundyacadamy.is-cool.dev/">Academy</a>
-  <a class="nav-cta" href="index.html#contact">Get in touch</a>
-</nav><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div></header>
-<main id="main" class="wrap">
-<section class="music-hero" aria-labelledby="music-title">
-<h1 id="music-title">DevFoundy <em>Music</em></h1>
-<div class="music-intro"><p class="music-subtitle">Where technology meets creativity.</p>
-<p>Music sits alongside the apps, websites and learning resources in the DevFoundy creative ecosystem.</p>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></div>
-</section>
-<section class="music-featured" data-music-track="shattered-truths" aria-labelledby="music-featured-title">
-<img class="music-art" src="assets/music/shattered-truths.svg" width="800" height="800" alt="Shattered Truths cover art: a pane shattered from an off-centre impact into cream and orange shards on indigo" fetchpriority="high">
-<div class="music-featured-body"><p class="music-label">Featured track</p><h2 id="music-featured-title" lang="en">Shattered Truths</h2>
-<p class="music-meta"><span>Gothic metalcore</span><span class="music-time" data-music-duration="shattered-truths">4:29</span></p>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p>
-<canvas class="music-wave" data-music-wave="shattered-truths" aria-hidden="true"></canvas>
-<div class="music-actions"><button type="button" class="music-play music-play-wide" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play</span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>Pause</span></button><button type="button" class="music-open" data-music-open>Open player</button></div></div></section>
-<section class="music-tracks" aria-labelledby="music-tracks-title">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevFoundy Music — DevFoundy</title>
+<meta name="description" content="Listen to DevFoundy Music: AI-assisted rock and metal tracks with creative direction by Kenta Takizawa, part of the DevFoundy creative ecosystem.">
+<!-- df:social crumb="Music" -->
+<link rel="canonical" href="https://devfoundy.devfoundy.workers.dev/music">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DevFoundy">
+<meta property="og:title" content="DevFoundy Music — DevFoundy">
+<meta property="og:description" content="Listen to DevFoundy Music: AI-assisted rock and metal tracks with creative direction by Kenta Takizawa, part of the DevFoundy creative ecosystem.">
+<meta property="og:url" content="https://devfoundy.devfoundy.workers.dev/music">
+<meta property="og:image" content="https://devfoundy.devfoundy.workers.dev/assets/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DevFoundy, an independent software studio in Bangkok, beside the orange asterisk mark">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevFoundy","item":"https://devfoundy.devfoundy.workers.dev/"},{"@type":"ListItem","position":2,"name":"Music","item":"https://devfoundy.devfoundy.workers.dev/music"}]}</script>
+<!-- /df:social -->
+<!-- df:music-data -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicPlaylist","name":"DevFoundy Music","url":"https://devfoundy.devfoundy.workers.dev/music","numTracks":7,"track":[{"@type":"MusicRecording","name":"Shattered Truths","genre":"Gothic metalcore","duration":"PT4M29S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/shattered-truths.svg"},{"@type":"MusicRecording","name":"Dark Experiment","genre":"Dark gothic metal","duration":"PT4M57S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/dark-experiment.svg"},{"@type":"MusicRecording","name":"The Reflection","genre":"Dark symphonic metal","duration":"PT5M0S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/the-reflection.svg"},{"@type":"MusicRecording","name":"Who Am I","genre":"Explosive alt rock","duration":"PT4M49S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/who-am-i.svg"},{"@type":"MusicRecording","name":"Broken Frequency","genre":"Brooding alt rock","duration":"PT4M10S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/broken-frequency.svg"},{"@type":"MusicRecording","name":"Grey Mirrors","genre":"Progressive metal","duration":"PT4M59S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/grey-mirrors.svg"},{"@type":"MusicRecording","name":"Relic of Time","genre":"Deathcore","duration":"PT4M24S","url":"https://devfoundy.devfoundy.workers.dev/music","image":"https://devfoundy.devfoundy.workers.dev/assets/music/relic-of-time.svg"}]}</script>
+<!-- /df:music-data -->
+<!-- df:head css="music" -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0e0e">
+<script>(()=>{const l=location,d=document.documentElement,s=k=>{try{return localStorage.getItem(k)}catch{}};if(l.hostname==='devfoundy.github.io'&&/^\/DevFoundy(?:\/|$)/i.test(l.pathname)){l.replace('https://devfoundy.devfoundy.workers.dev/'+l.pathname.replace(/^\/DevFoundy\/?/i,'')+l.search+l.hash);return}d.classList.add('js');const t=s('devfoundy-theme');d.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=d.dataset.theme==='dark'?'#0f0e0e':'#f5f5f3');const D=window.DF={root:new URL('./',l.href).href,page:'music'};D.load=()=>D.dict||=Promise.all(['common',D.page].map(k=>fetch(D.root+'assets/i18n/'+k+'.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>{D.bad=1;return{}}))).then(a=>{if(D.bad)D.bad=D.dict=0;return Object.assign({},...a)});if(s('devfoundy-language')==='ja'){d.dataset.language=d.lang='ja';d.classList.add('ja-wait');D.load();setTimeout(()=>d.classList.remove('ja-wait'),1500)}})()</script>
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<link rel="icon" href="assets/prints/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css?v=20dfdbb7">
+<link rel="stylesheet" href="assets/css/music.css?v=4de26315">
+<link rel="stylesheet" href="assets/music-player.css?v=b72ac8f1">
+<script src="assets/music/tracks.js?v=be8f290f" defer></script>
+<script src="assets/music-player.js?v=25fd1788" data-full="assets/music-player-full.js?v=7dbe7119" defer></script>
+<script src="assets/js/i18n.js?v=cffa3f8b" defer></script>
+<script src="assets/js/shell.js?v=0715ac66" defer></script>
+<!-- /df:head -->
+</head>
+<body id="top">
+<!-- df:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-top>
+  <div class="page top-in">
+    <a class="brand" href="./" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+    <nav class="top-nav" id="navigation" aria-label="Main navigation">
+      <a href="projects">Products</a>
+      <a href="https://devfoundyacadamy.is-cool.dev/">Academy <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a>
+      <a href="journal">Journal</a>
+      <a href="music" aria-current="page">Music</a>
+      <a href="my-story">About</a>
+      <a class="nav-contact" href="contact">Contact</a>
+    </nav>
+    <div class="top-tools">
+      <button class="tool tool-search" type="button" data-palette data-src="assets/js/palette.js?v=bc3d32af" data-css="assets/css/palette.css?v=855d4a7d" data-index="assets/search.json" aria-haspopup="dialog" hidden><span class="sr">Search the site</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg><kbd data-kbd aria-hidden="true">⌘K</kbd></button>
+      <button class="tool tool-lang" type="button" data-lang-toggle data-no-i18n lang="ja" title="日本語に切り替える" hidden>日本語</button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="fill" d="M8 2.5a5.5 5.5 0 0 1 0 11z"/></svg></button>
+      <a class="btn btn-ink top-cta" href="contact">Contact</a>
+      <button class="tool tool-menu" type="button" data-menu aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /df:header -->
+<main id="main">
+<div class="page release">
+  <section class="release-intro" aria-labelledby="music-title">
+    <h1 id="music-title">DevFoundy Music</h1>
+    <p class="lede">Where technology meets creativity.</p>
+    <p class="muted">Music sits alongside the apps, websites and learning resources in the DevFoundy creative ecosystem.</p>
+  </section>
+  <section class="release-track" data-music-track="shattered-truths" aria-labelledby="music-featured-title">
+    <img class="release-art" src="assets/music/shattered-truths.svg" width="800" height="800" alt="Shattered Truths cover art: a pane shattered from an off-centre impact into cream and orange shards on indigo" fetchpriority="high">
+    <div class="release-body">
+      <h2 id="music-featured-title" lang="en" data-no-i18n>Shattered Truths</h2>
+      <p class="release-meta"><span>Featured track</span><span>Gothic metalcore</span><span data-music-duration="shattered-truths">4:29</span></p>
+      <canvas class="release-wave" data-music-wave="shattered-truths" aria-hidden="true"></canvas>
+      <div class="release-actions">
+        <button type="button" class="btn release-play" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play</span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>Pause</span></button>
+        <button type="button" class="btn btn-line" data-music-open>Open player</button>
+      </div>
+    </div>
+  </section>
+</div>
+<section class="page release-list" aria-labelledby="music-tracks-title">
 <h2 id="music-tracks-title">Tracks</h2>
-<ul class="music-grid">
-<li class="music-card" data-music-track="shattered-truths">
-<img class="music-art" src="assets/music/shattered-truths.svg" width="800" height="800" alt="Shattered Truths cover art: a pane shattered from an off-centre impact into cream and orange shards on indigo" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Shattered Truths</h3><p class="music-meta"><span>Gothic metalcore</span><span class="music-time" data-music-duration="shattered-truths">4:29</span></p></div><button type="button" class="music-play" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="shattered-truths" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="dark-experiment">
-<img class="music-art" src="assets/music/dark-experiment.svg" width="800" height="800" alt="Dark Experiment cover art: green scan lines bending around an orange disc on black" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Dark Experiment</h3><p class="music-meta"><span>Dark gothic metal</span><span class="music-time" data-music-duration="dark-experiment">4:57</span></p></div><button type="button" class="music-play" data-music-play="dark-experiment" aria-label="Play Dark Experiment"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="dark-experiment" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="the-reflection">
-<img class="music-art" src="assets/music/the-reflection.svg" width="800" height="800" alt="The Reflection cover art: nested arches mirrored in broken slices below a horizon" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">The Reflection</h3><p class="music-meta"><span>Dark symphonic metal</span><span class="music-time" data-music-duration="the-reflection">5:00</span></p></div><button type="button" class="music-play" data-music-play="the-reflection" aria-label="Play The Reflection"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="the-reflection" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="who-am-i">
-<img class="music-art" src="assets/music/who-am-i.svg" width="800" height="800" alt="Who Am I cover art: concentric orange, cream, indigo and pink rings split by a dark vertical line" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Who Am I</h3><p class="music-meta"><span>Explosive alt rock</span><span class="music-time" data-music-duration="who-am-i">4:49</span></p></div><button type="button" class="music-play" data-music-play="who-am-i" aria-label="Play Who Am I"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="who-am-i" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="broken-frequency">
-<img class="music-art" src="assets/music/broken-frequency.svg" width="800" height="800" alt="Broken Frequency cover art: indigo and orange waveform bars knocked out of line on lime" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Broken Frequency</h3><p class="music-meta"><span>Brooding alt rock</span><span class="music-time" data-music-duration="broken-frequency">4:10</span></p></div><button type="button" class="music-play" data-music-play="broken-frequency" aria-label="Play Broken Frequency"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="broken-frequency" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="grey-mirrors">
-<img class="music-art" src="assets/music/grey-mirrors.svg" width="800" height="800" alt="Grey Mirrors cover art: rotating grey squares closing in on an orange point" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Grey Mirrors</h3><p class="music-meta"><span>Progressive metal</span><span class="music-time" data-music-duration="grey-mirrors">4:59</span></p></div><button type="button" class="music-play" data-music-play="grey-mirrors" aria-label="Play Grey Mirrors"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="grey-mirrors" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-<li class="music-card" data-music-track="relic-of-time">
-<img class="music-art" src="assets/music/relic-of-time.svg" width="800" height="800" alt="Relic of Time cover art: an hourglass built from cream and orange bands" loading="lazy">
-<div class="music-card-head"><div><h3 lang="en">Relic of Time</h3><p class="music-meta"><span>Deathcore</span><span class="music-time" data-music-duration="relic-of-time">4:24</span></p></div><button type="button" class="music-play" data-music-play="relic-of-time" aria-label="Play Relic of Time"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button></div>
-<canvas class="music-wave" data-music-wave="relic-of-time" aria-hidden="true"></canvas>
-<p class="music-credit">Creative Direction — Kenta Takizawa</p></li>
-</ul>
-<p class="music-disclosure">These tracks were created using AI-assisted music production.</p>
+<!-- df:music-tracks -->
+<ol class="tracks">
+<li class="track" data-music-track="shattered-truths">
+<button type="button" class="track-play" data-music-play="shattered-truths" aria-label="Play Shattered Truths"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/shattered-truths.svg" width="800" height="800" alt="Shattered Truths cover art: a pane shattered from an off-centre impact into cream and orange shards on indigo" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Shattered Truths</h3><p>Gothic metalcore</p></div>
+<canvas class="track-wave" data-music-wave="shattered-truths" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="shattered-truths">4:29</span>
+</li>
+<li class="track" data-music-track="dark-experiment">
+<button type="button" class="track-play" data-music-play="dark-experiment" aria-label="Play Dark Experiment"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/dark-experiment.svg" width="800" height="800" alt="Dark Experiment cover art: green scan lines bending around an orange disc on black" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Dark Experiment</h3><p>Dark gothic metal</p></div>
+<canvas class="track-wave" data-music-wave="dark-experiment" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="dark-experiment">4:57</span>
+</li>
+<li class="track" data-music-track="the-reflection">
+<button type="button" class="track-play" data-music-play="the-reflection" aria-label="Play The Reflection"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/the-reflection.svg" width="800" height="800" alt="The Reflection cover art: nested arches mirrored in broken slices below a horizon" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>The Reflection</h3><p>Dark symphonic metal</p></div>
+<canvas class="track-wave" data-music-wave="the-reflection" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="the-reflection">5:00</span>
+</li>
+<li class="track" data-music-track="who-am-i">
+<button type="button" class="track-play" data-music-play="who-am-i" aria-label="Play Who Am I"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/who-am-i.svg" width="800" height="800" alt="Who Am I cover art: concentric orange, cream, indigo and pink rings split by a dark vertical line" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Who Am I</h3><p>Explosive alt rock</p></div>
+<canvas class="track-wave" data-music-wave="who-am-i" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="who-am-i">4:49</span>
+</li>
+<li class="track" data-music-track="broken-frequency">
+<button type="button" class="track-play" data-music-play="broken-frequency" aria-label="Play Broken Frequency"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/broken-frequency.svg" width="800" height="800" alt="Broken Frequency cover art: indigo and orange waveform bars knocked out of line on lime" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Broken Frequency</h3><p>Brooding alt rock</p></div>
+<canvas class="track-wave" data-music-wave="broken-frequency" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="broken-frequency">4:10</span>
+</li>
+<li class="track" data-music-track="grey-mirrors">
+<button type="button" class="track-play" data-music-play="grey-mirrors" aria-label="Play Grey Mirrors"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/grey-mirrors.svg" width="800" height="800" alt="Grey Mirrors cover art: rotating grey squares closing in on an orange point" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Grey Mirrors</h3><p>Progressive metal</p></div>
+<canvas class="track-wave" data-music-wave="grey-mirrors" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="grey-mirrors">4:59</span>
+</li>
+<li class="track" data-music-track="relic-of-time">
+<button type="button" class="track-play" data-music-play="relic-of-time" aria-label="Play Relic of Time"><span class="mp-when-paused"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="mp-when-playing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+<img class="track-art" src="assets/music/relic-of-time.svg" width="800" height="800" alt="Relic of Time cover art: an hourglass built from cream and orange bands" loading="lazy">
+<div class="track-name"><h3 lang="en" data-no-i18n>Relic of Time</h3><p>Deathcore</p></div>
+<canvas class="track-wave" data-music-wave="relic-of-time" aria-hidden="true"></canvas>
+<span class="track-time" data-music-duration="relic-of-time">4:24</span>
+</li>
+</ol>
+<!-- /df:music-tracks -->
+</section>
+<section class="page release-credits" aria-labelledby="music-credits-title">
+  <h2 id="music-credits-title">Credits</h2>
+  <div class="release-notes">
+    <p class="release-credit">Creative Direction — Kenta Takizawa</p>
+    <p class="muted">These tracks were created using AI-assisted music production.</p>
+    <p class="muted">The player keeps your place when you move to another page of the site.</p>
+  </div>
 </section>
 </main>
-<footer><div class="wrap footer-inner"><a class="brand" href="index.html">DevFoundy<span>.</span></a><p>© <span id="year">2026</span> DevFoundy. Created by Kenta.</p><a href="#top">Back to top ↑</a></div></footer>
-<script>const menu=document.querySelector('.menu'),nav=document.getElementById('navigation');const setMenu=open=>{menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)};menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',event=>{if(event.target.closest('a'))setMenu(false)});document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});</script><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<!-- df:footer -->
+<footer class="foot">
+  <div class="page">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="./" aria-label="DevFoundy home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="mark-field" width="48" height="48"/><g class="mark-spokes" transform="translate(24 24)"><path d="M-3-18h6v36h-6z"/><path d="M-3-18h6v36h-6z" transform="rotate(45)"/><path d="M-3-18h6v36h-6z" transform="rotate(90)"/><path d="M-3-18h6v36h-6z" transform="rotate(135)"/></g></svg><span class="brand-word">DevFoundy<i>.</i></span></a>
+        <p>An independent software studio in Bangkok, run by Kenta Takizawa. Built out of curiosity.</p>
+        <a class="foot-mail" href="mailto:devfoundy@gmail.com">devfoundy@gmail.com</a>
+      </div>
+      <nav aria-labelledby="foot-products"><h2 id="foot-products">Products</h2><ul><li><a href="products/stagewrite">StageWrite Studio</a></li><li><a href="products/academy">DevFoundy Academy</a></li><li><a href="products/foundycanvas">FoundyCanvas</a></li><li><a href="products/foundychess">FoundyChess</a></li><li><a href="products/foundy-flashcards">Foundy Flashcards</a></li><li><a href="products/sleeve">Sleeve</a></li><li><a href="products/kineticform">KineticForm</a></li><li><a href="products/foundyfit">FoundyFit</a></li><li><a href="projects">See all products</a></li></ul></nav>
+      <nav aria-labelledby="foot-studio"><h2 id="foot-studio">The studio</h2><ul><li><a href="my-story">My story</a></li><li><a href="journal">Journal</a></li><li><a href="music">Music</a></li><li><a href="changelog">Changelog</a></li><li><a href="resources">Resources</a></li><li><a href="./#services">Website services</a></li><li><a href="./#support">Support DevFoundy</a></li></ul></nav>
+      <nav aria-labelledby="foot-connect"><h2 id="foot-connect">Connect</h2><ul><li><a href="contact">Contact</a></li><li><a href="https://www.youtube.com/@Devfoundy" target="_blank" rel="noopener noreferrer">YouTube <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://www.instagram.com/devfoundy/" target="_blank" rel="noopener noreferrer">Instagram <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://github.com/DevFoundy" target="_blank" rel="noopener noreferrer">GitHub <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="https://discord.com/users/746212301874528336" target="_blank" rel="noopener noreferrer">Discord <svg class="i i-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a></li><li><a href="feed.xml">RSS feed</a></li></ul></nav>
+    </div>
+    <div class="foot-end">
+      <p>© 2026 DevFoundy. Created by Kenta.</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </div>
+</footer>
+<!-- /df:footer -->
+</body>
+</html>

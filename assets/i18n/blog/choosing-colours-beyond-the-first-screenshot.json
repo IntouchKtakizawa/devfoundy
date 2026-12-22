@@ -1,0 +1,18 @@
+{
+ "Choosing Colours Beyond the First Screenshot — The DevFoundy Journal": "最初のスクリーンショットを超えて色を選ぶ - DevFoundy Journal",
+ "Colour is one of the enjoyable parts of working on a design.": "色は、デザイン作業における楽しい要素の一つです。",
+ "A small change can affect the whole mood of a page. The same layout can feel quieter, brighter, more playful, or more formal depending on the palette around it.": "ちょっとした変更でも、ページ全体の雰囲気を大きく左右する。同じレイアウトでも、周囲の配色によって、より落ち着いた印象になったり、より明るく感じられたり、より遊び心のある印象になったり、よりフォーマルな印象になったりする。",
+ "But a colour combination that looks good in one screenshot still needs to work in the rest of the interface.": "しかし、あるスクリーンショットでは見栄えの良い色の組み合わせでも、インターフェースの他の部分でもうまく機能する必要がある。",
+ "The Smaller Text Matters": "小さな文字が重要",
+ "A large heading is only one part of a page.": "大きな見出しは、ページの一部にすぎません。",
+ "There might also be captions, input labels, secondary buttons, and status messages. I'd want to look at those before deciding the palette is finished.": "キャプション、入力ラベル、補助ボタン、ステータスメッセージなども含まれる可能性があります。パレットが完成したと判断する前に、それらも確認しておきたいです。",
+ "If the quieter text becomes difficult to read, making it subtle hasn't really helped the design.": "文字の音量を小さくすると読みにくくなる場合、音量を小さくしてもデザイン上のメリットはあまりない。",
+ "The same goes for the colours of links and selected items. People need to recognise those differences while using the page.": "リンクや選択されたアイテムの色についても同様です。ユーザーはページを利用する際に、これらの違いを認識する必要があります。",
+ "Try the Less Attractive States Too": "魅力に欠ける州も試してみよう",
+ "An empty input, a disabled button, and an error message might not be the most exciting parts to arrange in a preview.": "空の入力欄、無効になっているボタン、エラーメッセージなどは、プレビュー画面に配置する要素としてはあまり面白くないかもしれません。",
+ "They're still part of the product.": "それらは依然として製品の一部である。",
+ "I'd want to see whether the colours explain those states clearly, including whether the message still makes sense without relying on colour alone.": "色によってそれぞれの状態が明確に説明されているかどうか、また、色だけに頼らなくてもメッセージが意味を成すかどうかを確認したい。",
+ "A label or icon can give the difference another way to be understood.": "ラベルやアイコンを使うことで、違いを別の方法で理解してもらうことができる。",
+ "I enjoy the visual side of these decisions. I just don't want to stop at the version that looks best in a single image.": "私はこうした決定における視覚的な側面を楽しんでいます。ただ、一枚の画像で最も見栄えの良いバージョンで満足したくないのです。",
+ "A palette becomes more interesting to me when it can support the ordinary, messy variety of things that happen while someone actually uses a website.": "ウェブサイトを実際に利用する際に発生する、ありふれた、雑多な様々な出来事を表現できるパレットは、私にとってより魅力的なものとなる。"
+}

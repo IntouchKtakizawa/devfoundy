@@ -1,0 +1,22 @@
+{
+ "I'd Like Some Choice About When Software Updates — The DevFoundy Journal": "ソフトウェアの更新についていくつかの選択肢が好きです - DevFoundy Journal",
+ "I want software to improve.": "ソフトウェアを改善したい。",
+ "Fixes, clearer interfaces, and useful features are all good reasons to keep developing a product.": "修正、より明確なインターフェイス、および有用な特徴はプロダクトを開発し続けるためにすべてのよい理由です。",
+ "But the moment an update appears can affect how it feels to the person using it.": "しかし、更新の瞬間は、それを使用している人に感じる方法に影響を与えることができます。",
+ "If I'm halfway through a task, restarting an application might be the last thing I want to think about.": "タスクを途中で割ると、アプリケーションを再起動すると、私が考える最後のものになるかもしれません。",
+ "Tell Me What Needs to Happen": "Happenの必要性を私に言う",
+ "Does the update need a restart? Will the current work be preserved? Can I finish what I'm doing first?": "アップデートは再起動が必要ですか? 現在の作業は保存されますか? 最初は何をやっているの?",
+ "Those are the practical questions I'd want answered.": "答えたいという実用的な質問です。",
+ "I don't need an elaborate announcement for every change. I just need enough information to decide what to do next.": "変更ごとに精緻な発表を必要としません。 私は、次のことを決定するために十分な情報を必要とする.",
+ "If there's a choice to update later, I'd like it to be clear what choosing later means.": "後で更新する選択肢があるとしたら、後で何を選ぶか明確にしたいです。",
+ "Returning Shouldn't Be a Surprise": "返品は、サプライズされない",
+ "An update can also change where familiar actions live.": "更新は、親しみある行動が住んでいる場所を変更することもできます。",
+ "I don't expect an interface to stay identical forever. But if a major control has moved, a brief explanation could save someone from searching for it.": "私はインターフェイスが同一の永続的に滞在することを期待しません。 しかし、大きな制御が動かせば、簡単な説明は誰かを捜すことから救うことができます。",
+ "The explanation should also be easy to dismiss once they've understood.": "説明は、理解した時にも却下しやすいはずです。",
+ "Think About the Task Already in Progress": "進行中のタスクについて考える",
+ "From a builder's perspective, the new version is the thing you've spent time preparing.": "ビルダーの視点から、新しいバージョンは、準備時間を費やしたものです。",
+ "From the user's perspective, it might arrive while they're concentrating on something completely different.": "ユーザーの視点から、全く異なるものに集中している間に到着するかもしれません。",
+ "I think both perspectives matter.": "双方の視点の問題だと思う。",
+ "I'd want the update process to help people continue their work, rather than treating the release itself as the only important event.": "リリース自体を重要なイベントとして扱うのではなく、更新プロセスが作業を継続できるようにしたい。",
+ "Sometimes the best introduction to an improvement would be to let someone finish, come back, and explore it when they're ready.": "時には、改善への最善の導入は、誰かが終わり、戻って、準備ができているときにそれを調べることになるだろう。"
+}

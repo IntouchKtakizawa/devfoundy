@@ -1,0 +1,20 @@
+{
+ "Tell Me What's Changed, in Words I Can Use — The DevFoundy Journal": "TalkEnglishのオフライン版をダウンロードし、8000を超える音声ファイルと800ページを超えるレッスンで英語漬けになって、もっと速く英語を話せるように勉強しよう。そうすれば、インターネットに接続していなくても勉強ができ、MP3プレーヤーを使っていつでも音声ファイルを聞くことができます。英語ダウンロードのページにいって、今日さっそくダウンロードしましょう!",
+ "“Improvements and bug fixes” could describe almost any software update.": "「改善とバグ修正」は、ほぼすべてのソフトウェア更新を記述できます。",
+ "It might be accurate. But it doesn't tell me much about what changed for the person using the application.": "正確である可能性があります。 しかし、アプリケーションを使用して人のために変更されたことについてあまり教えていません。",
+ "If I'm looking through update notes, I'm usually trying to answer something more specific.": "更新メモを調べると、より具体的に何かに答えようとしています。",
+ "Has the issue I noticed been addressed? Has a familiar feature moved? Is there something new I'd want to try?": "連絡が取れた問題はありますか? 身近な機能が動くか? 試してみませんか?",
+ "Explain the Visible Difference": "可視性の違いを説明する",
+ "A useful note could be quite short.": "便利なノートはかなり短いかもしれません。",
+ "If saving a project is more reliable, describe which situation has been addressed. If a new export option exists, say what someone might use it for.": "プロジェクトの保存がより信頼性が高い場合は、どの状況が対処されているかを記述します。 新しいエクスポートオプションが存在する場合、誰かがそれを使用している可能性があると言います。",
+ "The explanation doesn't need to describe every internal change.": "各内部変更を記述する必要はありません。",
+ "I'd rather understand the practical effect than read a list of technical terms that only makes sense to the development team.": "開発チームに感性を持たせる技術面の一覧を読んでみるよりも、実用的な効果が分かります。",
+ "Make Significant Changes Easy to Find": "重要な変更を簡単に見つける",
+ "Small fixes and major changes don't all need the same amount of space.": "小さな修正と大きな変更は、同じスペースを必要としません。",
+ "If an update changes how an existing task works, I'd appreciate having that explained clearly instead of discovering it halfway through the task.": "更新が既存のタスクがどのように機能するかを変更すると、タスクを途中で発見するのではなく、明確に説明したことを感謝しています。",
+ "The same applies if something has been removed or replaced.": "何かが削除されたり、置換されたりしても同じです。",
+ "An honest explanation would help me adjust my expectations, even if I don't immediately prefer the change.": "正直な説明は、私はすぐに変更を好むしなくても、私の期待を調整するのに役立ちます。",
+ "As someone building software, I think update notes are worth considering as part of communicating about a project.": "誰かがソフトウェアを構築するので、プロジェクトに関するコミュニケーションの一環として、アップデートノートを検討する価値があると思います。",
+ "They're a chance to show that the work continues and help people understand what that work means for them.": "彼らは仕事が継続し、人々が彼らのためにどのような作業手段を理解しているかを示すチャンスです。",
+ "The goal wouldn't be to make every update sound dramatic. Sometimes a small, clearly explained fix is exactly what someone wanted to hear about.": "目標は、すべての更新音をドラマチックにさせるものではありません。 時々、小さな、明らかに修正は、誰かについて聞きたいと思っていることです。"
+}

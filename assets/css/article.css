@@ -1,0 +1,183 @@
+/*
+ * Long-form reading. `.prose` styles any run of plain HTML and is shared with
+ * the resource pages; everything under `.post` belongs to journal posts.
+ */
+
+/* ---------- prose ---------- */
+.prose{--flow:1.3em;max-width:var(--measure,38.5rem);font-size:1.1875rem;line-height:1.68;letter-spacing:-.006em}
+.prose>*+*,.prose .closing>*+*{margin-top:var(--flow)}
+.prose :is(h2,h3,h4){font-stretch:106%;text-wrap:balance;position:relative}
+.prose h2{margin-top:2.1em;font-size:1.75rem;line-height:1.18;letter-spacing:-.024em}
+.prose h3{margin-top:1.9em;font-size:1.35rem;line-height:1.28;letter-spacing:-.016em}
+.prose h4{margin-top:1.7em;font-size:1.1875rem;line-height:1.4;letter-spacing:-.01em}
+.prose :is(h2,h3,h4)+*{margin-top:.75em}
+.prose>:first-child{margin-top:0}
+.prose strong{font-weight:650}
+.prose :is(ul,ol):not([class]){padding-left:1.35em}
+.prose ul:not([class]){list-style:disc}
+.prose ol:not([class]){list-style:decimal}
+.prose li:not([class])+li{margin-top:.5em}
+.prose li>:is(ul,ol){margin-top:.5em}
+.prose li::marker{color:var(--ink-3)}
+.prose blockquote{margin-block:1.6em;padding-left:clamp(1.25rem,4vw,2.75rem);font-size:1.45rem;font-weight:550;line-height:1.35;letter-spacing:-.018em;text-wrap:balance}
+.prose blockquote>*+*{margin-top:.7em}
+.prose hr{width:4.5rem;height:1px;margin:2.8em 0;border:0;background:var(--line-2)}
+.prose :is(code,kbd,samp){font-family:var(--mono);font-size:.86em;letter-spacing:0}
+.prose :not(pre)>code{padding:.14em .36em;border-radius:5px;background:var(--sunken);overflow-wrap:anywhere}
+.prose pre{margin-block:1.7em;padding:1.25rem 1.4rem;border-radius:var(--r-2);background:var(--night);color:var(--on-night);font:400 .9375rem/1.65 var(--mono);letter-spacing:0;overflow-x:auto;tab-size:2}
+.prose pre code{padding:0;background:none;font-size:inherit}
+.prose :is(img,video){height:auto;border-radius:var(--r-2)}
+.prose figure{margin-block:2em}
+.prose figcaption{margin-top:.7rem;font-size:var(--t-small);line-height:1.5;color:var(--ink-2)}
+.prose table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.prose :is(th,td){padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.prose thead th{border-color:var(--line-2);font-weight:600;color:var(--ink-2)}
+.prose .table-scroll{overflow-x:auto}
+html:lang(ja) .prose:lang(ja){font-size:1.0625rem;line-height:1.95;letter-spacing:0}
+html:lang(ja) .prose:lang(ja) h2{font-size:1.55rem;line-height:1.45}
+html:lang(ja) .prose:lang(ja) em{font-style:normal;font-weight:600}
+html:lang(ja) .post-head h1{max-width:16em;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.3}
+/* An untranslated post keeps its English setting on a Japanese page. */
+html:lang(ja) .prose:lang(en){font-family:var(--font);line-break:auto}
+html:lang(ja) .prose:lang(en) :is(h2,h3){letter-spacing:-.024em;line-height:1.18;word-break:normal}
+
+/* ---------- the post page ---------- */
+.post{--measure:38.5rem;--rail:13.5rem;display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:calc(var(--page) + 2*var(--gutter));margin-inline:auto;padding:clamp(1.5rem,5vw,4.5rem) var(--gutter) clamp(5rem,9vw,8rem)}
+.post-head{display:grid;gap:clamp(1.1rem,2vw,1.6rem);justify-items:start}
+.post-head h1{max-width:20ch;font-size:clamp(2.25rem,5vw,4.25rem);line-height:1.02}
+.post-head .lede{max-width:var(--measure)}
+.post-back{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;font-size:var(--t-small);font-weight:600}
+.post-back .i{transform:scaleX(-1)}
+.post-back:hover .i{transform:scaleX(-1) translateX(4px)}
+.meta{display:flex;flex-wrap:wrap;gap:.2rem .7rem;font-size:var(--t-small);line-height:1.5;color:var(--ink-2)}
+.meta>:not(:last-child)::after{content:"·" / "";display:inline-block;margin-left:.7rem;color:var(--ink-3)}
+.meta a{margin-block:-.6rem;padding-block:.6rem;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:.3em}
+.meta a:hover{color:var(--ink);text-decoration-color:var(--orange)}
+.post-part{display:flex;flex-wrap:wrap;gap:0 .55rem;font-size:var(--t-small);color:var(--ink-2)}
+.post-part a{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:.3em}
+.post-part a:hover{text-decoration-color:var(--orange)}
+.post .article-body{margin-top:clamp(2.25rem,5vw,4rem)}
+.post-language{display:none;margin-top:2rem;font-size:var(--t-small);color:var(--ink-2)}
+html:lang(ja) .post-language{display:block}
+
+/* How the author signs off. */
+.prose .closing{margin-top:3em;padding-top:2em;border-top:1px solid var(--line-2)}
+.prose .repeated-work{columns:2;column-gap:2rem;margin-block:1.6em;border-top:1px solid var(--line)}
+.prose .repeated-work li{break-inside:avoid;margin:0;padding:.55rem 0;border-bottom:1px solid var(--line);font-size:1.0625rem;line-height:1.4}
+
+/* Heading links are added by article.js. They sit in the margin where there is one. */
+.anchor{display:inline-flex;align-items:center;justify-content:center;width:1.5em;margin-left:.15em;color:var(--ink-3);font-weight:500;opacity:0;transition:opacity var(--fast),color var(--fast)}
+.anchor::before{content:"#" / ""}
+:is(h2,h3,h4):hover>.anchor,.anchor:focus-visible{opacity:1}
+.anchor:hover{color:var(--orange-text)}
+@media(hover:none){.anchor{display:none}}
+
+/* Reading progress follows the article body, not the page. */
+.post{timeline-scope:--reading}
+.post .article-body{view-timeline:--reading block}
+.post-progress{position:fixed;z-index:101;inset:calc(var(--bar) - 2px) 0 auto;height:2px;background:var(--orange);transform:scaleX(var(--read,0));transform-origin:0 50%;pointer-events:none}
+.menu-open .post-progress{visibility:hidden}
+@supports(animation-timeline:view()) and (timeline-scope:--x){
+  .post-progress{animation:read linear both;animation-timeline:--reading;animation-range:contain 0% contain 100%}
+  @keyframes read{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+
+/* Contents */
+.toc-rail{display:none}
+.toc a,.toc-fold a{display:block;color:var(--ink-2);line-height:1.4}
+.toc a:hover,.toc-fold a:hover{color:var(--ink)}
+.toc-fold{max-width:var(--measure);margin-top:2rem;border-block:1px solid var(--line)}
+.toc-fold summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-weight:600;cursor:pointer;list-style:none}
+.toc-fold summary::-webkit-details-marker{display:none}
+.toc-fold summary::after{content:"";width:9px;height:9px;margin-right:4px;border:solid var(--ink-2);border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform var(--mid) var(--out)}
+.toc-fold[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.toc-fold ol{padding-bottom:.9rem}
+.toc-fold a{padding-block:.68rem}
+
+/* ---------- after the words ---------- */
+.post-next{min-width:0}
+/* Japanese keeps phrases together, so a column must be allowed to be narrower than its longest phrase. */
+.post-head,.post-try,.post-try-text,.post-series,.post-series>div,.post-related ul,.post-related li,.post-order,.post-order a{grid-template-columns:minmax(0,1fr)}
+.post-share{display:none;flex-wrap:wrap;gap:.75rem;margin-top:3rem}
+.js .post-share{display:flex}
+.post-share .btn{min-height:44px;font-size:var(--t-small)}
+.post-try,.post-series,.post-related,.post-order{margin-top:clamp(4rem,8vw,7rem)}
+.post-try{display:grid;gap:1.75rem}
+.post-try-art{overflow:hidden;border-radius:var(--r-3)}
+.post-try-art[data-tint]{background:var(--tint,var(--wash))}
+.post-try-art[data-tint="lavender"]{--tint:var(--lavender)}
+.post-try-art[data-tint="pink"]{--tint:var(--pink)}
+.post-try-art[data-tint="lime"]{--tint:var(--lime)}
+.post-try-art[data-tint="cream"]{--tint:var(--cream)}
+.post-try-art[data-tint="indigo"]{--tint:var(--indigo)}
+.post-try-art[data-tint="ink"]{--tint:var(--night)}
+.post-try-art img{width:100%}
+.post-try-text{display:grid;gap:1rem;justify-items:start;align-content:center}
+.post-try-text>p:not([class]){max-width:26rem;color:var(--ink-2)}
+.post-try-links{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:.5rem}
+.post-try-links .link{min-height:44px}
+.post-series{display:grid;gap:1.75rem 3rem}
+.post-series>div{display:grid;gap:.85rem;align-content:start}
+.post-series>div>p{max-width:24rem;color:var(--ink-2)}
+.post-series ol{border-top:1px solid var(--line-2);counter-reset:part}
+.post-series li{counter-increment:part;border-bottom:1px solid var(--line)}
+.post-series li>:is(a,p){display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;gap:.25rem;align-items:baseline;padding:.85rem 0;font-weight:550;line-height:1.35}
+.post-series li>:is(a,p)::before{content:counter(part) / "";color:var(--ink-3);font-weight:400}
+.post-series li>p{color:var(--ink-3)}
+.post-series small{font-size:var(--t-small);font-weight:400}
+.post-series a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:.25em}
+.post-related h2{margin-bottom:1.75rem}
+.post-related ul{display:grid;gap:2.5rem clamp(2rem,5vw,5rem)}
+.post-related li{position:relative;display:grid;gap:.75rem;align-content:start;padding-top:1.25rem;border-top:1px solid var(--line-2)}
+.post-related h3{font-size:clamp(1.35rem,2.1vw,1.75rem)}
+.post-related li>p:not(.meta){max-width:34rem;color:var(--ink-2)}
+.post-related a::after{content:"";position:absolute;inset:0}
+.post-related li:hover h3{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:.18em}
+.post-order{display:grid;border-block:1px solid var(--line)}
+.post-order a{display:grid;gap:.35rem;align-content:start;padding:1.4rem 0}
+.post-order a+a{border-top:1px solid var(--line)}
+.post-order span{font-size:var(--t-small);color:var(--ink-2)}
+.post-order strong{font-weight:600;line-height:1.35;text-wrap:balance}
+.post-order a:hover strong{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:.25em}
+.post-end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;margin-top:1.75rem;font-size:var(--t-small)}
+.post-end a{min-height:44px}
+
+@media(min-width:43.75em){
+  .post-try{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .post-series{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+  .post-related ul{grid-template-columns:1fr 1fr}
+  .post-order{grid-template-columns:1fr 1fr}
+  .post-order a{padding:1.75rem 2rem 1.75rem 0}
+  .post-order a+a{border:0;border-left:1px solid var(--line);padding:1.75rem 0 1.75rem 2rem}
+  .post-following:last-child{text-align:right;justify-items:end}
+  .post-following:only-child{grid-column:2}
+}
+
+/* Wide: contents hang in the left margin, the title runs past the text on the right. */
+@media(min-width:68.75em){
+  .post{grid-template-columns:var(--rail) minmax(0,1fr);column-gap:clamp(3rem,7vw,7.5rem)}
+  .post-head,.post>.article-body,.post-language{grid-column:2}
+  .post-head{position:relative}
+  /* Row 2 is the note on untranslated posts, and is empty otherwise. */
+  .post-language{grid-row:2}
+  .post>.article-body{grid-row:3}
+  .post-back{position:absolute;top:.35rem;right:calc(100% + clamp(3rem,7vw,7.5rem));width:var(--rail)}
+  .post-next{grid-column:1/-1;grid-row:4}
+  .post-share{margin-left:calc(var(--rail) + clamp(3rem,7vw,7.5rem))}
+  .toc-fold{display:none}
+  /* The rail is as tall as the text. Sticky on the grid item itself would be bounded by the whole article, and cover what follows. */
+  .toc-rail{display:block;grid-column:1;grid-row:3}
+  .toc{position:sticky;top:calc(var(--bar) + 2.5rem);max-height:calc(100vh - var(--bar) - 5rem - var(--mp-dock-space,0px));margin-top:clamp(2.25rem,5vw,4rem);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:var(--t-small)}
+  .toc>p{margin-bottom:.6rem;font-weight:600}
+  .toc a{position:relative;padding:.38rem .25rem .38rem 0;transition:color var(--fast),padding var(--mid) var(--out)}
+  .toc a::before{content:"";position:absolute;left:0;top:.86em;width:7px;height:7px;background:var(--orange);transform:scale(0);transition:transform var(--mid) var(--out)}
+  .toc a[aria-current]{padding-left:1.05rem;color:var(--ink)}
+  .toc a[aria-current]::before{transform:none}
+}
+
+@media print{
+  .post-progress,.toc-rail,.toc-fold,.post-back,.post-next,.anchor,.post-language{display:none}
+  .post{display:block;padding:0}
+  .prose{max-width:none;font-size:11pt;line-height:1.5}
+  .prose a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em}
+}

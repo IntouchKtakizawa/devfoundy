@@ -1,0 +1,58 @@
+/* Command palette. Loaded with assets/js/palette.js, the first time search is opened. */
+.palette{--row:48px;width:min(42.5rem,calc(100% - 2rem));max-width:none;height:min(36.5rem,calc(100dvh - 4rem));max-height:none;margin:max(2rem,min(14vh,8rem)) auto auto;padding:0;overflow:hidden;border:1px solid var(--line-2);border-radius:var(--r-2);background:var(--surface);color:var(--ink);font-size:var(--t-small);line-height:1.35}
+.palette[open]{display:flex;flex-direction:column}
+.palette::backdrop{background:color-mix(in srgb,var(--night) 55%,transparent)}
+.palette-bar{display:flex;align-items:center;gap:.75rem;flex:none;padding:0 .75rem 0 1.15rem;border-bottom:1px solid var(--line)}
+.palette-bar .i{width:18px;height:18px;color:var(--ink-3)}
+.palette-input{flex:1;min-width:0;height:60px;padding:0;border:0;background:none;font-size:1.125rem;caret-color:var(--orange)}
+/* The caret and the selected row show where focus is; it never leaves this field while typing. */
+.palette-input:focus-visible{outline:0}
+.palette-input::placeholder{color:var(--ink-3);opacity:1}
+.palette-close{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;background:none;color:var(--ink-2);font-weight:500}
+/* Read out, not shown: here the key says it. */
+.palette-close span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.palette kbd{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .35rem;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink-2);font-size:.75rem}
+.palette-close:hover kbd{border-color:var(--line-2);color:var(--ink)}
+
+.palette-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:.25rem .5rem .5rem;scroll-padding-block:.5rem}
+.palette-group{display:block;padding:.85rem .65rem .35rem;font-size:var(--t-mini);font-weight:600;color:var(--ink-3)}
+.palette-row{display:flex;align-items:center;gap:.8rem;min-height:var(--row);padding:.35rem .65rem;border-radius:var(--r-1);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.palette-row[aria-selected="true"]{background:var(--sunken)}
+.palette-row:active{background:var(--line)}
+.palette-row.is-going{opacity:.6}
+.palette-row>.i{width:.7rem;height:.7rem;color:var(--ink-3)}
+.palette-face{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:6px;color:var(--ink-2)}
+.palette-face .i{width:16px;height:16px}
+.palette-face.has-print{overflow:hidden;background:var(--field)}
+.palette-face img{width:100%;height:100%;object-fit:cover}
+.palette-text{display:flex;flex:1;align-items:baseline;gap:.25rem .75rem;min-width:0}
+.palette-title{overflow:hidden;font-size:1rem;font-weight:550;text-overflow:ellipsis;white-space:nowrap}
+.palette-sub{flex:0 1 auto;overflow:hidden;min-width:3rem;color:var(--ink-2);text-overflow:ellipsis;white-space:nowrap}
+.palette-date{flex:none;font-size:var(--t-mini);color:var(--ink-2)}
+.palette mark{background:none;color:var(--orange-text);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em}
+.palette-note{flex:none;padding:1.5rem 1.15rem .5rem;color:var(--ink-2)}
+.palette-note strong{display:block;margin-bottom:.25rem;color:var(--ink);font-size:1rem;font-weight:600;overflow-wrap:anywhere}
+
+.palette-keys{display:flex;gap:1.25rem;flex:none;padding:.6rem 1.15rem;border-top:1px solid var(--line);color:var(--ink-2);font-size:var(--t-mini)}
+.palette-keys span{display:inline-flex;align-items:center;gap:.3rem}
+.palette-keys i{margin-left:.15rem;font-style:normal}
+
+@media(prefers-reduced-motion:no-preference){
+  .palette[open]{animation:palette-in var(--fast) var(--out)}
+  .palette[open]::backdrop{animation:palette-dim var(--fast) linear}
+}
+@keyframes palette-in{from{opacity:0;transform:translateY(-6px) scale(.985)}}
+@keyframes palette-dim{from{opacity:0}}
+
+/* Phones: a full sheet, with a word instead of a key to close it. */
+@media(max-width:43.6875em){
+  .palette{--row:56px;width:100%;height:var(--palette-h,100dvh);margin:0;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
+  .palette-input{font-size:1rem}
+  .palette-close{padding-inline:.35rem}
+  .palette-close span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+  .palette-close kbd,.palette-keys,.palette-date{display:none}
+  .palette-text{display:block}
+  .palette-title,.palette-sub{display:block}
+  .palette-sub{font-size:var(--t-mini)}
+}
+@media(forced-colors:active){.palette-row[aria-selected="true"]{outline:2px solid Highlight;outline-offset:-2px}}

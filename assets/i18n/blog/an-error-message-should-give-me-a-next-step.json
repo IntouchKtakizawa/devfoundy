@@ -1,0 +1,22 @@
+{
+ "An Error Message Should Give Me a Next Step — The DevFoundy Journal": "エラーメッセージは、次のステップを私に与える必要があります - DevFoundy ジャーナル",
+ "“Something went wrong.”": "「何かがうまくいかなかった。」",
+ "I understand what that sentence means. I just don't know what I'm supposed to do with the information.": "その文章の意味は理解しています。ただ、その情報をどう活用すればいいのかが分からないのです。",
+ "Should I try again? Change something? Wait? Did the thing I was working on disappear?": "もう一度試すべき？何か変更すべき？待つべきか？作業していたものが消えてしまったのか？",
+ "An error message can leave someone with more questions than they had before.": "エラーメッセージは、以前よりも多くの疑問を抱かせる可能性がある。",
+ "Explain the Part That Matters": "重要な部分を説明する",
+ "I don't expect an application to explain its entire internal problem to me.": "アプリケーションが内部の抱える問題をすべて説明してくれるとは期待していません。",
+ "If a file is too large, tell me the size limit. If a field needs a particular format, show an example. If a connection failed, say whether it's reasonable to retry.": "ファイルサイズが大きすぎる場合は、サイズ制限を教えてください。フィールドに特定のフォーマットが必要な場合は、例を示してください。接続に失敗した場合は、再試行が妥当かどうかを述べてください。",
+ "Those details help me make a decision.": "それらの詳細は、私が決断を下すのに役立ちます。",
+ "A long technical message might contain more information, but that doesn't necessarily make it more useful to the person trying to finish a task.": "長い技術文書にはより多くの情報が含まれているかもしれないが、だからといって、作業を完了しようとしている人にとって必ずしもより役立つとは限らない。",
+ "Please Tell Me What Happened to My Work": "私の仕事はどうなったのか教えてください",
+ "The question I'd usually care about most is whether my work is still there.": "私が普段最も気にするのは、自分の作品がまだそこにあるかどうかということです。",
+ "If an upload failed, is the original file safe? If a save didn't finish, can I keep the page open and try again?": "アップロードが失敗した場合、元のファイルは安全に保存されますか？保存が完了しなかった場合、ページを開いたまま再試行できますか？",
+ "I'd like the interface to explain what it actually knows, without making promises it can't support.": "インターフェースには、実現不可能な約束をすることなく、実際に何を知っているのかを説明してほしい。",
+ "Even a simple message saying that a draft is still on the screen can make the situation less confusing.": "画面に下書きがまだ表示されていることを示す簡単なメッセージだけでも、状況の混乱を軽減できる。",
+ "Frustration Doesn't Need Extra Frustration": "イライラにさらなるイライラは必要ない",
+ "I don't particularly want a joke when something important has failed.": "重要なことが失敗した時に、冗談を言われるのは特に望んでいない。",
+ "A friendly tone is fine. But clarity would matter more to me in that moment.": "親しみやすい口調でも構いません。しかし、その場では、明確さの方が私にとってはより重要です。",
+ "This is one of those parts of software that might not seem exciting while you're designing the successful version of a task.": "これは、タスクの成功バージョンを設計している間は、あまり面白く感じられないかもしれないソフトウェア開発の一部分です。",
+ "But when the successful version doesn't happen, the explanation becomes part of the experience too.": "しかし、成功したシナリオが実現しなかった場合、その理由もまた体験の一部となる。"
+}

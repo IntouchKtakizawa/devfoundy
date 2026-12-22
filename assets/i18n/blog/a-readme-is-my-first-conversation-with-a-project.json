@@ -1,0 +1,22 @@
+{
+ "A README Is My First Conversation With a Project — The DevFoundy Journal": "README はプロジェクトとの最初の会話です — DevFoundy ジャーナル",
+ "Opening a code repository can feel like arriving halfway through a conversation.": "コードリポジトリを開くことは、会話の途中に突然現れたような感覚を覚える。",
+ "There are files, folders, and decisions that make sense to the person who created them. I don't have that context yet.": "ファイルやフォルダ、そして決定事項には、それを作成した本人にとっては意味があるものだ。私にはまだその背景が分からない。",
+ "That's why I think the README has a fairly important job.": "だからこそ、READMEにはかなり重要な役割があると思うのです。",
+ "It gives someone a place to start before asking them to understand the structure of the whole project.": "これは、プロジェクト全体の構造を理解してもらう前に、まず何から始めればよいかを教えてくれるものです。",
+ "Answer the Ordinary Questions First": "まずは一般的な質問に答えてください",
+ "What does this do? Who might find it useful? What do I need before I can run it?": "これは何をするものですか？どんな人が役に立つでしょうか？実行する前に何が必要ですか？",
+ "I'd want those answers near the beginning.": "私はそれらの答えを早い段階で知りたい。",
+ "A short example can help, but setup instructions need to be clear too. If a step assumes something is already installed or configured, that's useful information to include.": "簡単な例があると役立ちますが、セットアップ手順も明確である必要があります。手順の中で、何かが既にインストールまたは設定済みであることを前提としている場合は、その情報を含めると便利です。",
+ "Otherwise, someone might follow every instruction and still get stuck before seeing anything work.": "そうでなければ、指示通りにすべて実行しても、何も成果が出ないまま行き詰まってしまう可能性がある。",
+ "Show Me What Success Looks Like": "成功とはどういうものか見せてくれ",
+ "I appreciate instructions that explain what I should expect after a step finishes.": "各ステップが完了した後に何が起こるかを説明してくれる指示書はありがたいです。",
+ "Does a page open? Should something appear in the terminal? Is there a sample file to look at?": "ページは開きますか？ターミナルに何か表示されますか？参考になるサンプルファイルはありますか？",
+ "That gives me a way to recognise whether I'm on the right track.": "それは、自分が正しい方向に進んでいるかどうかを判断する手段となる。",
+ "It also makes it easier to ask a specific question if the result is different.": "また、結果が異なった場合に、具体的な質問をしやすくなるという利点もあります。",
+ "Leave a Route Into the Code": "コードへのルートを残す",
+ "Once the project runs, I might want to change something.": "プロジェクトが稼働したら、何か変更したくなるかもしれません。",
+ "A brief explanation of the main folders or a pointer to the relevant starting file would help me begin exploring.": "主要なフォルダの簡単な説明、または関連する開始ファイルへのリンクがあれば、調査を始めるのに役立ちます。",
+ "I don't think every README needs to become an enormous manual. I'd just like it to bridge the gap between seeing a project and being able to do something with it.": "すべてのREADMEが巨大なマニュアルになる必要はないと思います。プロジェクトを見てから、実際にそれを使って何かできるようになるまでのギャップを埋める役割を果たしてくれればいいんです。",
+ "That's the kind of introduction I'd want to provide for code I share myself.": "それは、私が自分自身でコードを共有する際に提供したい紹介文のようなものです。"
+}

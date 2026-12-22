@@ -1,0 +1,19 @@
+{
+ "The Part of APIs That Interests Me — The DevFoundy Journal": "関心のある API の一部 — DevFoundy ジャーナル",
+ "APIs are one of the areas where I still want to build a stronger understanding.": "API は、まだ強い理解を築きたい領域の一つです。",
+ "What interests me is the possibility of connecting things that already have their own jobs.": "すでに自分の仕事をしているものを接続する可能性は、私にどのような興味があります。",
+ "Instead of one application doing absolutely everything, it can communicate with another system and use a specific capability or piece of information.": "1つのアプリケーションではなく、他のシステムと通信し、特定の機能または情報の一部を使用することができます。",
+ "That makes me curious about what becomes possible when the connection works well.": "接続がうまくいくと、何ができるかが気になる。",
+ "The Connection Is Part of the Design": "関係は設計の一部です",
+ "From the outside, an integration might look like one button or a small piece of a page.": "外部からのインテグレーションは、ワンボタンや小さなページのように見えるかもしれません。",
+ "But there are several questions behind it.": "しかし、その背後にあるいくつかの質問があります。",
+ "What information is being requested? What comes back? How does the application decide what to show? What happens if the other service isn't available?": "どのような情報が要求されますか? 何が戻ってきますか? アプリケーションはどのように表示するかを決定しますか? 他のサービスが利用できない場合はどうなりますか?",
+ "Those are the things I'd like to understand more clearly, rather than only knowing that a feature currently works.": "これらは、現在機能が機能しているだけでなく、より明確に理解したいというものです。",
+ "A Useful Example Would Be Small": "役に立つ例が小さくなる",
+ "If I were exploring an unfamiliar API, I'd want to begin with a request I could explain.": "未慣れなAPIを探索していたら、説明できるリクエストから始めてみたいです。",
+ "Ask for one thing. Look at the response. Work out how a small part of it becomes something useful on the screen.": "お問い合わせ 応答を見てください。 小さな部分が画面に何か役立つかを調べます。",
+ "That seems like a more manageable starting point than connecting several systems before I understand the first one.": "つまり、最初の1つを理解する前に複数のシステムを接続するよりも、より管理可能な開始点みたいです。",
+ "It would also give me a clearer idea of which part to examine when the result is unexpected.": "また、結果が予期せぬときに調べる部分の明確な考えを私に与えます。",
+ "I find this area exciting because it changes how I think about a software idea. Sometimes the question isn't only what I can build from scratch. It's also how existing capabilities could fit together.": "ソフトウェアの考え方を変えることで、このエリアはワクワクしています。 時々質問は、私がゼロから構築できるものだけではありません。 また、既存の機能が一体化できる仕組みです。",
+ "I still have a lot to learn about doing that reliably. But it's a kind of problem I want to get better at understanding.": "私はまだその信頼性について学ぶためにたくさんいます。 しかし、それは理解でより良い取得したい一種の問題です。"
+}

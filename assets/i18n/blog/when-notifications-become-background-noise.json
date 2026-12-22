@@ -1,0 +1,21 @@
+{
+ "When Notifications Become Background Noise — The DevFoundy Journal": "通知がバックグラウンドノイズになるとき — DevFoundy ジャーナル",
+ "A notification is a fairly small thing on a screen. But it's also a request to stop paying attention to something else.": "通知は画面上でかなり小さいことです。 しかし、他の何かに注意を払って停止する要求です。",
+ "That makes it more interesting to me than just another place to display a message.": "つまり、メッセージを表示するために別の場所よりも、私にもっと面白くなります。",
+ "What deserves to interrupt someone?": "誰かを中断する価値は何ですか?",
+ "Different Messages Have Different Jobs": "異なるメッセージには異なるジョブがあります",
+ "An update about something I'm waiting for is different from a suggestion to open the app again.": "待たせているものについてのアップデートは、アプリを再度開くという提案とは違います。",
+ "Both might appear in the same place. I wouldn't necessarily want both to have the same level of urgency.": "両方とも同じ場所に現れます。 私は必ずしも同じレベルの緊急性を持っていることを望んでいません。",
+ "Personally, I'd like some choice about that.": "個人的には、それについていくつかの選択肢が好きです。",
+ "Let me keep the messages that help me follow my own work. Let me turn down the ones that are mainly there to encourage another visit.": "自分の仕事をフォローするのに役立つメッセージを保持しましょう。 別の訪問を促すために、主にそこにいるものをオフにしてみましょう。",
+ "Settings Need to Be Understandable": "設定は理解しやすい必要があります",
+ "A single switch for every kind of notification seems simple until I want one category and not another.": "1つのカテゴリと別のカテゴリを望むまで、あらゆる種類の通知のためのシングルスイッチは簡単です。",
+ "On the other hand, a page with dozens of unexplained switches can become its own problem.": "一方、何十もの明白なスイッチが付いているページは、独自の問題になることができます。",
+ "I'd appreciate a few clear categories with examples of what each one includes.": "それぞれに含まれているものの例をいくつかクリアなカテゴリに感謝しています。",
+ "I also want the choice to stay respected. Turning something off shouldn't feel like a temporary negotiation.": "敬意を払いたい。 何かをオフにすると一時的な交渉のように感じるべきではありません。",
+ "Useful Enough to Notice": "お問い合わせ",
+ "I think there's a risk that too many messages make the meaningful ones harder to recognise.": "あまりにも多くのメッセージが認識しにくいというリスクがあると思います。",
+ "If everything is presented as urgent, I'm left to work out the difference myself.": "すべてが緊急に提示されている場合、私は自分自身の違いを働かせるために残っています。",
+ "That's why I'd want to be selective when building notification features. The question wouldn't only be whether I can send a message. It would be whether the person receiving it needs that message at that moment.": "そのため、通知機能の構築時に選択したいです。 質問は、メッセージを送ることができるかどうかだけではありません。 その瞬間にそのメッセージを必要とする人が受け取るかどうかになります。",
+ "Attention is part of someone's day. I'd like the software I make to treat it with some care.": "誰かの日には注意が必要です。 私はいくつかの注意でそれを治療するために作るソフトウェアが好きです。"
+}
